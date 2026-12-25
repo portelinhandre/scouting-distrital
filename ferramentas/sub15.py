@@ -36,7 +36,7 @@ for S in B['series']:
         # época completa conhecida jogo a jogo: tem de bater com a tabela publicada e com os pontos publicados depois
         velho=[q for q in con if q['j']<=N and q['data']<B['tabela_data']]
         if x['gm'] is not None and len(velho)==x['j'] and som(velho)!=(x['gm'],x['gs'],x['pts']): erros.append(f"{t}: {som(velho)} != tabela")
-        nov=[q for q in feitos if q['data']>=B['tabela_data']]
+        nov=[q for q in feitos if q['data']>=B['tabela_data'] or q['j']>N]
         ag=None
         # todos os resultados desde a tabela conhecidos: os pontos atuais calculam-se
         if t not in agora and x['gm'] is not None and nov and all(q['golos'] for q in nov) and x['j']+len(nov)==len(feitos): agora[t]=(len(feitos),x['pts']+som(nov)[2])
@@ -69,7 +69,7 @@ for S in B['series']:
     feit=[q for q in jog if q['data']<=hoje]
     out.append(dict(id=S['id'],simples=True,prova=f"Nacional Sub-15, I\u00a0Divisão, Série\u00a0{S['serie']}",curto=f"Sub-15 {S['serie']}",assoc='FPF',escalao='Sub-15',jornada=N,apuram=5,
       zona='A linha separa os cinco primeiros, que em 2025/26 seguiram para o apuramento de campeão. O regulamento de 2026/27 está por confirmar.',
-      aviso=f"Classificação oficial da FPF após a {N}.ª jornada. Conhecemos {len(con)} dos {len(feit)} resultados até agora; os outros aparecem como “por confirmar”.",
+      aviso=f"Classificação após a {N}.ª jornada. "+(f"Todos os {len(feit)} resultados até agora são conhecidos." if len(con)==len(feit) else f"Conhecemos {len(con)} dos {len(feit)} resultados até agora; os outros aparecem como “por confirmar”."),
       ordem=[K(x['t']) for x in tab],equipas=EQ,jogos={},ultimos=con[-12:][::-1],proxima=[q for q in fut if fut and q['j']==fut[0]['j']],marcadores=[]))
     print(S['serie'],len(con),'de',len(feit),'resultados')
 erros+=[f'equipa técnica de equipa desconhecida: {t}' for t in B['tecnica'] if not any(t==q[0] for S in B['series'] for q in S['equipas'])]
