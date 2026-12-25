@@ -843,6 +843,451 @@
    ],
    "marca": "Adidas",
    "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: fotografias da apresentação (Flashscore)."
+  },
+  "LUL": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Riscas pretas e amarelas, gola e punhos pretos",
+     "camisola": {
+      "base": "#f2b01e",
+      "manga": "#f2b01e",
+      "gola": "#17181a",
+      "riscas": "#17181a"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco com riscas amarelas e risca preta ao centro, gola preta",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#17181a",
+      "centro": [
+       "#f2b01e",
+       "#17181a",
+       "#f2b01e"
+      ]
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Preto e cinzento com linhas finas amarelas",
+     "camisola": {
+      "base": "#2a2c33",
+      "manga": "#2a2c33",
+      "gola": "#f2b01e"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Terceiro",
+     "desc": "Preto com riscas finas e gola amarelas",
+     "camisola": {
+      "base": "#17181a",
+      "manga": "#17181a",
+      "gola": "#f2b01e"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Adidas",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: loja oficial do clube."
+  },
+  "AVS": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Riscas vermelhas e brancas, gola e punhos amarelos",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#c8202f",
+      "gola": "#f2b01e",
+      "riscas": "#c8202f"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Amarelo com traços vermelhos",
+     "camisola": {
+      "base": "#f7d11a",
+      "manga": "#f7d11a",
+      "gola": "#c8202f"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Adidas",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: fotografias da apresentação (Footy Headlines)."
+  },
+  "PEN": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Vermelho com gola polo preta",
+     "camisola": {
+      "base": "#e03040",
+      "manga": "#e03040",
+      "gola": "#17181a"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco com faixa vermelha no peito e gola preta, calção branco",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#17181a",
+      "peito": "#c8202f"
+     },
+     "calcao": "#ffffff",
+     "meias": null
+    },
+    {
+     "tipo": "Terceiro",
+     "desc": "Preto com riscas finas vermelhas",
+     "camisola": {
+      "base": "#17181a",
+      "manga": "#17181a",
+      "gola": "#c8202f"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Nike",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: fotografias da apresentação (Footy Headlines)."
+  },
+  "OLH": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Riscas vermelhas e pretas, gola e punhos brancos",
+     "camisola": {
+      "base": "#d81e2a",
+      "manga": "#d81e2a",
+      "gola": "#ffffff",
+      "riscas": "#17181a"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Metade preto, metade vermelho, gola preta",
+     "camisola": {
+      "base": "#17181a",
+      "manga": "#17181a",
+      "gola": "#17181a",
+      "metade": "#e01e2a"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Terceiro",
+     "desc": "Branco com losangos pretos, vermelhos, verdes e amarelos no peito",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#17181a",
+      "peito": "#c8202f"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Lacatoni",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: loja oficial da marca."
+  },
+  "POR": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "[por confirmar]",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco com detalhes castanho-claros na gola e nos punhos",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#b99a78"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Umbro",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: Football Kit Archive (só o alternativo)."
+  },
+  "DJO": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Azul com listas brancas nas mangas",
+     "camisola": {
+      "base": "#1a5fd0",
+      "manga": "#1a5fd0",
+      "gola": "#1a5fd0"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco com listas azuis nas mangas",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#ffffff"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Guarda-redes",
+     "desc": "Vermelho, calção e meias iguais",
+     "camisola": {
+      "base": "#d9141e",
+      "manga": "#d9141e",
+      "gola": "#d9141e"
+     },
+     "calcao": "#c8102e",
+     "meias": "#c8102e"
+    },
+    {
+     "tipo": "Guarda-redes",
+     "desc": "Amarelo com listas pretas nas mangas",
+     "camisola": {
+      "base": "#f3cf12",
+      "manga": "#f3cf12",
+      "gola": "#f3cf12"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Adidas",
+   "equip_nota": "Equipamentos do clube. Fonte: loja oficial do clube na Desportiva, consultada em dezembro de 2026, que não indica a época."
+  },
+  "OEI": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Riscas vermelhas e brancas",
+     "camisola": {
+      "base": "#d8232f",
+      "manga": "#ffffff",
+      "gola": "#ffffff",
+      "riscas": "#ffffff"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Preto com listas brancas nas mangas",
+     "camisola": {
+      "base": "#26262a",
+      "manga": "#26262a",
+      "gola": "#26262a"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Guarda-redes",
+     "desc": "Amarelo",
+     "camisola": {
+      "base": "#f5ec3a",
+      "manga": "#f5ec3a",
+      "gola": "#f5ec3a"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Guarda-redes",
+     "desc": "Azul",
+     "camisola": {
+      "base": "#1a4fd0",
+      "manga": "#1a4fd0",
+      "gola": "#1a4fd0"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Adidas",
+   "equip_nota": "Equipamentos do clube. Fonte: loja oficial do clube na Desportiva, consultada em dezembro de 2026, que não indica a época; camisolas da formação."
+  },
+  "ADA": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Vermelho",
+     "camisola": {
+      "base": "#d0142c",
+      "manga": "#d0142c",
+      "gola": "#d0142c"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Guarda-redes",
+     "desc": "Laranja",
+     "camisola": {
+      "base": "#fb7a1c",
+      "manga": "#fb7a1c",
+      "gola": "#fb7a1c"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Guarda-redes",
+     "desc": "Roxo com mangas pretas em cima",
+     "camisola": {
+      "base": "#a94fd0",
+      "manga": "#a94fd0",
+      "gola": "#a94fd0",
+      "ombro": "#17181a"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Adidas",
+   "equip_nota": "Equipamentos do clube. Fonte: loja oficial do clube na Desportiva, consultada em dezembro de 2026, que não indica a época."
+  },
+  "BOA": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Preto e branco, calção e meias pretos; na ilustração, o xadrez tradicional do clube",
+     "camisola": {
+      "base": "#17181a",
+      "manga": "#17181a",
+      "gola": "#17181a",
+      "xadrez": "#ffffff"
+     },
+     "calcao": "#17181a",
+     "meias": "#17181a"
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Cinzento, calção branco e meias cinzentas",
+     "camisola": {
+      "base": "#b4b4b4",
+      "manga": "#b4b4b4",
+      "gola": "#b4b4b4"
+     },
+     "calcao": "#ffffff",
+     "meias": "#999999"
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Equipamentos do clube. Fonte: cores registadas na página do clube na AF Porto, que não indica a época nem o desenho da camisola."
+  },
+  "FRE": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Azul, calção branco e meias azuis e brancas",
+     "camisola": {
+      "base": "#2143ce",
+      "manga": "#2143ce",
+      "gola": "#2143ce"
+     },
+     "calcao": "#ffffff",
+     "meias": "#2143ce"
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco e azul, calção azul",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#2143ce"
+     },
+     "calcao": "#2143ce",
+     "meias": "#ffffff"
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Equipamentos do clube. Fonte: cores registadas na página do clube na AF Porto, que não indica a época nem o desenho da camisola."
+  },
+  "GON": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Amarelo, calção azul e meias amarelas",
+     "camisola": {
+      "base": "#eaea00",
+      "manga": "#eaea00",
+      "gola": "#eaea00"
+     },
+     "calcao": "#1e73be",
+     "meias": "#eeee22"
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Azul, calção amarelo e meias azuis",
+     "camisola": {
+      "base": "#1e73be",
+      "manga": "#1e73be",
+      "gola": "#1e73be"
+     },
+     "calcao": "#eaea00",
+     "meias": "#1e73be"
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Equipamentos do clube. Fonte: cores registadas na página do clube na AF Porto, que não indica a época nem o desenho da camisola."
+  },
+  "LGR": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Azul-claro, calção e meias azul-escuros",
+     "camisola": {
+      "base": "#c2dbef",
+      "manga": "#c2dbef",
+      "gola": "#c2dbef"
+     },
+     "calcao": "#002770",
+     "meias": "#002770"
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Verde muito claro, calção e meias iguais",
+     "camisola": {
+      "base": "#e0ffb2",
+      "manga": "#e0ffb2",
+      "gola": "#e0ffb2"
+     },
+     "calcao": "#e0ffb2",
+     "meias": "#e0ffb2"
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Equipamentos do clube. Fonte: cores registadas na página do clube na AF Porto, que não indica a época nem o desenho da camisola."
   }
  },
  "usa": {
@@ -872,7 +1317,13 @@
    "EST": "EST",
    "AMA": "AMA",
    "ACA": "ACA",
-   "LEI": "LEX"
+   "LEI": "LEX",
+   "FRE": "FRE",
+   "AFS": "AVS",
+   "LAG": "LGR",
+   "LOU": "LUL",
+   "GON": "GON",
+   "POR": "POR"
   },
   "sub17": {
    "FCP": "FCP",
@@ -902,7 +1353,14 @@
    "POB": "FCP",
    "SPB": "SCP",
    "MAR": "CSM",
-   "EST": "AMA"
+   "EST": "AMA",
+   "AVS": "AVS",
+   "PEN": "PEN",
+   "LOU": "LUL",
+   "BOA": "BOA",
+   "OEI": "OEI",
+   "POR": "POR",
+   "ALM": "ADA"
   },
   "sub15": {
    "FCP": "FCP",
@@ -914,7 +1372,8 @@
    "SLB": "SLB",
    "SCP": "SCP",
    "EST": "EST",
-   "FAR": "FAR"
+   "FAR": "FAR",
+   "POR": "POR"
   },
   "sub15b": {
    "MOR": "MOR",
@@ -928,7 +1387,12 @@
    "CPI": "CPI",
    "POB": "FCP",
    "SPB": "SCP",
-   "LEI": "LEX"
+   "LEI": "LEX",
+   "BOA": "BOA",
+   "AVS": "AVS",
+   "LOU": "LUL",
+   "OLH": "OLH",
+   "DJO": "DJO"
   }
  }
 }
