@@ -1,0 +1,3682 @@
+{
+ "atualizado": "2026-12-25",
+ "matriz": "1-3 10-5 8-7 6-9 4-11 12-2|3-12 5-1 7-10 9-8 11-6 2-4|3-5 1-7 10-9 8-11 6-2 12-4|5-12 7-3 9-1 11-10 2-8 4-6|5-7 3-9 1-11 10-2 8-4 12-6|7-12 9-5 11-3 2-1 4-10 6-8|7-9 5-11 3-2 1-4 10-6 12-8|9-12 11-7 2-5 4-3 6-1 8-10|9-11 7-2 5-4 3-6 1-8 12-10|12-11 2-9 4-7 6-5 8-3 10-1|11-2 9-4 7-6 5-8 3-10 1-12",
+ "datas": [
+  "2026-09-06",
+  "2026-09-13",
+  "2026-09-20",
+  "2026-10-11",
+  "2026-10-18",
+  "2026-10-25",
+  "2026-11-08",
+  "2026-11-15",
+  "2026-11-22",
+  "2026-11-29",
+  "2026-12-06"
+ ],
+ "series": [
+  {
+   "id": "s27a",
+   "serie": "A",
+   "equipas": [
+    [
+     "LIM",
+     "AD Os Limianos",
+     "Os Limianos"
+    ],
+    [
+     "MAE",
+     "FC Mãe d'Água",
+     "Mãe d'Água"
+    ],
+    [
+     "MOR",
+     "Moreirense FC",
+     "Moreirense"
+    ],
+    [
+     "SMA",
+     "Santa Maria FC",
+     "Santa Maria"
+    ],
+    [
+     "VIZ",
+     "FC Vizela",
+     "Vizela"
+    ],
+    [
+     "GIL",
+     "Gil Vicente FC",
+     "Gil Vicente"
+    ],
+    [
+     "FAM",
+     "FC Famalicão B",
+     "Famalicão B"
+    ],
+    [
+     "PEN",
+     "FC Penafiel",
+     "Penafiel"
+    ],
+    [
+     "DIO",
+     "ADC Escola Diogo Cão",
+     "Diogo Cão"
+    ],
+    [
+     "AVS",
+     "AVS",
+     "AVS"
+    ],
+    [
+     "VSB",
+     "Vitória SC B",
+     "Vitória SC B"
+    ],
+    [
+     "BRB",
+     "SC Braga B",
+     "SC Braga B"
+    ]
+   ],
+   "tabela": [
+    {
+     "t": "BRB",
+     "j": 11,
+     "v": 10,
+     "e": 0,
+     "d": 1,
+     "gm": null,
+     "gs": null,
+     "pts": 30
+    },
+    {
+     "t": "GIL",
+     "j": 11,
+     "v": 9,
+     "e": 0,
+     "d": 2,
+     "gm": null,
+     "gs": null,
+     "pts": 27
+    },
+    {
+     "t": "MOR",
+     "j": 11,
+     "v": 8,
+     "e": 1,
+     "d": 2,
+     "gm": 33,
+     "gs": 18,
+     "pts": 25
+    },
+    {
+     "t": "FAM",
+     "j": 11,
+     "v": 7,
+     "e": 1,
+     "d": 3,
+     "gm": null,
+     "gs": null,
+     "pts": 22
+    },
+    {
+     "t": "VSB",
+     "j": 11,
+     "v": 6,
+     "e": 2,
+     "d": 3,
+     "gm": 43,
+     "gs": 18,
+     "pts": 20
+    },
+    {
+     "t": "AVS",
+     "j": 11,
+     "v": 5,
+     "e": 0,
+     "d": 6,
+     "gm": 23,
+     "gs": 26,
+     "pts": 15
+    },
+    {
+     "t": "VIZ",
+     "j": 11,
+     "v": 4,
+     "e": 3,
+     "d": 4,
+     "gm": 16,
+     "gs": 19,
+     "pts": 15
+    },
+    {
+     "t": "PEN",
+     "j": 11,
+     "v": 3,
+     "e": 2,
+     "d": 6,
+     "gm": 13,
+     "gs": 27,
+     "pts": 11
+    },
+    {
+     "t": "SMA",
+     "j": 11,
+     "v": 3,
+     "e": 1,
+     "d": 7,
+     "gm": 19,
+     "gs": 38,
+     "pts": 10
+    },
+    {
+     "t": "MAE",
+     "j": 11,
+     "v": 3,
+     "e": 0,
+     "d": 8,
+     "gm": 13,
+     "gs": 36,
+     "pts": 9
+    },
+    {
+     "t": "DIO",
+     "j": 11,
+     "v": 1,
+     "e": 2,
+     "d": 8,
+     "gm": 18,
+     "gs": 34,
+     "pts": 5
+    },
+    {
+     "t": "LIM",
+     "j": 11,
+     "v": 1,
+     "e": 0,
+     "d": 10,
+     "gm": 14,
+     "gs": 45,
+     "pts": 3
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "casa": "LIM",
+     "fora": "MOR",
+     "golos": [
+      1,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "AVS",
+     "fora": "VIZ",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "PEN",
+     "fora": "FAM",
+     "golos": [
+      0,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "GIL",
+     "fora": "DIO",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 1,
+     "casa": "SMA",
+     "fora": "VSB",
+     "golos": [
+      2,
+      9
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "BRB",
+     "fora": "MAE",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "MOR",
+     "fora": "BRB",
+     "golos": [
+      1,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "VIZ",
+     "fora": "LIM",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "FAM",
+     "fora": "AVS",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "DIO",
+     "fora": "PEN",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "VSB",
+     "fora": "GIL",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 2,
+     "casa": "MAE",
+     "fora": "SMA",
+     "golos": [
+      3,
+      0
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 3,
+     "casa": "MOR",
+     "fora": "VIZ",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "LIM",
+     "fora": "FAM",
+     "golos": [
+      1,
+      5
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "AVS",
+     "fora": "DIO",
+     "golos": [
+      4,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "PEN",
+     "fora": "VSB",
+     "golos": [
+      1,
+      6
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "GIL",
+     "fora": "MAE",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "BRB",
+     "fora": "SMA",
+     "golos": [
+      3,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "VIZ",
+     "fora": "BRB",
+     "golos": [
+      1,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "FAM",
+     "fora": "MOR",
+     "golos": [
+      2,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "DIO",
+     "fora": "LIM",
+     "golos": [
+      6,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "VSB",
+     "fora": "AVS",
+     "golos": [
+      4,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "MAE",
+     "fora": "PEN",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "SMA",
+     "fora": "GIL",
+     "golos": [
+      3,
+      7
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "VIZ",
+     "fora": "FAM",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "MOR",
+     "fora": "DIO",
+     "golos": [
+      6,
+      2
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 5,
+     "casa": "LIM",
+     "fora": "VSB",
+     "golos": [
+      1,
+      8
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 5,
+     "casa": "AVS",
+     "fora": "MAE",
+     "golos": [
+      3,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "PEN",
+     "fora": "SMA",
+     "golos": [
+      0,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "BRB",
+     "fora": "GIL",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 6,
+     "casa": "FAM",
+     "fora": "BRB",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "DIO",
+     "fora": "VIZ",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "VSB",
+     "fora": "MOR",
+     "golos": [
+      2,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "MAE",
+     "fora": "LIM",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "SMA",
+     "fora": "AVS",
+     "golos": [
+      3,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "GIL",
+     "fora": "PEN",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "FAM",
+     "fora": "DIO",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 7,
+     "casa": "VIZ",
+     "fora": "VSB",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "MOR",
+     "fora": "MAE",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "LIM",
+     "fora": "SMA",
+     "golos": [
+      2,
+      5
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "AVS",
+     "fora": "GIL",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "BRB",
+     "fora": "PEN",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 8,
+     "casa": "DIO",
+     "fora": "BRB",
+     "golos": null,
+     "data": null,
+     "desfecho": "D"
+    },
+    {
+     "j": 8,
+     "casa": "VSB",
+     "fora": "FAM",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "MAE",
+     "fora": "VIZ",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "SMA",
+     "fora": "MOR",
+     "golos": [
+      1,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "GIL",
+     "fora": "LIM",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "PEN",
+     "fora": "AVS",
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "DIO",
+     "fora": "VSB",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "FAM",
+     "fora": "MAE",
+     "golos": [
+      8,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "VIZ",
+     "fora": "SMA",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "MOR",
+     "fora": "GIL",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "LIM",
+     "fora": "PEN",
+     "golos": [
+      2,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "BRB",
+     "fora": "AVS",
+     "golos": [
+      6,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "BRB",
+     "fora": "VSB",
+     "golos": [
+      4,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "MAE",
+     "fora": "DIO",
+     "golos": [
+      3,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "SMA",
+     "fora": "FAM",
+     "golos": [
+      1,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "GIL",
+     "fora": "VIZ",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 10,
+     "casa": "PEN",
+     "fora": "MOR",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "AVS",
+     "fora": "LIM",
+     "golos": [
+      2,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "VSB",
+     "fora": "MAE",
+     "golos": [
+      7,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "DIO",
+     "fora": "SMA",
+     "golos": [
+      2,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "FAM",
+     "fora": "GIL",
+     "golos": null,
+     "data": null,
+     "desfecho": "D"
+    },
+    {
+     "j": 11,
+     "casa": "VIZ",
+     "fora": "PEN",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 11,
+     "casa": "MOR",
+     "fora": "AVS",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "LIM",
+     "fora": "BRB",
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
+    }
+   ],
+   "zona": "Os dois primeiros passam ao apuramento de campeão.",
+   "nota": ""
+  },
+  {
+   "id": "s27b",
+   "serie": "B",
+   "equipas": [
+    [
+     "ESP",
+     "SC Espinho",
+     "Espinho"
+    ],
+    [
+     "OLI",
+     "UD Oliveirense",
+     "Oliveirense"
+    ],
+    [
+     "RIO",
+     "Rio Ave FC B",
+     "Rio Ave B"
+    ],
+    [
+     "ANC",
+     "Ançã FC",
+     "Ançã"
+    ],
+    [
+     "ACV",
+     "Académico de Viseu FC",
+     "Académico Viseu"
+    ],
+    [
+     "TON",
+     "CD Tondela",
+     "Tondela"
+    ],
+    [
+     "BOA",
+     "Boavista FC",
+     "Boavista"
+    ],
+    [
+     "TAB",
+     "AD Taboeira",
+     "Taboeira"
+    ],
+    [
+     "SAJ",
+     "AD Sanjoanense",
+     "Sanjoanense"
+    ],
+    [
+     "LOU",
+     "Lusitânia de Lourosa FC",
+     "Lourosa"
+    ],
+    [
+     "GOU",
+     "CD Gouveia",
+     "Gouveia"
+    ],
+    [
+     "POB",
+     "FC Porto B",
+     "FC Porto B"
+    ]
+   ],
+   "tabela": [
+    {
+     "t": "POB",
+     "j": 11,
+     "v": 10,
+     "e": 1,
+     "d": 0,
+     "gm": null,
+     "gs": null,
+     "pts": 31
+    },
+    {
+     "t": "TON",
+     "j": 11,
+     "v": 8,
+     "e": 1,
+     "d": 2,
+     "gm": 25,
+     "gs": 13,
+     "pts": 25
+    },
+    {
+     "t": "ACV",
+     "j": 11,
+     "v": 5,
+     "e": 5,
+     "d": 1,
+     "gm": 15,
+     "gs": 8,
+     "pts": 20
+    },
+    {
+     "t": "SAJ",
+     "j": 11,
+     "v": 5,
+     "e": 2,
+     "d": 4,
+     "gm": 26,
+     "gs": 19,
+     "pts": 17
+    },
+    {
+     "t": "RIO",
+     "j": 11,
+     "v": 4,
+     "e": 3,
+     "d": 4,
+     "gm": 19,
+     "gs": 18,
+     "pts": 15
+    },
+    {
+     "t": "LOU",
+     "j": 11,
+     "v": 4,
+     "e": 3,
+     "d": 4,
+     "gm": null,
+     "gs": null,
+     "pts": 15
+    },
+    {
+     "t": "TAB",
+     "j": 11,
+     "v": 4,
+     "e": 1,
+     "d": 6,
+     "gm": 14,
+     "gs": 24,
+     "pts": 13
+    },
+    {
+     "t": "ANC",
+     "j": 11,
+     "v": 3,
+     "e": 3,
+     "d": 5,
+     "gm": 15,
+     "gs": 20,
+     "pts": 12
+    },
+    {
+     "t": "GOU",
+     "j": 11,
+     "v": 3,
+     "e": 3,
+     "d": 5,
+     "gm": 16,
+     "gs": 23,
+     "pts": 12
+    },
+    {
+     "t": "OLI",
+     "j": 11,
+     "v": 3,
+     "e": 2,
+     "d": 6,
+     "gm": 10,
+     "gs": 19,
+     "pts": 11
+    },
+    {
+     "t": "ESP",
+     "j": 11,
+     "v": 1,
+     "e": 4,
+     "d": 6,
+     "gm": 13,
+     "gs": 27,
+     "pts": 7
+    },
+    {
+     "t": "BOA",
+     "j": 11,
+     "v": 1,
+     "e": 2,
+     "d": 8,
+     "gm": 10,
+     "gs": 21,
+     "pts": 5
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "casa": "ESP",
+     "fora": "RIO",
+     "golos": [
+      0,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "LOU",
+     "fora": "ACV",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "TAB",
+     "fora": "BOA",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "TON",
+     "fora": "SAJ",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "ANC",
+     "fora": "GOU",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "POB",
+     "fora": "OLI",
+     "golos": [
+      5,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "RIO",
+     "fora": "POB",
+     "golos": [
+      0,
+      5
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "ACV",
+     "fora": "ESP",
+     "golos": [
+      4,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "BOA",
+     "fora": "LOU",
+     "golos": [
+      6,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "SAJ",
+     "fora": "TAB",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "GOU",
+     "fora": "TON",
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "OLI",
+     "fora": "ANC",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "RIO",
+     "fora": "ACV",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "ESP",
+     "fora": "BOA",
+     "golos": [
+      3,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "LOU",
+     "fora": "SAJ",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "TAB",
+     "fora": "GOU",
+     "golos": [
+      4,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "TON",
+     "fora": "OLI",
+     "golos": [
+      3,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "POB",
+     "fora": "ANC",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "ACV",
+     "fora": "POB",
+     "golos": [
+      0,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "BOA",
+     "fora": "RIO",
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "SAJ",
+     "fora": "ESP",
+     "golos": [
+      5,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "GOU",
+     "fora": "LOU",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "OLI",
+     "fora": "TAB",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "ANC",
+     "fora": "TON",
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "ACV",
+     "fora": "BOA",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "RIO",
+     "fora": "SAJ",
+     "golos": [
+      3,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "ESP",
+     "fora": "GOU",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "LOU",
+     "fora": "OLI",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "TAB",
+     "fora": "ANC",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "POB",
+     "fora": "TON",
+     "golos": [
+      4,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "BOA",
+     "fora": "POB",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "SAJ",
+     "fora": "ACV",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "GOU",
+     "fora": "RIO",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "OLI",
+     "fora": "ESP",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "ANC",
+     "fora": "LOU",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "TON",
+     "fora": "TAB",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "BOA",
+     "fora": "SAJ",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "ACV",
+     "fora": "GOU",
+     "golos": [
+      0,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "RIO",
+     "fora": "OLI",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "ESP",
+     "fora": "ANC",
+     "golos": [
+      1,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "LOU",
+     "fora": "TON",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "POB",
+     "fora": "TAB",
+     "golos": [
+      6,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "SAJ",
+     "fora": "POB",
+     "golos": [
+      0,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "GOU",
+     "fora": "BOA",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "OLI",
+     "fora": "ACV",
+     "golos": [
+      0,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "ANC",
+     "fora": "RIO",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "TON",
+     "fora": "ESP",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "TAB",
+     "fora": "LOU",
+     "golos": [
+      2,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "SAJ",
+     "fora": "GOU",
+     "golos": [
+      5,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "BOA",
+     "fora": "OLI",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "ACV",
+     "fora": "ANC",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "RIO",
+     "fora": "TON",
+     "golos": [
+      3,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "ESP",
+     "fora": "TAB",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 9,
+     "casa": "POB",
+     "fora": "LOU",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "POB",
+     "fora": "GOU",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 10,
+     "casa": "OLI",
+     "fora": "SAJ",
+     "golos": [
+      0,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "ANC",
+     "fora": "BOA",
+     "golos": [
+      0,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "TON",
+     "fora": "ACV",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "TAB",
+     "fora": "RIO",
+     "golos": [
+      1,
+      5
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "LOU",
+     "fora": "ESP",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 11,
+     "casa": "GOU",
+     "fora": "OLI",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "SAJ",
+     "fora": "ANC",
+     "golos": [
+      6,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "BOA",
+     "fora": "TON",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "ACV",
+     "fora": "TAB",
+     "golos": [
+      3,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "RIO",
+     "fora": "LOU",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "ESP",
+     "fora": "POB",
+     "golos": null,
+     "data": null,
+     "desfecho": "D"
+    }
+   ],
+   "zona": "Os dois primeiros passam ao apuramento de campeão.",
+   "nota": ""
+  },
+  {
+   "id": "s27c",
+   "serie": "C",
+   "equipas": [
+    [
+     "SPB",
+     "Sporting CP B",
+     "Sporting CP B"
+    ],
+    [
+     "BOR",
+     "SC Borbense",
+     "Borbense"
+    ],
+    [
+     "CAR",
+     "SL Cartaxo",
+     "Cartaxo"
+    ],
+    [
+     "SAN",
+     "Académica de Santarém",
+     "Ac. Santarém"
+    ],
+    [
+     "MRZ",
+     "SCL Marrazes",
+     "Marrazes"
+    ],
+    [
+     "MAR",
+     "CS Marítimo",
+     "Marítimo"
+    ],
+    [
+     "ACA",
+     "Académica de Coimbra SF",
+     "Académica SF"
+    ],
+    [
+     "ARR",
+     "Sport Arronches e Benfica",
+     "Arronches"
+    ],
+    [
+     "SER",
+     "GD Vitória de Sernache",
+     "Vit. Sernache"
+    ],
+    [
+     "CAL",
+     "Caldas SC",
+     "Caldas"
+    ],
+    [
+     "UDL",
+     "UD Leiria",
+     "UD Leiria"
+    ],
+    [
+     "CAD",
+     "CADE Entroncamento",
+     "CADE"
+    ]
+   ],
+   "tabela": [
+    {
+     "t": "SPB",
+     "j": 11,
+     "v": 9,
+     "e": 2,
+     "d": 0,
+     "gm": null,
+     "gs": null,
+     "pts": 29
+    },
+    {
+     "t": "UDL",
+     "j": 11,
+     "v": 7,
+     "e": 4,
+     "d": 0,
+     "gm": 25,
+     "gs": 9,
+     "pts": 25
+    },
+    {
+     "t": "SAN",
+     "j": 11,
+     "v": 7,
+     "e": 2,
+     "d": 2,
+     "gm": 28,
+     "gs": 12,
+     "pts": 23
+    },
+    {
+     "t": "MAR",
+     "j": 10,
+     "v": 6,
+     "e": 3,
+     "d": 1,
+     "gm": 20,
+     "gs": 12,
+     "pts": 21
+    },
+    {
+     "t": "MRZ",
+     "j": 11,
+     "v": 5,
+     "e": 3,
+     "d": 3,
+     "gm": null,
+     "gs": null,
+     "pts": 18
+    },
+    {
+     "t": "ACA",
+     "j": 10,
+     "v": 4,
+     "e": 3,
+     "d": 3,
+     "gm": 16,
+     "gs": 15,
+     "pts": 15
+    },
+    {
+     "t": "CAR",
+     "j": 11,
+     "v": 4,
+     "e": 2,
+     "d": 5,
+     "gm": 20,
+     "gs": 21,
+     "pts": 14
+    },
+    {
+     "t": "CAL",
+     "j": 11,
+     "v": 4,
+     "e": 2,
+     "d": 5,
+     "gm": 21,
+     "gs": 24,
+     "pts": 14
+    },
+    {
+     "t": "BOR",
+     "j": 11,
+     "v": 2,
+     "e": 2,
+     "d": 7,
+     "gm": 16,
+     "gs": 26,
+     "pts": 8
+    },
+    {
+     "t": "SER",
+     "j": 11,
+     "v": 2,
+     "e": 1,
+     "d": 8,
+     "gm": 9,
+     "gs": 27,
+     "pts": 7
+    },
+    {
+     "t": "CAD",
+     "j": 11,
+     "v": 1,
+     "e": 4,
+     "d": 6,
+     "gm": null,
+     "gs": null,
+     "pts": 7
+    },
+    {
+     "t": "ARR",
+     "j": 11,
+     "v": 0,
+     "e": 0,
+     "d": 11,
+     "gm": 7,
+     "gs": 37,
+     "pts": 0
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "casa": "SPB",
+     "fora": "CAR",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "CAL",
+     "fora": "MRZ",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "ARR",
+     "fora": "ACA",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "MAR",
+     "fora": "SER",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "SAN",
+     "fora": "UDL",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "CAD",
+     "fora": "BOR",
+     "golos": [
+      3,
+      3
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 2,
+     "casa": "CAR",
+     "fora": "CAD",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "MRZ",
+     "fora": "SPB",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "ACA",
+     "fora": "CAL",
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "SER",
+     "fora": "ARR",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "UDL",
+     "fora": "MAR",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "BOR",
+     "fora": "SAN",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "CAR",
+     "fora": "MRZ",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "SPB",
+     "fora": "ACA",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "CAL",
+     "fora": "SER",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "ARR",
+     "fora": "UDL",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "MAR",
+     "fora": "BOR",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "CAD",
+     "fora": "SAN",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "MRZ",
+     "fora": "CAD",
+     "golos": [
+      3,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "ACA",
+     "fora": "CAR",
+     "golos": [
+      3,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "SER",
+     "fora": "SPB",
+     "golos": [
+      1,
+      5
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "UDL",
+     "fora": "CAL",
+     "golos": [
+      5,
+      2
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 4,
+     "casa": "BOR",
+     "fora": "ARR",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "SAN",
+     "fora": "MAR",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "MRZ",
+     "fora": "ACA",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "CAR",
+     "fora": "SER",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "SPB",
+     "fora": "UDL",
+     "golos": [
+      0,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "CAL",
+     "fora": "BOR",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "ARR",
+     "fora": "SAN",
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "CAD",
+     "fora": "MAR",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "ACA",
+     "fora": "CAD",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "SER",
+     "fora": "MRZ",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "UDL",
+     "fora": "CAR",
+     "golos": [
+      5,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "BOR",
+     "fora": "SPB",
+     "golos": [
+      1,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "SAN",
+     "fora": "CAL",
+     "golos": [
+      3,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "MAR",
+     "fora": "ARR",
+     "golos": [
+      5,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "ACA",
+     "fora": "SER",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "MRZ",
+     "fora": "UDL",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "CAR",
+     "fora": "BOR",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 7,
+     "casa": "SPB",
+     "fora": "SAN",
+     "golos": [
+      5,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "CAL",
+     "fora": "MAR",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "CAD",
+     "fora": "ARR",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 8,
+     "casa": "SER",
+     "fora": "CAD",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 8,
+     "casa": "UDL",
+     "fora": "ACA",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "BOR",
+     "fora": "MRZ",
+     "golos": null,
+     "data": null,
+     "desfecho": "D"
+    },
+    {
+     "j": 8,
+     "casa": "SAN",
+     "fora": "CAR",
+     "golos": [
+      3,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "MAR",
+     "fora": "SPB",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "ARR",
+     "fora": "CAL",
+     "golos": [
+      0,
+      5
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 9,
+     "casa": "SER",
+     "fora": "UDL",
+     "golos": [
+      0,
+      5
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "ACA",
+     "fora": "BOR",
+     "golos": [
+      5,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "MRZ",
+     "fora": "SAN",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "CAR",
+     "fora": "MAR",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "SPB",
+     "fora": "ARR",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 9,
+     "casa": "CAD",
+     "fora": "CAL",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "CAD",
+     "fora": "UDL",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "BOR",
+     "fora": "SER",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 10,
+     "casa": "SAN",
+     "fora": "ACA",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "MAR",
+     "fora": "MRZ",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "ARR",
+     "fora": "CAR",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "CAL",
+     "fora": "SPB",
+     "golos": [
+      0,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "UDL",
+     "fora": "BOR",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "SER",
+     "fora": "SAN",
+     "golos": [
+      1,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "MRZ",
+     "fora": "ARR",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "CAR",
+     "fora": "CAL",
+     "golos": [
+      5,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "SPB",
+     "fora": "CAD",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    }
+   ],
+   "zona": "Os dois primeiros passam ao apuramento de campeão. O Sporting CP B ganhou a série, mas não segue: só podem seguir três equipas B, e havia quatro em lugar de apuramento. Entrou a Académica de Santarém, 3.ª.",
+   "nota": "De Académica SF–Marítimo (11.ª) só se sabe que o Marítimo não ganhou, por ter ficado atrás da Académica de Santarém; por isso, as duas aparecem com 10 jogos."
+  },
+  {
+   "id": "s27d",
+   "serie": "D",
+   "equipas": [
+    [
+     "BEL",
+     "CF Os Belenenses",
+     "Belenenses"
+    ],
+    [
+     "OEI",
+     "AD Oeiras",
+     "Oeiras"
+    ],
+    [
+     "EST",
+     "CF Estrela da Amadora",
+     "Estrela Amadora"
+    ],
+    [
+     "FAR",
+     "SC Farense",
+     "Farense"
+    ],
+    [
+     "JUV",
+     "Juventude SC (Évora)",
+     "Juventude Évora"
+    ],
+    [
+     "DES",
+     "Despertar SC (Beja)",
+     "Despertar"
+    ],
+    [
+     "POR",
+     "Portimonense SC",
+     "Portimonense"
+    ],
+    [
+     "ALM",
+     "AD Almada 2015",
+     "Almada 2015"
+    ],
+    [
+     "AEF",
+     "AEF Faro",
+     "AEF Faro"
+    ],
+    [
+     "VAS",
+     "Vasco da Gama AC (Sines)",
+     "Vasco da Gama"
+    ],
+    [
+     "LDC",
+     "Louletano DC",
+     "Louletano"
+    ],
+    [
+     "SLB",
+     "SL Benfica B",
+     "SL Benfica B"
+    ]
+   ],
+   "tabela": [
+    {
+     "t": "SLB",
+     "j": 11,
+     "v": 10,
+     "e": 0,
+     "d": 1,
+     "gm": 50,
+     "gs": 12,
+     "pts": 30
+    },
+    {
+     "t": "BEL",
+     "j": 11,
+     "v": 8,
+     "e": 1,
+     "d": 2,
+     "gm": 27,
+     "gs": 11,
+     "pts": 25
+    },
+    {
+     "t": "LDC",
+     "j": 11,
+     "v": 8,
+     "e": 0,
+     "d": 3,
+     "gm": 28,
+     "gs": 16,
+     "pts": 24
+    },
+    {
+     "t": "FAR",
+     "j": 11,
+     "v": 7,
+     "e": 2,
+     "d": 2,
+     "gm": 30,
+     "gs": 17,
+     "pts": 23
+    },
+    {
+     "t": "EST",
+     "j": 11,
+     "v": 7,
+     "e": 0,
+     "d": 4,
+     "gm": 33,
+     "gs": 15,
+     "pts": 21
+    },
+    {
+     "t": "OEI",
+     "j": 11,
+     "v": 6,
+     "e": 1,
+     "d": 4,
+     "gm": 18,
+     "gs": 15,
+     "pts": 19
+    },
+    {
+     "t": "POR",
+     "j": 11,
+     "v": 5,
+     "e": 0,
+     "d": 6,
+     "gm": 18,
+     "gs": 21,
+     "pts": 15
+    },
+    {
+     "t": "DES",
+     "j": 11,
+     "v": 3,
+     "e": 2,
+     "d": 6,
+     "gm": 18,
+     "gs": 33,
+     "pts": 11
+    },
+    {
+     "t": "AEF",
+     "j": 11,
+     "v": 3,
+     "e": 1,
+     "d": 7,
+     "gm": 16,
+     "gs": 30,
+     "pts": 10
+    },
+    {
+     "t": "ALM",
+     "j": 11,
+     "v": 2,
+     "e": 2,
+     "d": 7,
+     "gm": 15,
+     "gs": 22,
+     "pts": 8
+    },
+    {
+     "t": "VAS",
+     "j": 11,
+     "v": 1,
+     "e": 1,
+     "d": 9,
+     "gm": 19,
+     "gs": 50,
+     "pts": 4
+    },
+    {
+     "t": "JUV",
+     "j": 11,
+     "v": 0,
+     "e": 2,
+     "d": 9,
+     "gm": 15,
+     "gs": 45,
+     "pts": 2
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "casa": "BEL",
+     "fora": "EST",
+     "golos": [
+      4,
+      2
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 1,
+     "casa": "VAS",
+     "fora": "JUV",
+     "golos": [
+      6,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "ALM",
+     "fora": "POR",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 1,
+     "casa": "DES",
+     "fora": "AEF",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "FAR",
+     "fora": "LDC",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "SLB",
+     "fora": "OEI",
+     "golos": [
+      7,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "EST",
+     "fora": "SLB",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "JUV",
+     "fora": "BEL",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "POR",
+     "fora": "VAS",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "AEF",
+     "fora": "ALM",
+     "golos": [
+      0,
+      0
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 2,
+     "casa": "LDC",
+     "fora": "DES",
+     "golos": [
+      7,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "OEI",
+     "fora": "FAR",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 3,
+     "casa": "EST",
+     "fora": "JUV",
+     "golos": [
+      7,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "BEL",
+     "fora": "POR",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 3,
+     "casa": "VAS",
+     "fora": "AEF",
+     "golos": [
+      3,
+      5
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "ALM",
+     "fora": "LDC",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "DES",
+     "fora": "OEI",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "SLB",
+     "fora": "FAR",
+     "golos": [
+      6,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "JUV",
+     "fora": "SLB",
+     "golos": [
+      1,
+      5
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "POR",
+     "fora": "EST",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "AEF",
+     "fora": "BEL",
+     "golos": [
+      0,
+      5
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "LDC",
+     "fora": "VAS",
+     "golos": [
+      5,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "OEI",
+     "fora": "ALM",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "FAR",
+     "fora": "DES",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "JUV",
+     "fora": "POR",
+     "golos": [
+      2,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "EST",
+     "fora": "AEF",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "BEL",
+     "fora": "LDC",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "VAS",
+     "fora": "OEI",
+     "golos": [
+      0,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "ALM",
+     "fora": "FAR",
+     "golos": [
+      1,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "SLB",
+     "fora": "DES",
+     "golos": [
+      6,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "POR",
+     "fora": "SLB",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "AEF",
+     "fora": "JUV",
+     "golos": [
+      5,
+      0
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 6,
+     "casa": "LDC",
+     "fora": "EST",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "OEI",
+     "fora": "BEL",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "FAR",
+     "fora": "VAS",
+     "golos": [
+      5,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "DES",
+     "fora": "ALM",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "POR",
+     "fora": "AEF",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 7,
+     "casa": "JUV",
+     "fora": "LDC",
+     "golos": null,
+     "data": null,
+     "desfecho": "D"
+    },
+    {
+     "j": 7,
+     "casa": "EST",
+     "fora": "OEI",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "BEL",
+     "fora": "FAR",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "VAS",
+     "fora": "DES",
+     "golos": null,
+     "data": null,
+     "desfecho": "E"
+    },
+    {
+     "j": 7,
+     "casa": "SLB",
+     "fora": "ALM",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "AEF",
+     "fora": "SLB",
+     "golos": [
+      1,
+      6
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "LDC",
+     "fora": "POR",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 8,
+     "casa": "OEI",
+     "fora": "JUV",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 8,
+     "casa": "FAR",
+     "fora": "EST",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "DES",
+     "fora": "BEL",
+     "golos": null,
+     "data": null,
+     "desfecho": "E"
+    },
+    {
+     "j": 8,
+     "casa": "ALM",
+     "fora": "VAS",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 9,
+     "casa": "AEF",
+     "fora": "LDC",
+     "golos": null,
+     "data": null,
+     "desfecho": "D"
+    },
+    {
+     "j": 9,
+     "casa": "POR",
+     "fora": "OEI",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "JUV",
+     "fora": "FAR",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "EST",
+     "fora": "DES",
+     "golos": [
+      4,
+      1
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 9,
+     "casa": "BEL",
+     "fora": "ALM",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 9,
+     "casa": "SLB",
+     "fora": "VAS",
+     "golos": [
+      7,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "SLB",
+     "fora": "LDC",
+     "golos": [
+      3,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "OEI",
+     "fora": "AEF",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "FAR",
+     "fora": "POR",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 10,
+     "casa": "DES",
+     "fora": "JUV",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 10,
+     "casa": "ALM",
+     "fora": "EST",
+     "golos": [
+      2,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "VAS",
+     "fora": "BEL",
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "LDC",
+     "fora": "OEI",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "AEF",
+     "fora": "FAR",
+     "golos": null,
+     "data": null,
+     "desfecho": "D"
+    },
+    {
+     "j": 11,
+     "casa": "POR",
+     "fora": "DES",
+     "golos": null,
+     "data": null,
+     "desfecho": "D"
+    },
+    {
+     "j": 11,
+     "casa": "JUV",
+     "fora": "ALM",
+     "golos": [
+      4,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "EST",
+     "fora": "VAS",
+     "golos": [
+      10,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "BEL",
+     "fora": "SLB",
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
+    }
+   ],
+   "zona": "Os dois primeiros passam ao apuramento de campeão.",
+   "nota": "A tabela dá 12 golos sofridos ao SL Benfica B, mas os resultados publicados somam 11: há uma diferença de um golo por esclarecer."
+  }
+ ],
+ "tecnica": {
+  "UDL": {
+   "l": [
+    [
+     "Sandro Jorge",
+     "Treinador"
+    ],
+    [
+     "João Germano",
+     "Treinador adjunto"
+    ],
+    [
+     "Fernando Capitão",
+     "Treinador adjunto"
+    ],
+    [
+     "Jeremy Pereira",
+     "Treinador de guarda-redes"
+    ]
+   ],
+   "f": "zerozero"
+  },
+  "LDC": {
+   "l": [
+    [
+     "Gianni Valério",
+     "Treinador"
+    ]
+   ],
+   "f": "zerozero"
+  },
+  "BOA": {
+   "l": [
+    [
+     "Rui Sousa",
+     "Treinador"
+    ]
+   ],
+   "f": "zerozero"
+  },
+  "ALM": {
+   "l": [
+    [
+     "André Alcântara",
+     "Treinador"
+    ]
+   ],
+   "f": "zerozero"
+  },
+  "VIZ": {
+   "l": [
+    [
+     "Simão Barros",
+     "Treinador"
+    ]
+   ],
+   "f": "fcvizela.pt, 28/07/2026"
+  },
+  "ACA": {
+   "l": [
+    [
+     "Diogo Esteves",
+     "Treinador"
+    ]
+   ],
+   "f": "zerozero"
+  },
+  "FAR": {
+   "l": [
+    [
+     "Zé Teixeira",
+     "Treinador"
+    ]
+   ],
+   "f": "zerozero"
+  },
+  "MAE": {
+   "l": [
+    [
+     "Honório Martins",
+     "Treinador"
+    ]
+   ],
+   "f": "mdb.pt, novembro de 2026"
+  }
+ },
+ "fase3": {
+  "campeao": {
+   "extra": [
+    [
+     "AND",
+     "CF Andorinha",
+     "Andorinha",
+     "Madeira"
+    ],
+    [
+     "STC",
+     "CD Santa Clara",
+     "Santa Clara",
+     "Açores"
+    ]
+   ],
+   "equipas": [
+    "BRB",
+    "GIL",
+    "POB",
+    "TON",
+    "UDL",
+    "SAN",
+    "SLB",
+    "BEL",
+    "AND",
+    "STC"
+   ],
+   "inicio": "2027-01-10",
+   "jogos": [
+    [
+     "2027-01-10",
+     "POB",
+     "GIL",
+     null
+    ],
+    [
+     "2027-01-10",
+     "BEL",
+     "SAN",
+     null
+    ]
+   ],
+   "texto": "Dez equipas: oito da primeira fase, o Andorinha pela Madeira e o Santa Clara pelos Açores. Sobem três à I Divisão. Começa a 10 de janeiro; faltam confirmar três jogos da 1.ª jornada."
+  },
+  "manutencao": {
+   "inicio": "2027-01-09",
+   "jogos": [
+    [
+     "2027-01-10",
+     "AVS",
+     "VSB",
+     null
+    ],
+    [
+     "2027-01-10",
+     "MOR",
+     "VIZ",
+     null
+    ],
+    [
+     "2027-01-10",
+     "LIM",
+     "SMA",
+     null
+    ],
+    [
+     "2027-01-10",
+     "FAM",
+     "MAE",
+     null
+    ],
+    [
+     "2027-01-10",
+     "SAJ",
+     "PEN",
+     null
+    ],
+    [
+     "2027-01-10",
+     "RIO",
+     "ESP",
+     null
+    ],
+    [
+     "2027-01-10",
+     "LOU",
+     "DIO",
+     null
+    ],
+    [
+     "2027-01-10",
+     "ACA",
+     "CAD",
+     null
+    ],
+    [
+     "2027-01-10",
+     "CAL",
+     "OEI",
+     null
+    ],
+    [
+     "2027-01-10",
+     "EST",
+     "CAR",
+     null
+    ],
+    [
+     "2027-01-10",
+     "BOR",
+     "ARR",
+     null
+    ],
+    [
+     "2027-01-10",
+     "SPB",
+     "MAR",
+     null
+    ],
+    [
+     "2027-01-10",
+     "LDC",
+     "JUV",
+     null
+    ],
+    [
+     "2027-01-10",
+     "POR",
+     "AEF",
+     null
+    ],
+    [
+     "2027-01-10",
+     "FAR",
+     "DES",
+     null
+    ]
+   ],
+   "series": [
+    {
+     "nome": "Série 1",
+     "equipas": [
+      "VSB",
+      "MOR",
+      "FAM",
+      "AVS",
+      "VIZ",
+      "SMA",
+      "MAE",
+      "LIM"
+     ]
+    },
+    {
+     "nome": "Série 2",
+     "equipas": [
+      "SAJ",
+      "RIO",
+      "LOU",
+      "PEN",
+      "OLI",
+      "ESP",
+      "DIO",
+      "BOA"
+     ]
+    },
+    {
+     "nome": "Série 3",
+     "equipas": [
+      "ACV",
+      "ACA",
+      "MRZ",
+      "TAB",
+      "ANC",
+      "GOU",
+      "SER",
+      "CAD"
+     ]
+    },
+    {
+     "nome": "Série 4",
+     "equipas": [
+      "SPB",
+      "MAR",
+      "EST",
+      "OEI",
+      "CAR",
+      "CAL",
+      "BOR",
+      "ARR"
+     ]
+    },
+    {
+     "nome": "Série 5",
+     "equipas": [
+      "LDC",
+      "FAR",
+      "POR",
+      "DES",
+      "AEF",
+      "ALM",
+      "VAS",
+      "JUV"
+     ]
+    }
+   ],
+   "texto": "As outras 40 equipas jogam em cinco séries de oito. Descem 18: as três últimas de cada série e os três piores quintos lugares. Começa no fim de semana de 9 e 10 de janeiro. A composição das Séries 1 e 2 foi deduzida dos jogos marcados e está por confirmar."
+  }
+ }
+}

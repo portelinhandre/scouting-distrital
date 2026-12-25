@@ -126,3 +126,14 @@ Ficheiros próprios: `base/sub17.json` (dados) → `python3 ferramentas/sub17.py
   - O motor calcula as tabelas e põe os jogos na página de cada equipa e em #s17f. Não cries uma prova nova.
 - **Fontes que resultam por pesquisa** (modo "extended", com `allowed_domains`): ojogo.pt e sapo.pt ("Juvenis: resultados, classificação e próxima jornada", com os pares de clubes; Real SC aparece como "Real Massamá"); páginas de equipa e de treinador no zerozero.pt; fpf.pt; slbenfica.pt, cdnacional.pt, fcporto.ws, osetubalense.com. Cuidado com as épocas anteriores e com as equipas B.
 - Treinador por confirmar: Rio Ave, Beira-Mar, Casa Pia e Amora.
+
+## Nacional Sub-17, II Divisão (FPF)
+
+Ficheiros próprios: `base/sub17b.json` (dados) → `python3 ferramentas/sub17b.py AAAA-MM-DD` → `sub17b.json` (o que a página lê). Mesmas regras dos sub-15: só pesquisa normal, só dados de equipa, nunca nomes de jogadores, só a época 2026/27. Os emblemas são `emblemas/S27-XXX.png`; sem ficheiro, a página mostra a sigla.
+
+- Primeira fase concluída a 6/12/2026: quatro séries de 12 equipas, 11 jornadas. `deduzido: true` marca um resultado único que cumpre as tabelas publicadas; `desfecho` (V, E ou D da equipa da casa) marca um jogo em que falta só o marcador. Na tabela, `gm` e `gs` ficam os dois a `null` enquanto o total de golos não for certo.
+- Marcadores por fechar: os jogos com `golos: null`. De Académica SF–Marítimo (11.ª) nem o desfecho se sabe, por isso as duas aparecem com 10 jogos: ao encontrar o resultado, acrescenta-o e corrige as duas linhas da tabela e a nota da Série C.
+- Série D: a tabela dá 12 golos sofridos ao SL Benfica B e os resultados somam 11. A exceção está no motor (`t=='SLB'`); quando se descobrir o jogo errado, corrige-o e tira a exceção e a nota.
+- 2.ª fase (`fase3`), a partir de 9–10/1/2027. `campeao`: dez equipas, com o Andorinha (Madeira) e o Santa Clara (Açores), indicados pelo utilizador; sobem três. `manutencao`: cinco séries de oito, descem 18. As Séries 1 e 2 foram deduzidas dos jogos marcados: confirma-as e, se mudarem, corrige também o texto. Jogos: `[data, casa, fora, golos ou null]`; o motor recusa jogos entre equipas de grupos diferentes.
+- Siglas: SAJ é a Sanjoanense e SAN a Académica de Santarém; LOU é o Lourosa e LDC o Louletano; MAR é o Marítimo e MRZ o Marrazes.
+- Emblemas em falta: MAE, SMA, PEN, DIO, ESP, GOU, BOR, CAR, ARR, CAD, OEI, EST, DES, ALM, AEF e AND.
