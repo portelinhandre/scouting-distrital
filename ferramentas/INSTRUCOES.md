@@ -141,3 +141,17 @@ Ficheiros próprios: `base/sub17b.json` (dados) → `python3 ferramentas/sub17b.
 - 2.ª fase (`fase3`), a partir de 9–10/1/2027. `campeao`: dez equipas, com o Andorinha (Madeira) e o Santa Clara (Açores), indicados pelo utilizador; sobem três. `manutencao`: cinco séries de oito, descem 18. As Séries 1 e 2 foram deduzidas dos jogos marcados: confirma-as e, se mudarem, corrige também o texto. Jogos: `[data, casa, fora, golos ou null]`; o motor recusa jogos entre equipas de grupos diferentes.
 - Siglas: SAJ é a Sanjoanense e SAN a Académica de Santarém; LOU é o Lourosa e LDC o Louletano; MAR é o Marítimo e MRZ o Marrazes.
 - Emblemas em falta: SMA, DIO, OEI e ALM.
+
+## Nacional Sub-19, II Divisão (FPF)
+
+Ficheiros próprios: `base/sub19b.json` (dados) → `python3 ferramentas/sub19b.py AAAA-MM-DD` → `sub19b.json` (o que a página lê). Mesmas regras dos sub-15: só pesquisa normal, só dados de equipa, nunca nomes de jogadores, só a época 2026/27. Os emblemas são `emblemas/S29-XXX.png`; sem ficheiro, a página mostra a sigla.
+
+- Primeira fase concluída a 19/12/2026: quatro séries de 12 equipas, 11 jornadas. `deduzido` e `desfecho` como no Sub-17, II Divisão.
+- `jornada` é a última com tabela completa: 11 na Série D e 10 nas Séries A, B e C, por não se conhecerem os outros resultados da 11.ª. Quando se conhecerem, acrescenta-os a `resultados`, passa `jornada` a 11 e atualiza `tabela`.
+- `parcial: true` numa linha da tabela (Série C): contam só os resultados conhecidos. Tira a marca quando a linha ficar completa.
+- Série B: o Boavista desistiu (`desistiu`) e os jogos dele foram anulados. A sigla BOA mantém-se em `equipas` só para o calendário por matriz bater certo.
+- Série D: Montijo–Lusitano (10.ª) foi noticiado como 1–0, mas a classificação do Jornal de Desporto dá um ponto a cada um. Está como empate sem marcador; se se confirmar outro resultado, corrige também a tabela e a nota.
+- 2.ª fase (`fase3`), a partir de 9/1/2027. `campeao` é a fase de subida: dez equipas, uma volta, nove jornadas, com o Marítimo (Madeira) e o União Micaelense (Açores). `manutencao`: cinco séries a duas voltas; descem as três últimas de cada uma e os três piores quintos. Jogos: `[data ou null, casa, fora, golos ou null, jornada]`. Falta o calendário da Série B: a matriz publicada não bate com os dois jogos anunciados pelo Nacional. Falta também a segunda volta das outras.
+- Fontes: jornaldedesporto.pt (Série D, com resultados e classificação), jovenspromessas.pt (sorteio), acores.rtp.pt (Lusitânia), cdnacional.pt e, por pesquisa, sofascore.com e besoccer.com.
+- Siglas: SAN é a Sanjoanense e SAT a Académica de Santarém; MRV o Marialvas e MNH o Marinhas; LOU o Lourosa e LDC o Louletano; LUS o Lusitânia (Açores) e LGC o Lusitano de Évora; COI o Comércio e Indústria.
+- Emblemas em falta: MNH, STM e CON.
