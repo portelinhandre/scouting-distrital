@@ -136,4 +136,4 @@ Ficheiros próprios: `base/sub17b.json` (dados) → `python3 ferramentas/sub17b.
 - Série D: a tabela dá 12 golos sofridos ao SL Benfica B e os resultados somam 11. A exceção está no motor (`t=='SLB'`); quando se descobrir o jogo errado, corrige-o e tira a exceção e a nota.
 - 2.ª fase (`fase3`), a partir de 9–10/1/2027. `campeao`: dez equipas, com o Andorinha (Madeira) e o Santa Clara (Açores), indicados pelo utilizador; sobem três. `manutencao`: cinco séries de oito, descem 18. As Séries 1 e 2 foram deduzidas dos jogos marcados: confirma-as e, se mudarem, corrige também o texto. Jogos: `[data, casa, fora, golos ou null]`; o motor recusa jogos entre equipas de grupos diferentes.
 - Siglas: SAJ é a Sanjoanense e SAN a Académica de Santarém; LOU é o Lourosa e LDC o Louletano; MAR é o Marítimo e MRZ o Marrazes.
-- Emblemas em falta: MAE, SMA, PEN, DIO, ESP, GOU, BOR, CAR, ARR, CAD, OEI, EST, DES, ALM, AEF e AND.
+- Emblemas em falta: SMA, DIO, OEI e ALM.
