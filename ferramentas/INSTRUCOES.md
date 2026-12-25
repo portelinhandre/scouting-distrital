@@ -114,3 +114,15 @@ Prova à parte: `base/nacional.json` (dados) → `python3 ferramentas/nacional.p
 - **Equipamentos** das 76 equipas em `base/equipamentos_nac.json`, por sigla: `equipamentos`, `marca` e `equip_nota` (fonte e data). O formato é o do distrital. `Principal` só com fonte oficial, com fotografia de um jogo em casa ou com vários jogos; senão, o tipo é `Usado em jogo`. As equipas B usam o equipamento da equipa principal do clube. Quando a fonte é de outra época, a descrição di-lo.
   - Fontes que abrem: lojas e sites oficiais dos clubes, loja da Desportiva e as fotografias de jogo dos jornais regionais. A radioavfm.net (Ovarense e Florgrade, Série 2), diarioleiria.pt e almeirinense.com têm fotografias dos adversários. Identifica a equipa pela data e pelo adversário em `nacional.json` e, se possível, pelo nome na camisola. Football Kit Archive, Lacatoni e zerozero: só por pesquisa.
   - Cada semana, se aparecer uma fotografia ou loja que resolva um `[por confirmar]`, completa-o e atualiza a nota. Sem fonte, não mexas.
+
+## Nacional Sub-17, I Divisão (FPF)
+
+Ficheiros próprios: `base/sub17.json` (dados) → `python3 ferramentas/sub17.py AAAA-MM-DD` → `sub17.json` (o que a página lê). Mesmas regras dos sub-15: só pesquisa normal, só dados de equipa, nunca nomes de jogadores, só a época 2026/27. Os emblemas são `emblemas/S17-XXX.png`: o motor precisa de os encontrar.
+
+- **Primeira fase: concluída** (2 séries de 10, 18 jornadas). Só falta o marcador de três jogos da Série Sul: TOR-VFC (J8), AMO-TOR (J14) e VFC-AMO (J15). `desfecho` diz quem ganhou, visto da equipa da casa (V, E ou D). Quando houver marcador com fonte, preenche `golos` e apaga `desfecho`. Pelas contas, são 1-0, 0-1 e 1-1 ou 2-1, 1-2 e 0-0. Os golos publicados do Torreense (22-27) não batem com nenhuma das duas hipóteses: se aparecer outra tabela, confirma-os. `deduzido` marca resultados sem notícia direta, os únicos possíveis com as tabelas.
+- **2.ª fase** (`fase2`), a acompanhar todas as semanas a partir de 9/1/2027. Cada jogo é `[jornada, data, casa, fora, golos]`, com `null` onde não se sabe.
+  - `campeao`: calendário completo, do sorteio de 23/12/2026 (O Jogo). Preenche os `golos`, e as datas da 2.ª volta que estão a `null`. Se um jogo mudar de dia, muda a data.
+  - `manutencao`: só há a 1.ª jornada e dois jogos da 2.ª. Acrescenta os outros quando os encontrares (O Jogo, zerozero, cdnacional.pt) e, quando estiver completo, tira do `texto` a frase sobre o calendário. Descem os três últimos.
+  - O motor calcula as tabelas e põe os jogos na página de cada equipa e em #s17f. Não cries uma prova nova.
+- **Fontes que resultam por pesquisa** (modo "extended", com `allowed_domains`): ojogo.pt e sapo.pt ("Juvenis: resultados, classificação e próxima jornada", com os pares de clubes; Real SC aparece como "Real Massamá"); páginas de equipa e de treinador no zerozero.pt; fpf.pt; slbenfica.pt, cdnacional.pt, fcporto.ws, osetubalense.com. Cuidado com as épocas anteriores e com as equipas B.
+- Treinador por confirmar: Rio Ave, Beira-Mar, Casa Pia e Amora.

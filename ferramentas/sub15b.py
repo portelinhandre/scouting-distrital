@@ -84,13 +84,13 @@ for S in B['series']:
         EQ[K(t)]=dict(sig=t,emblema=tem(t),nome=nomes[t][0],curto=nomes[t][1],cor='#0c3f48',cor2='#ffc53d',pos=pos,reg={k:x[k] for k in('j','v','e','d','gm','gs','pts')},agora=None,forma=[q['r'] for q in u] if ok else [],fortes=F[:5],vigiar=W[:5],res=res,conhecidos=len(con),proximos=[],f3=f3,tecnica=[dict(nome=a,funcao=f) for a,f in B['tecnica'].get(t,{}).get('l',[])],**({'kit':KIT[t]} if t in KIT else {}))
     con=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos']) for (a,b),q in J.items() if q['golos']]
     ult=[q for q in con if q['j']>=10]
-    out.append(dict(id=S['id'],simples=True,fim=True,prova=f"Nacional Sub-15, II\u00a0Divisão, Série\u00a0{S['serie']}",curto=f"II Div. Série {S['serie']}",assoc='FPF',escalao='Sub-15',jornada=11,apuram=2,zona=S['zona'],
+    out.append(dict(id=S['id'],f3='s2f',simples=True,fim=True,prova=f"Nacional Sub-15, II\u00a0Divisão, Série\u00a0{S['serie']}",curto=f"II Div. Série {S['serie']}",assoc='FPF',escalao='Sub-15',jornada=11,apuram=2,zona=S['zona'],
       aviso=('Primeira fase concluída. '+('Todos os 66 resultados são conhecidos.' if len(con)==66 else f'Conhecem-se {len(con)} dos 66 resultados.')+(' '+S['nota'] if S['nota'] else '')),
       ordem=[K(x['t']) for x in tab],equipas=EQ,jogos={},ultimos=sorted(ult,key=lambda q:-q['j']),proxima=[],marcadores=[]))
     print('Série',S['serie'],len(con),'de 66 resultados')
 erros+=[f'equipa técnica de equipa desconhecida: {t}' for t in B['tecnica'] if t not in nomes]
 if erros: print('ERRO:','\n'.join(erros));sys.exit(1)
-fase3=dict(eq={K(t):dict(nome=n,curto=c,sig=t,emblema=tem(t),serie=onde.get(t)) for t,(n,c) in nomes.items()},
+fase3=dict(id='s2f',escalao='Sub-15',nome='3.ª fase',curto='II Div. 3.ª fase',titulo='Nacional Sub-15, II\u00a0Divisão: 3.ª\u00a0fase',lead='Dez equipas vão ao apuramento de campeão e quarenta à manutenção.',resumo='Apuramento de campeão, manutenção e play-off',eq={K(t):dict(nome=n,curto=c,sig=t,emblema=tem(t),serie=onde.get(t)) for t,(n,c) in nomes.items()},
   playoff=dict(texto=F3['playoff']['texto'],ordem=[K(t) for t in F3['playoff']['ordem']],jogos=[jogo(q) for q in F3['playoff']['jogos']]),
   campeao=dict(texto=CA['texto'],inicio=CA['inicio'],tabela=tabela(CA['equipas'],CA['jogos']),jogos=[jogo(q) for q in CA['jogos']]),
   manutencao=dict(texto=MA['texto'],inicio=MA['inicio'],equipas=[K(t) for t in manut],series=[dict(nome=s['nome'],tabela=tabela(s['equipas'],[q for q in MA['jogos'] if q[1] in s['equipas']])) for s in MA['series']],jogos=[jogo(q) for q in MA['jogos']]))

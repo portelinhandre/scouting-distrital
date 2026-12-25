@@ -1,0 +1,3095 @@
+{
+ "atualizado": "2026-12-25",
+ "matriz": "1-3 8-5 6-7 4-9 10-2|3-10 5-1 7-8 9-6 2-4|3-5 1-7 8-9 6-2 10-4|5-10 7-3 9-1 2-8 4-6|5-7 3-9 1-2 8-4 10-6|7-10 9-5 2-3 4-1 6-8|7-9 5-2 3-4 1-6 10-8|10-9 2-7 4-5 6-3 8-1|9-2 7-4 5-6 3-8 1-10",
+ "datas": [
+  "2026-08-09",
+  "2026-08-16",
+  "2026-08-23",
+  "2026-08-30",
+  "2026-09-06",
+  "2026-09-13",
+  "2026-09-20",
+  "2026-10-11",
+  "2026-10-18",
+  "2026-10-25",
+  "2026-11-01",
+  "2026-11-22",
+  "2026-11-28",
+  "2026-12-01",
+  "2026-12-05",
+  "2026-12-08",
+  "2026-12-13",
+  "2026-12-19"
+ ],
+ "series": [
+  {
+   "id": "s17n",
+   "serie": "Norte",
+   "equipas": [
+    [
+     "BEM",
+     "SC Beira-Mar",
+     "Beira-Mar"
+    ],
+    [
+     "BRA",
+     "SC Braga",
+     "SC Braga"
+    ],
+    [
+     "VSC",
+     "Vitória SC",
+     "Vitória SC"
+    ],
+    [
+     "PAC",
+     "FC Paços de Ferreira",
+     "Paços Ferreira"
+    ],
+    [
+     "FEI",
+     "CD Feirense",
+     "Feirense"
+    ],
+    [
+     "RIO",
+     "Rio Ave FC",
+     "Rio Ave"
+    ],
+    [
+     "FCP",
+     "FC Porto",
+     "FC Porto"
+    ],
+    [
+     "ACA",
+     "Académica de Coimbra",
+     "Académica"
+    ],
+    [
+     "FAM",
+     "FC Famalicão",
+     "Famalicão"
+    ],
+    [
+     "LEI",
+     "Leixões SC",
+     "Leixões"
+    ]
+   ],
+   "tabela": [
+    {
+     "t": "BRA",
+     "j": 18,
+     "v": 14,
+     "e": 1,
+     "d": 3,
+     "gm": 46,
+     "gs": 18,
+     "pts": 43
+    },
+    {
+     "t": "FCP",
+     "j": 18,
+     "v": 13,
+     "e": 2,
+     "d": 3,
+     "gm": 55,
+     "gs": 15,
+     "pts": 41
+    },
+    {
+     "t": "VSC",
+     "j": 18,
+     "v": 12,
+     "e": 3,
+     "d": 3,
+     "gm": 38,
+     "gs": 20,
+     "pts": 39
+    },
+    {
+     "t": "RIO",
+     "j": 18,
+     "v": 13,
+     "e": 0,
+     "d": 5,
+     "gm": 30,
+     "gs": 14,
+     "pts": 39
+    },
+    {
+     "t": "FAM",
+     "j": 18,
+     "v": 9,
+     "e": 1,
+     "d": 8,
+     "gm": 41,
+     "gs": 24,
+     "pts": 28
+    },
+    {
+     "t": "ACA",
+     "j": 18,
+     "v": 4,
+     "e": 4,
+     "d": 10,
+     "gm": 23,
+     "gs": 32,
+     "pts": 16
+    },
+    {
+     "t": "PAC",
+     "j": 18,
+     "v": 4,
+     "e": 3,
+     "d": 11,
+     "gm": 21,
+     "gs": 49,
+     "pts": 15
+    },
+    {
+     "t": "FEI",
+     "j": 18,
+     "v": 4,
+     "e": 2,
+     "d": 12,
+     "gm": 16,
+     "gs": 45,
+     "pts": 14
+    },
+    {
+     "t": "BEM",
+     "j": 18,
+     "v": 4,
+     "e": 1,
+     "d": 13,
+     "gm": 21,
+     "gs": 56,
+     "pts": 13
+    },
+    {
+     "t": "LEI",
+     "j": 18,
+     "v": 2,
+     "e": 5,
+     "d": 11,
+     "gm": 15,
+     "gs": 33,
+     "pts": 11
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "casa": "ACA",
+     "fora": "FEI",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "BEM",
+     "fora": "VSC",
+     "golos": [
+      2,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "LEI",
+     "fora": "BRA",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "PAC",
+     "fora": "FAM",
+     "golos": [
+      0,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "RIO",
+     "fora": "FCP",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "BRA",
+     "fora": "PAC",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "FAM",
+     "fora": "RIO",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "FEI",
+     "fora": "BEM",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "FCP",
+     "fora": "ACA",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "VSC",
+     "fora": "LEI",
+     "golos": [
+      4,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "ACA",
+     "fora": "FAM",
+     "golos": [
+      4,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "BEM",
+     "fora": "FCP",
+     "golos": [
+      0,
+      5
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "LEI",
+     "fora": "PAC",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "RIO",
+     "fora": "BRA",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "VSC",
+     "fora": "FEI",
+     "golos": [
+      3,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "BRA",
+     "fora": "ACA",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "FAM",
+     "fora": "BEM",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "FEI",
+     "fora": "LEI",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "PAC",
+     "fora": "RIO",
+     "golos": [
+      0,
+      6
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "FCP",
+     "fora": "VSC",
+     "golos": [
+      0,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "ACA",
+     "fora": "PAC",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "BEM",
+     "fora": "BRA",
+     "golos": [
+      2,
+      5
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "FEI",
+     "fora": "FCP",
+     "golos": [
+      0,
+      9
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "LEI",
+     "fora": "RIO",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "VSC",
+     "fora": "FAM",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "BRA",
+     "fora": "VSC",
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "FAM",
+     "fora": "FEI",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "PAC",
+     "fora": "BEM",
+     "golos": [
+      2,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "FCP",
+     "fora": "LEI",
+     "golos": [
+      9,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "RIO",
+     "fora": "ACA",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "BEM",
+     "fora": "RIO",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "FEI",
+     "fora": "BRA",
+     "golos": [
+      2,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "LEI",
+     "fora": "ACA",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "FCP",
+     "fora": "FAM",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "VSC",
+     "fora": "PAC",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "ACA",
+     "fora": "BEM",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 8,
+     "casa": "BRA",
+     "fora": "FCP",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "LEI",
+     "fora": "FAM",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 8,
+     "casa": "PAC",
+     "fora": "FEI",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 8,
+     "casa": "RIO",
+     "fora": "VSC",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 9,
+     "casa": "BEM",
+     "fora": "LEI",
+     "golos": [
+      3,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "FAM",
+     "fora": "BRA",
+     "golos": [
+      1,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "FEI",
+     "fora": "RIO",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "FCP",
+     "fora": "PAC",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "VSC",
+     "fora": "ACA",
+     "golos": [
+      4,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "BRA",
+     "fora": "LEI",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 10,
+     "casa": "FAM",
+     "fora": "PAC",
+     "golos": [
+      7,
+      0
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 10,
+     "casa": "FEI",
+     "fora": "ACA",
+     "golos": [
+      0,
+      4
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 10,
+     "casa": "FCP",
+     "fora": "RIO",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "VSC",
+     "fora": "BEM",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 11,
+     "casa": "ACA",
+     "fora": "FCP",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "BEM",
+     "fora": "FEI",
+     "golos": [
+      0,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "LEI",
+     "fora": "VSC",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "PAC",
+     "fora": "BRA",
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "RIO",
+     "fora": "FAM",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 12,
+     "casa": "BRA",
+     "fora": "RIO",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 12,
+     "casa": "FAM",
+     "fora": "ACA",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 12,
+     "casa": "FEI",
+     "fora": "VSC",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 12,
+     "casa": "PAC",
+     "fora": "LEI",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 12,
+     "casa": "FCP",
+     "fora": "BEM",
+     "golos": [
+      6,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 13,
+     "casa": "ACA",
+     "fora": "BRA",
+     "golos": [
+      0,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 13,
+     "casa": "BEM",
+     "fora": "FAM",
+     "golos": [
+      0,
+      6
+     ],
+     "data": null
+    },
+    {
+     "j": 13,
+     "casa": "LEI",
+     "fora": "FEI",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 13,
+     "casa": "RIO",
+     "fora": "PAC",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 13,
+     "casa": "VSC",
+     "fora": "FCP",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 14,
+     "casa": "BRA",
+     "fora": "BEM",
+     "golos": [
+      3,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 14,
+     "casa": "FAM",
+     "fora": "VSC",
+     "golos": [
+      3,
+      3
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 14,
+     "casa": "PAC",
+     "fora": "ACA",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 14,
+     "casa": "FCP",
+     "fora": "FEI",
+     "golos": [
+      5,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 14,
+     "casa": "RIO",
+     "fora": "LEI",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 15,
+     "casa": "ACA",
+     "fora": "RIO",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 15,
+     "casa": "BEM",
+     "fora": "PAC",
+     "golos": [
+      2,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 15,
+     "casa": "FEI",
+     "fora": "FAM",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 15,
+     "casa": "LEI",
+     "fora": "FCP",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 15,
+     "casa": "VSC",
+     "fora": "BRA",
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 16,
+     "casa": "ACA",
+     "fora": "LEI",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-11-15"
+    },
+    {
+     "j": 16,
+     "casa": "BRA",
+     "fora": "FEI",
+     "golos": [
+      4,
+      1
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 16,
+     "casa": "FAM",
+     "fora": "FCP",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 16,
+     "casa": "PAC",
+     "fora": "VSC",
+     "golos": [
+      3,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 16,
+     "casa": "RIO",
+     "fora": "BEM",
+     "golos": [
+      4,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 17,
+     "casa": "BEM",
+     "fora": "ACA",
+     "golos": [
+      0,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 17,
+     "casa": "FAM",
+     "fora": "LEI",
+     "golos": [
+      3,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 17,
+     "casa": "FEI",
+     "fora": "PAC",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 17,
+     "casa": "FCP",
+     "fora": "BRA",
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 17,
+     "casa": "VSC",
+     "fora": "RIO",
+     "golos": [
+      3,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 18,
+     "casa": "ACA",
+     "fora": "VSC",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 18,
+     "casa": "BRA",
+     "fora": "FAM",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 18,
+     "casa": "LEI",
+     "fora": "BEM",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 18,
+     "casa": "PAC",
+     "fora": "FCP",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 18,
+     "casa": "RIO",
+     "fora": "FEI",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    }
+   ]
+  },
+  {
+   "id": "s17s",
+   "serie": "Sul",
+   "equipas": [
+    [
+     "VFC",
+     "Vitória FC",
+     "Vitória FC"
+    ],
+    [
+     "CNA",
+     "CD Nacional",
+     "Nacional"
+    ],
+    [
+     "CPI",
+     "Casa Pia AC",
+     "Casa Pia"
+    ],
+    [
+     "AMO",
+     "Amora FC",
+     "Amora"
+    ],
+    [
+     "REA",
+     "Real SC",
+     "Real SC"
+    ],
+    [
+     "SLB",
+     "SL Benfica",
+     "Benfica"
+    ],
+    [
+     "SCP",
+     "Sporting CP",
+     "Sporting"
+    ],
+    [
+     "TOR",
+     "SCU Torreense",
+     "Torreense"
+    ],
+    [
+     "ALV",
+     "FC Alverca",
+     "Alverca"
+    ],
+    [
+     "EST",
+     "GD Estoril Praia",
+     "Estoril Praia"
+    ]
+   ],
+   "tabela": [
+    {
+     "t": "SLB",
+     "j": 18,
+     "v": 14,
+     "e": 2,
+     "d": 2,
+     "gm": 58,
+     "gs": 12,
+     "pts": 44
+    },
+    {
+     "t": "CPI",
+     "j": 18,
+     "v": 11,
+     "e": 4,
+     "d": 3,
+     "gm": 25,
+     "gs": 18,
+     "pts": 37
+    },
+    {
+     "t": "SCP",
+     "j": 18,
+     "v": 9,
+     "e": 5,
+     "d": 4,
+     "gm": 40,
+     "gs": 24,
+     "pts": 32
+    },
+    {
+     "t": "REA",
+     "j": 18,
+     "v": 9,
+     "e": 2,
+     "d": 7,
+     "gm": 22,
+     "gs": 23,
+     "pts": 29
+    },
+    {
+     "t": "EST",
+     "j": 18,
+     "v": 8,
+     "e": 4,
+     "d": 6,
+     "gm": 26,
+     "gs": 27,
+     "pts": 28
+    },
+    {
+     "t": "TOR",
+     "j": 18,
+     "v": 8,
+     "e": 1,
+     "d": 9,
+     "gm": 22,
+     "gs": 27,
+     "pts": 25
+    },
+    {
+     "t": "VFC",
+     "j": 18,
+     "v": 6,
+     "e": 4,
+     "d": 8,
+     "gm": 19,
+     "gs": 35,
+     "pts": 22
+    },
+    {
+     "t": "ALV",
+     "j": 18,
+     "v": 5,
+     "e": 4,
+     "d": 9,
+     "gm": 27,
+     "gs": 29,
+     "pts": 19
+    },
+    {
+     "t": "AMO",
+     "j": 18,
+     "v": 4,
+     "e": 2,
+     "d": 12,
+     "gm": 15,
+     "gs": 30,
+     "pts": 14
+    },
+    {
+     "t": "CNA",
+     "j": 18,
+     "v": 2,
+     "e": 0,
+     "d": 16,
+     "gm": 7,
+     "gs": 36,
+     "pts": 6
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "casa": "AMO",
+     "fora": "ALV",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "SLB",
+     "fora": "SCP",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-09-16"
+    },
+    {
+     "j": 1,
+     "casa": "EST",
+     "fora": "CNA",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-09-27"
+    },
+    {
+     "j": 1,
+     "casa": "TOR",
+     "fora": "REA",
+     "golos": [
+      2,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "VFC",
+     "fora": "CPI",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "ALV",
+     "fora": "SLB",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "CPI",
+     "fora": "EST",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "CNA",
+     "fora": "AMO",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-10-04"
+    },
+    {
+     "j": 2,
+     "casa": "REA",
+     "fora": "VFC",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "SCP",
+     "fora": "TOR",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-08-17"
+    },
+    {
+     "j": 3,
+     "casa": "SLB",
+     "fora": "CNA",
+     "golos": [
+      5,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "CPI",
+     "fora": "REA",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "EST",
+     "fora": "AMO",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "TOR",
+     "fora": "ALV",
+     "golos": [
+      2,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "VFC",
+     "fora": "SCP",
+     "golos": [
+      2,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "ALV",
+     "fora": "VFC",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "AMO",
+     "fora": "SLB",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "CNA",
+     "fora": "TOR",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-09-02"
+    },
+    {
+     "j": 4,
+     "casa": "REA",
+     "fora": "EST",
+     "golos": [
+      2,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "SCP",
+     "fora": "CPI",
+     "golos": [
+      6,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "CPI",
+     "fora": "ALV",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "EST",
+     "fora": "SLB",
+     "golos": [
+      0,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "REA",
+     "fora": "SCP",
+     "golos": [
+      1,
+      6
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "TOR",
+     "fora": "AMO",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "VFC",
+     "fora": "CNA",
+     "golos": [
+      3,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "ALV",
+     "fora": "REA",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "AMO",
+     "fora": "VFC",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "SLB",
+     "fora": "TOR",
+     "golos": [
+      6,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "CNA",
+     "fora": "CPI",
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "SCP",
+     "fora": "EST",
+     "golos": [
+      3,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "CPI",
+     "fora": "AMO",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "EST",
+     "fora": "TOR",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "REA",
+     "fora": "CNA",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "SCP",
+     "fora": "ALV",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "VFC",
+     "fora": "SLB",
+     "golos": [
+      0,
+      8
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "AMO",
+     "fora": "REA",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "SLB",
+     "fora": "CPI",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 8,
+     "casa": "EST",
+     "fora": "ALV",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "CNA",
+     "fora": "SCP",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "TOR",
+     "fora": "VFC",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 9,
+     "casa": "ALV",
+     "fora": "CNA",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "CPI",
+     "fora": "TOR",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "REA",
+     "fora": "SLB",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "SCP",
+     "fora": "AMO",
+     "golos": [
+      5,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "VFC",
+     "fora": "EST",
+     "golos": [
+      0,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "ALV",
+     "fora": "AMO",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "CPI",
+     "fora": "VFC",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "CNA",
+     "fora": "EST",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "REA",
+     "fora": "TOR",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 10,
+     "casa": "SCP",
+     "fora": "SLB",
+     "golos": [
+      0,
+      3
+     ],
+     "data": "2026-10-24"
+    },
+    {
+     "j": 11,
+     "casa": "AMO",
+     "fora": "CNA",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "SLB",
+     "fora": "ALV",
+     "golos": [
+      2,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "EST",
+     "fora": "CPI",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "TOR",
+     "fora": "SCP",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "VFC",
+     "fora": "REA",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-11-15"
+    },
+    {
+     "j": 12,
+     "casa": "ALV",
+     "fora": "TOR",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 12,
+     "casa": "AMO",
+     "fora": "EST",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 12,
+     "casa": "CNA",
+     "fora": "SLB",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 12,
+     "casa": "REA",
+     "fora": "CPI",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 12,
+     "casa": "SCP",
+     "fora": "VFC",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 13,
+     "casa": "SLB",
+     "fora": "AMO",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-11-14"
+    },
+    {
+     "j": 13,
+     "casa": "CPI",
+     "fora": "SCP",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 13,
+     "casa": "EST",
+     "fora": "REA",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 13,
+     "casa": "TOR",
+     "fora": "CNA",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 13,
+     "casa": "VFC",
+     "fora": "ALV",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 14,
+     "casa": "ALV",
+     "fora": "CPI",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 14,
+     "casa": "AMO",
+     "fora": "TOR",
+     "golos": null,
+     "data": null,
+     "desfecho": "D"
+    },
+    {
+     "j": 14,
+     "casa": "SLB",
+     "fora": "EST",
+     "golos": [
+      6,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 14,
+     "casa": "CNA",
+     "fora": "VFC",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 14,
+     "casa": "SCP",
+     "fora": "REA",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 15,
+     "casa": "CPI",
+     "fora": "CNA",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 15,
+     "casa": "EST",
+     "fora": "SCP",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 15,
+     "casa": "REA",
+     "fora": "ALV",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 15,
+     "casa": "TOR",
+     "fora": "SLB",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 15,
+     "casa": "VFC",
+     "fora": "AMO",
+     "golos": null,
+     "data": null,
+     "desfecho": "E"
+    },
+    {
+     "j": 16,
+     "casa": "ALV",
+     "fora": "SCP",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 16,
+     "casa": "AMO",
+     "fora": "CPI",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
+     "j": 16,
+     "casa": "SLB",
+     "fora": "VFC",
+     "golos": [
+      6,
+      0
+     ],
+     "data": "2026-12-09"
+    },
+    {
+     "j": 16,
+     "casa": "CNA",
+     "fora": "REA",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 16,
+     "casa": "TOR",
+     "fora": "EST",
+     "golos": [
+      3,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 17,
+     "casa": "ALV",
+     "fora": "EST",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 17,
+     "casa": "CPI",
+     "fora": "SLB",
+     "golos": [
+      0,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 17,
+     "casa": "REA",
+     "fora": "AMO",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 17,
+     "casa": "SCP",
+     "fora": "CNA",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 17,
+     "casa": "VFC",
+     "fora": "TOR",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-12-15"
+    },
+    {
+     "j": 18,
+     "casa": "AMO",
+     "fora": "SCP",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 18,
+     "casa": "SLB",
+     "fora": "REA",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 18,
+     "casa": "EST",
+     "fora": "VFC",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 18,
+     "casa": "CNA",
+     "fora": "ALV",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 18,
+     "casa": "TOR",
+     "fora": "CPI",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    }
+   ]
+  }
+ ],
+ "fase2": {
+  "campeao": {
+   "texto": "Os cinco primeiros de cada série disputam o título: dez equipas, duas voltas, de 9 de janeiro a 20 de junho de 2027.",
+   "inicio": "2027-01-09",
+   "equipas": [
+    "BRA",
+    "FCP",
+    "VSC",
+    "RIO",
+    "FAM",
+    "SLB",
+    "CPI",
+    "SCP",
+    "REA",
+    "EST"
+   ],
+   "jogos": [
+    [
+     1,
+     "2027-01-09",
+     "SCP",
+     "FAM",
+     null
+    ],
+    [
+     1,
+     "2027-01-09",
+     "RIO",
+     "REA",
+     null
+    ],
+    [
+     1,
+     "2027-01-09",
+     "FCP",
+     "CPI",
+     null
+    ],
+    [
+     1,
+     "2027-01-09",
+     "SLB",
+     "EST",
+     null
+    ],
+    [
+     1,
+     "2027-01-09",
+     "VSC",
+     "BRA",
+     null
+    ],
+    [
+     2,
+     "2027-01-17",
+     "FAM",
+     "VSC",
+     null
+    ],
+    [
+     2,
+     "2027-01-17",
+     "REA",
+     "SCP",
+     null
+    ],
+    [
+     2,
+     "2027-01-17",
+     "CPI",
+     "RIO",
+     null
+    ],
+    [
+     2,
+     "2027-01-17",
+     "EST",
+     "FCP",
+     null
+    ],
+    [
+     2,
+     "2027-01-17",
+     "BRA",
+     "SLB",
+     null
+    ],
+    [
+     3,
+     "2027-01-24",
+     "FAM",
+     "REA",
+     null
+    ],
+    [
+     3,
+     "2027-01-24",
+     "SCP",
+     "CPI",
+     null
+    ],
+    [
+     3,
+     "2027-01-24",
+     "RIO",
+     "EST",
+     null
+    ],
+    [
+     3,
+     "2027-01-24",
+     "FCP",
+     "BRA",
+     null
+    ],
+    [
+     3,
+     "2027-01-24",
+     "VSC",
+     "SLB",
+     null
+    ],
+    [
+     4,
+     "2027-01-31",
+     "REA",
+     "VSC",
+     null
+    ],
+    [
+     4,
+     "2027-01-31",
+     "CPI",
+     "FAM",
+     null
+    ],
+    [
+     4,
+     "2027-01-31",
+     "EST",
+     "SCP",
+     null
+    ],
+    [
+     4,
+     "2027-01-31",
+     "BRA",
+     "RIO",
+     null
+    ],
+    [
+     4,
+     "2027-01-31",
+     "SLB",
+     "FCP",
+     null
+    ],
+    [
+     5,
+     "2027-02-06",
+     "REA",
+     "CPI",
+     null
+    ],
+    [
+     5,
+     "2027-02-06",
+     "FAM",
+     "EST",
+     null
+    ],
+    [
+     5,
+     "2027-02-06",
+     "SCP",
+     "BRA",
+     null
+    ],
+    [
+     5,
+     "2027-02-06",
+     "RIO",
+     "SLB",
+     null
+    ],
+    [
+     5,
+     "2027-02-06",
+     "VSC",
+     "FCP",
+     null
+    ],
+    [
+     6,
+     "2027-02-21",
+     "SLB",
+     "SCP",
+     null
+    ],
+    [
+     6,
+     "2027-02-21",
+     "CPI",
+     "VSC",
+     null
+    ],
+    [
+     6,
+     "2027-02-21",
+     "EST",
+     "REA",
+     null
+    ],
+    [
+     6,
+     "2027-02-21",
+     "BRA",
+     "FAM",
+     null
+    ],
+    [
+     6,
+     "2027-02-21",
+     "FCP",
+     "RIO",
+     null
+    ],
+    [
+     7,
+     "2027-02-28",
+     "CPI",
+     "EST",
+     null
+    ],
+    [
+     7,
+     "2027-02-28",
+     "REA",
+     "BRA",
+     null
+    ],
+    [
+     7,
+     "2027-02-28",
+     "FAM",
+     "SLB",
+     null
+    ],
+    [
+     7,
+     "2027-02-28",
+     "SCP",
+     "FCP",
+     null
+    ],
+    [
+     7,
+     "2027-02-28",
+     "VSC",
+     "RIO",
+     null
+    ],
+    [
+     8,
+     "2027-03-07",
+     "VSC",
+     "EST",
+     null
+    ],
+    [
+     8,
+     "2027-03-07",
+     "BRA",
+     "CPI",
+     null
+    ],
+    [
+     8,
+     "2027-03-07",
+     "SLB",
+     "REA",
+     null
+    ],
+    [
+     8,
+     "2027-03-07",
+     "FCP",
+     "FAM",
+     null
+    ],
+    [
+     8,
+     "2027-03-07",
+     "RIO",
+     "SCP",
+     null
+    ],
+    [
+     9,
+     "2027-03-14",
+     "EST",
+     "BRA",
+     null
+    ],
+    [
+     9,
+     "2027-03-14",
+     "CPI",
+     "SLB",
+     null
+    ],
+    [
+     9,
+     "2027-03-14",
+     "REA",
+     "FCP",
+     null
+    ],
+    [
+     9,
+     "2027-03-14",
+     "FAM",
+     "RIO",
+     null
+    ],
+    [
+     9,
+     "2027-03-14",
+     "SCP",
+     "VSC",
+     null
+    ],
+    [
+     10,
+     null,
+     "FAM",
+     "SCP",
+     null
+    ],
+    [
+     10,
+     null,
+     "REA",
+     "RIO",
+     null
+    ],
+    [
+     10,
+     null,
+     "CPI",
+     "FCP",
+     null
+    ],
+    [
+     10,
+     null,
+     "EST",
+     "SLB",
+     null
+    ],
+    [
+     10,
+     null,
+     "BRA",
+     "VSC",
+     null
+    ],
+    [
+     11,
+     null,
+     "VSC",
+     "FAM",
+     null
+    ],
+    [
+     11,
+     null,
+     "SCP",
+     "REA",
+     null
+    ],
+    [
+     11,
+     null,
+     "RIO",
+     "CPI",
+     null
+    ],
+    [
+     11,
+     null,
+     "FCP",
+     "EST",
+     null
+    ],
+    [
+     11,
+     null,
+     "SLB",
+     "BRA",
+     null
+    ],
+    [
+     12,
+     null,
+     "REA",
+     "FAM",
+     null
+    ],
+    [
+     12,
+     null,
+     "CPI",
+     "SCP",
+     null
+    ],
+    [
+     12,
+     null,
+     "EST",
+     "RIO",
+     null
+    ],
+    [
+     12,
+     null,
+     "BRA",
+     "FCP",
+     null
+    ],
+    [
+     12,
+     null,
+     "SLB",
+     "VSC",
+     null
+    ],
+    [
+     13,
+     "2027-05-01",
+     "VSC",
+     "REA",
+     null
+    ],
+    [
+     13,
+     "2027-05-01",
+     "FAM",
+     "CPI",
+     null
+    ],
+    [
+     13,
+     "2027-05-01",
+     "SCP",
+     "EST",
+     null
+    ],
+    [
+     13,
+     "2027-05-01",
+     "RIO",
+     "BRA",
+     null
+    ],
+    [
+     13,
+     "2027-05-01",
+     "FCP",
+     "SLB",
+     null
+    ],
+    [
+     14,
+     null,
+     "CPI",
+     "REA",
+     null
+    ],
+    [
+     14,
+     null,
+     "EST",
+     "FAM",
+     null
+    ],
+    [
+     14,
+     null,
+     "BRA",
+     "SCP",
+     null
+    ],
+    [
+     14,
+     null,
+     "SLB",
+     "RIO",
+     null
+    ],
+    [
+     14,
+     null,
+     "FCP",
+     "VSC",
+     null
+    ],
+    [
+     15,
+     "2027-05-15",
+     "SCP",
+     "SLB",
+     null
+    ],
+    [
+     15,
+     "2027-05-15",
+     "VSC",
+     "CPI",
+     null
+    ],
+    [
+     15,
+     "2027-05-15",
+     "REA",
+     "EST",
+     null
+    ],
+    [
+     15,
+     "2027-05-15",
+     "FAM",
+     "BRA",
+     null
+    ],
+    [
+     15,
+     "2027-05-15",
+     "RIO",
+     "FCP",
+     null
+    ],
+    [
+     16,
+     "2027-06-10",
+     "EST",
+     "CPI",
+     null
+    ],
+    [
+     16,
+     "2027-06-10",
+     "BRA",
+     "REA",
+     null
+    ],
+    [
+     16,
+     "2027-06-10",
+     "SLB",
+     "FAM",
+     null
+    ],
+    [
+     16,
+     "2027-06-10",
+     "FCP",
+     "SCP",
+     null
+    ],
+    [
+     16,
+     "2027-06-10",
+     "RIO",
+     "VSC",
+     null
+    ],
+    [
+     17,
+     null,
+     "EST",
+     "VSC",
+     null
+    ],
+    [
+     17,
+     null,
+     "CPI",
+     "BRA",
+     null
+    ],
+    [
+     17,
+     null,
+     "REA",
+     "SLB",
+     null
+    ],
+    [
+     17,
+     null,
+     "FAM",
+     "FCP",
+     null
+    ],
+    [
+     17,
+     null,
+     "SCP",
+     "RIO",
+     null
+    ],
+    [
+     18,
+     "2027-06-20",
+     "BRA",
+     "EST",
+     null
+    ],
+    [
+     18,
+     "2027-06-20",
+     "SLB",
+     "CPI",
+     null
+    ],
+    [
+     18,
+     "2027-06-20",
+     "FCP",
+     "REA",
+     null
+    ],
+    [
+     18,
+     "2027-06-20",
+     "RIO",
+     "FAM",
+     null
+    ],
+    [
+     18,
+     "2027-06-20",
+     "VSC",
+     "SCP",
+     null
+    ]
+   ]
+  },
+  "manutencao": {
+   "texto": "Os cinco últimos de cada série jogam a duas voltas, a partir de 9 de janeiro. Os três últimos descem à II Divisão. O calendário completo está por confirmar.",
+   "inicio": "2027-01-09",
+   "equipas": [
+    "PAC",
+    "FEI",
+    "AMO",
+    "BEM",
+    "ALV",
+    "VFC",
+    "TOR",
+    "LEI",
+    "ACA",
+    "CNA"
+   ],
+   "jogos": [
+    [
+     1,
+     "2027-01-09",
+     "TOR",
+     "BEM",
+     null
+    ],
+    [
+     1,
+     "2027-01-09",
+     "ALV",
+     "VFC",
+     null
+    ],
+    [
+     1,
+     "2027-01-09",
+     "AMO",
+     "LEI",
+     null
+    ],
+    [
+     1,
+     "2027-01-09",
+     "CNA",
+     "FEI",
+     null
+    ],
+    [
+     1,
+     "2027-01-09",
+     "ACA",
+     "PAC",
+     null
+    ],
+    [
+     2,
+     "2027-01-17",
+     "BEM",
+     "CNA",
+     null
+    ],
+    [
+     2,
+     "2027-01-17",
+     "VFC",
+     "TOR",
+     null
+    ]
+   ]
+  }
+ },
+ "tecnica": {
+  "FAM": {
+   "l": [
+    [
+     "André Teixeira",
+     "Treinador"
+    ]
+   ],
+   "f": "fcfamalicao.pt"
+  },
+  "VSC": {
+   "l": [
+    [
+     "Gil Miranda",
+     "Treinador"
+    ]
+   ],
+   "f": "vitoriasc.pt, 13/07/2026"
+  },
+  "BRA": {
+   "l": [
+    [
+     "Fábio Vieira",
+     "Treinador"
+    ]
+   ],
+   "f": "scbraga.pt"
+  },
+  "FCP": {
+   "l": [
+    [
+     "Manuel Prata",
+     "Treinador"
+    ]
+   ],
+   "f": "O Jogo e fcporto.pt"
+  },
+  "SLB": {
+   "l": [
+    [
+     "João Faria Rodrigues",
+     "Treinador"
+    ]
+   ],
+   "f": "slbenfica.pt"
+  },
+  "ALV": {
+   "l": [
+    [
+     "Sandro Jesus",
+     "Treinador"
+    ],
+    [
+     "Diogo Veríssimo",
+     "Treinador-adjunto"
+    ]
+   ],
+   "f": "slbenfica.pt e zerozero"
+  },
+  "PAC": {
+   "l": [
+    [
+     "Miguel Silva",
+     "Treinador"
+    ],
+    [
+     "Pedro Paiva",
+     "Treinador-adjunto"
+    ]
+   ],
+   "f": "zerozero, equipa 10028"
+  },
+  "ACA": {
+   "l": [
+    [
+     "José Rodrigues",
+     "Treinador"
+    ]
+   ],
+   "f": "zerozero, equipa 6872"
+  },
+  "LEI": {
+   "l": [
+    [
+     "Pedro Queirós Martins",
+     "Treinador"
+    ],
+    [
+     "Rui Rocha",
+     "Treinador-adjunto"
+    ],
+    [
+     "José Martins",
+     "Treinador-adjunto"
+    ]
+   ],
+   "f": "zerozero, equipa 6877"
+  },
+  "FEI": {
+   "l": [
+    [
+     "Pedro Alves",
+     "Treinador"
+    ],
+    [
+     "Bruno Brandão",
+     "Treinador-adjunto"
+    ],
+    [
+     "Pedro Silva",
+     "Treinador-adjunto"
+    ]
+   ],
+   "f": "zerozero, equipa 6871"
+  },
+  "CNA": {
+   "l": [
+    [
+     "Rúben Pestana",
+     "Treinador"
+    ]
+   ],
+   "f": "cdnacional.pt, dezembro de 2026"
+  },
+  "REA": {
+   "l": [
+    [
+     "Fábio Santos",
+     "Treinador"
+    ]
+   ],
+   "f": "zerozero, equipa 12589"
+  },
+  "EST": {
+   "l": [
+    [
+     "Guilherme Vasconcelos",
+     "Treinador"
+    ],
+    [
+     "Pedro Ferreira",
+     "Treinador-adjunto"
+    ],
+    [
+     "Gustavo Ramalho",
+     "Treinador-adjunto"
+    ],
+    [
+     "Rúben Mendes",
+     "Treinador-adjunto"
+    ]
+   ],
+   "f": "zerozero, equipa 10038"
+  },
+  "VFC": {
+   "l": [
+    [
+     "Tiago Felgar",
+     "Treinador"
+    ],
+    [
+     "Tiago Simões",
+     "Treinador-adjunto"
+    ]
+   ],
+   "f": "zerozero, equipa 6903"
+  },
+  "TOR": {
+   "l": [
+    [
+     "Bernardo Gonçalves",
+     "Treinador"
+    ],
+    [
+     "João Costa",
+     "Equipa técnica"
+    ],
+    [
+     "André Palminha",
+     "Equipa técnica"
+    ],
+    [
+     "Rafael Miranda",
+     "Equipa técnica"
+    ]
+   ],
+   "f": "ogol.com.br, equipa 12583"
+  },
+  "SCP": {
+   "l": [
+    [
+     "Sérgio Saraiva",
+     "Treinador"
+    ],
+    [
+     "Nuno Mota",
+     "Treinador-adjunto"
+    ],
+    [
+     "Rodrigo Oliveira",
+     "Treinador-adjunto"
+    ],
+    [
+     "Ruben Martinho",
+     "Treinador-adjunto"
+    ],
+    [
+     "Diogo Neves",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "José Pereira",
+     "Preparador físico"
+    ],
+    [
+     "Diogo Carvalho",
+     "Analista"
+    ]
+   ],
+   "f": "abola.pt, 08/07/2026"
+  }
+ }
+}
