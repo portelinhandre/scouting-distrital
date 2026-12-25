@@ -699,8 +699,13 @@
   "cor": "#2b1f7a",
   "cor2": "#f7e92b",
   "campo": "Campo Pepita, Trafaria",
-  "treinador": "Paulo Bicho",
-  "tecnica": [],
+  "treinador": "Luís Gomes",
+  "tecnica": [
+   {
+    "nome": "Vânia Batalha",
+    "funcao": "Massagista"
+   }
+  ],
   "setores": {
    "GR": [
     "João Santos",
@@ -769,8 +774,8 @@
    }
   ],
   "marca": null,
-  "equip_nota": "Cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores.",
-  "nota": "Paulo Bicho substituiu Alexandre Bonito e está no banco desde a 4.ª jornada."
+  "equip_nota": "Principal: camisola confirmada nesta época pelas fotografias da ficha da FPF de 20/12/2026; calção e meias segundo o veteranos.pt. Alternativo: veteranos.pt, sem indicação de época.",
+  "nota": "Luís Gomes é o treinador: já estava no banco na ficha de 20 de dezembro, com o Zambujalense. Antes orientaram a equipa Alexandre Bonito e, desde a 4.ª jornada, Paulo Bicho."
  },
  "VIN": {
   "nome": "SC Vinhense",
@@ -829,7 +834,20 @@
   "cor2": "#e0b83a",
   "campo": "Campo da ACRUTZ, Zambujal",
   "treinador": "Hugo Oliveira",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "José Furtado",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Adelino Deus",
+    "funcao": "Treinador estagiário"
+   },
+   {
+    "nome": "António Veiga",
+    "funcao": "Massagista"
+   }
+  ],
   "setores": {
    "GR": [
     "João Oliveira",

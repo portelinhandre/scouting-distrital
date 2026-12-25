@@ -3582,7 +3582,7 @@
      "Daniel Gomes",
      "Bernardo Veríssimo",
      "Beferson Leitão",
-     "Carlos Monteiro"
+     "Luciano Monteiro"
     ]
    }
   },
@@ -4239,7 +4239,7 @@
      "Daniel Gomes",
      "Frederico Carvalho",
      "Luís Correia",
-     "Carlos Monteiro"
+     "Luciano Monteiro"
     ]
    },
    "ARR": {
@@ -4807,16 +4807,90 @@
    3
   ],
   "campo": "Campo Pepita, Trafaria",
-  "arbitro": null,
+  "arbitro": "Ricardo Ribeirinho",
   "treinadores": [
-   "Paulo Bicho",
+   "Luís Gomes",
    "Hugo Oliveira"
   ],
-  "marcadores": [],
-  "vermelhos": [],
-  "onzes": {},
-  "fonte": null,
-  "sem_ficha": true,
-  "nota": "Só o resultado foi publicado: falta a ficha deste jogo."
+  "marcadores": [
+   {
+    "eq": "ZAM",
+    "nome": "Henrique Mendonça",
+    "min": "3"
+   },
+   {
+    "eq": "ZAM",
+    "nome": "Miguel Silva",
+    "min": "8"
+   },
+   {
+    "eq": "ZAM",
+    "nome": "Luís Correia",
+    "min": "21"
+   },
+   {
+    "eq": "TRA",
+    "nome": "Luís Pinto",
+    "min": "34"
+   }
+  ],
+  "vermelhos": [
+   {
+    "eq": "TRA",
+    "nome": "Luiz Santos",
+    "min": "60"
+   },
+   {
+    "eq": "TRA",
+    "nome": "Rui Gomes",
+    "min": "61"
+   }
+  ],
+  "onzes": {
+   "TRA": {
+    "titulares": [
+     "João Ribeiro",
+     "Duarte Ferreira",
+     "João Pires",
+     "Bruno Gomes",
+     "Luiz Santos",
+     "Rui Gomes",
+     "Óscar Silva",
+     "Anderson Correia",
+     "Luís Pinto",
+     "Rafael Araújo",
+     "André Simões"
+    ],
+    "suplentes": [
+     "Márcio Neto",
+     "Tiago Serrano",
+     "Pedro Gomes",
+     "Amílcar Lavres"
+    ]
+   },
+   "ZAM": {
+    "titulares": [
+     "João Oliveira",
+     "Miguel Silva",
+     "Bernardo Veríssimo",
+     "João Souza",
+     "Gonçalo Fernandes",
+     "Beferson Leitão",
+     "Luís Correia",
+     "Martim Salsinha",
+     "Henrique Mendonça",
+     "Gonçalo Carvalho",
+     "Nuno Pereira"
+    ],
+    "suplentes": [
+     "Igor Veríssimo",
+     "Frederico Carvalho",
+     "Luciano Monteiro",
+     "Diogo Formiga",
+     "Daniel Santos"
+    ]
+   }
+  },
+  "fonte": null
  }
 ]

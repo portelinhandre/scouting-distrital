@@ -4099,17 +4099,89 @@
    1
   ],
   "campo": "Campo Municipal, Alvalade do Sado",
-  "arbitro": null,
+  "arbitro": "Henrique Gonçalves",
   "treinadores": [
    "Flávio Pereira",
    "Shawn Omrani"
   ],
-  "marcadores": [],
-  "vermelhos": [],
-  "onzes": {},
-  "fonte": null,
-  "sem_ficha": true,
-  "nota": "Só o resultado foi publicado: falta a ficha deste jogo."
+  "marcadores": [
+   {
+    "eq": "AGM",
+    "nome": "Pedro Fonseca",
+    "min": "6"
+   },
+   {
+    "eq": "ALV",
+    "nome": "Leonardo Morais",
+    "min": "16"
+   },
+   {
+    "eq": "ALV",
+    "nome": "Leonardo Morais",
+    "min": "60"
+   },
+   {
+    "eq": "ALV",
+    "nome": "Joshua Aduku",
+    "min": "90+1"
+   }
+  ],
+  "vermelhos": [
+   {
+    "eq": "ALV",
+    "nome": "José Assunção",
+    "min": "80"
+   },
+   {
+    "eq": "AGM",
+    "nome": "Gonçalo Ramos",
+    "min": "80"
+   }
+  ],
+  "onzes": {
+   "ALV": {
+    "titulares": [
+     "Gustavo Lima",
+     "Rafael Sobral",
+     "Rui Hilário",
+     "Luís Carvalhinho",
+     "José Assunção",
+     "João Barradinhas",
+     "Leonardo Morais",
+     "Joshua Aduku",
+     "Tomás Varela",
+     "André Nunes",
+     "Rui Carvalho"
+    ],
+    "suplentes": [
+     "Pedro Matias",
+     "Vítor Raposo",
+     "Bernardo Silva"
+    ]
+   },
+   "AGM": {
+    "titulares": [
+     "Francisco Tchimbavo",
+     "Rodrigo Lima",
+     "Martim Gonçalves",
+     "Mykola Bicher",
+     "Gonçalo Moreira",
+     "Tiago Nascimento",
+     "Alberto Barros",
+     "Diogo Travassos",
+     "Diogo Assunção",
+     "Tomás Azevedo",
+     "Pedro Fonseca"
+    ],
+    "suplentes": [
+     "António Marques",
+     "Gonçalo Ramos",
+     "Rúben Maia",
+     "Rodrigo Vilela"
+    ]
+   }
+  },
+  "fonte": null
  },
  {
   "j": 11,
@@ -4121,17 +4193,77 @@
    1
   ],
   "campo": "Campo Francisco Catalão, Alcochete",
-  "arbitro": null,
+  "arbitro": "Miguel Bento",
   "treinadores": [
    "Cláudio Pires",
    "Duarte Tavares"
   ],
-  "marcadores": [],
+  "marcadores": [
+   {
+    "eq": "ALC",
+    "nome": "Carlos Varela",
+    "min": "10",
+    "tipo": "ag"
+   },
+   {
+    "eq": "ALC",
+    "nome": "Bernardo Baeta",
+    "min": "12"
+   },
+   {
+    "eq": "OLI",
+    "nome": "Diogo Silva",
+    "min": "88"
+   }
+  ],
   "vermelhos": [],
-  "onzes": {},
-  "fonte": null,
-  "sem_ficha": true,
-  "nota": "Só o resultado foi publicado: falta a ficha deste jogo."
+  "onzes": {
+   "ALC": {
+    "titulares": [
+     "Sandro Dias",
+     "Duarte Henriques",
+     "Tomás Fradinho",
+     "Rafael Rua",
+     "Bernardo Baeta",
+     "Gerson Santos",
+     "Tomás Fernandes",
+     "Rossano Silva",
+     "Tiago Santos",
+     "Thiago Santos",
+     "João Carmo"
+    ],
+    "suplentes": [
+     "Dennis Lizardo",
+     "Paulo Silva",
+     "Nuno Carlos",
+     "Osvaldo Lucas",
+     "Adelin Racsan"
+    ]
+   },
+   "OLI": {
+    "titulares": [
+     "Santiago Pereira",
+     "Micael Ângelo",
+     "Amisse Abdala",
+     "Elton Silva",
+     "Nelson Nunes",
+     "Graciano Cá",
+     "Alexandre Garcia",
+     "João Vital",
+     "Francisco Assis",
+     "Edgar Barros",
+     "Carlos Varela"
+    ],
+    "suplentes": [
+     "Pedro Souza",
+     "Nuno Damião",
+     "Diogo Silva",
+     "Miguel Carreira",
+     "David Guerreiro"
+    ]
+   }
+  },
+  "fonte": null
  },
  {
   "j": 11,
@@ -4143,17 +4275,104 @@
    5
   ],
   "campo": "Parque Desportivo, Carvalhal",
-  "arbitro": null,
+  "arbitro": "Martim Tomé",
   "treinadores": [
    "Rúben Nunes",
    "José Rodrigues"
   ],
-  "marcadores": [],
-  "vermelhos": [],
-  "onzes": {},
-  "fonte": null,
-  "sem_ficha": true,
-  "nota": "Só o resultado foi publicado: falta a ficha deste jogo."
+  "marcadores": [
+   {
+    "eq": "CAR",
+    "nome": "Hugo Xavier",
+    "min": "2"
+   },
+   {
+    "eq": "ALS",
+    "nome": "Iuri Costa",
+    "min": "9"
+   },
+   {
+    "eq": "CAR",
+    "nome": "Diogo António",
+    "min": "12"
+   },
+   {
+    "eq": "ALS",
+    "nome": "Afonso Fernandes",
+    "min": "49"
+   },
+   {
+    "eq": "ALS",
+    "nome": "Afonso Fernandes",
+    "min": "63"
+   },
+   {
+    "eq": "ALS",
+    "nome": "Xavier Grilo",
+    "min": "75"
+   },
+   {
+    "eq": "CAR",
+    "nome": "Hugo Xavier",
+    "min": "79"
+   },
+   {
+    "eq": "ALS",
+    "nome": "Bernardo Lopes",
+    "min": "90+6"
+   }
+  ],
+  "vermelhos": [
+   {
+    "eq": "CAR",
+    "nome": "Martim Silva",
+    "min": "46"
+   }
+  ],
+  "onzes": {
+   "CAR": {
+    "titulares": [
+     "Jaime António",
+     "Rafael Ganhão",
+     "Cláudio Tsambo",
+     "Kaua Dutra",
+     "Hugo Xavier",
+     "Bernardo Duarte",
+     "Diogo António",
+     "Diogo Rosa",
+     "Martim Silva",
+     "Fábio Garrido",
+     "Igor Simões"
+    ],
+    "suplentes": [
+     "Ivan Moncovio",
+     "Leandro Pereira",
+     "Francisco Morais"
+    ]
+   },
+   "ALS": {
+    "titulares": [
+     "José Morna",
+     "Jorge Mendes",
+     "Filipe Jacinto",
+     "João Lázaro",
+     "Bernardo Lopes",
+     "Tomás Baião",
+     "Iuri Costa",
+     "Salvador Bento",
+     "Afonso Fernandes",
+     "Francisco Lince",
+     "João Elias"
+    ],
+    "suplentes": [
+     "Xavier Grilo",
+     "Diogo Nunes",
+     "Miguel Gomes",
+     "Hugo Oliveira"
+    ]
+   }
+  },
+  "fonte": null
  },
  {
   "j": 11,
@@ -4165,17 +4384,69 @@
    1
   ],
   "campo": "Campo Municipal, Afonsoeiro",
-  "arbitro": null,
+  "arbitro": "Orlando Coelho",
   "treinadores": [
    "Evaldo",
    "Tiago Fernandes"
   ],
-  "marcadores": [],
+  "marcadores": [
+   {
+    "eq": "AFO",
+    "nome": "Miguel Guimarães",
+    "min": "3"
+   },
+   {
+    "eq": "SAM",
+    "nome": "Martim Barradas",
+    "min": "47"
+   }
+  ],
   "vermelhos": [],
-  "onzes": {},
-  "fonte": null,
-  "sem_ficha": true,
-  "nota": "Só o resultado foi publicado: falta a ficha deste jogo."
+  "onzes": {
+   "AFO": {
+    "titulares": [
+     "Gonçalo Domingos",
+     "Emanuel Antome",
+     "Martim Fernandes",
+     "Braima Fati",
+     "Hugo Ferreira",
+     "Júlio Silva",
+     "Adrian Lungu",
+     "André Gimo",
+     "Miguel Borlido",
+     "Miguel Guimarães",
+     "Waldine Dombela"
+    ],
+    "suplentes": [
+     "Jerson Direito",
+     "Eliote Veke",
+     "Enzo Mangione"
+    ]
+   },
+   "SAM": {
+    "titulares": [
+     "João Costa",
+     "Gonçalo Costa",
+     "João Fina",
+     "Rodrigo Giro",
+     "João Mendonça",
+     "Gonçalo Rocha",
+     "Rúben Martins",
+     "Rodrigo Silva",
+     "Rui Santos",
+     "Martim Barradas",
+     "Thiago Barbosa"
+    ],
+    "suplentes": [
+     "André Almeida",
+     "Rodrigo André",
+     "Flávio Martins",
+     "Guilherme Reis",
+     "Allesson Cavalcante"
+    ]
+   }
+  },
+  "fonte": null
  },
  {
   "j": 11,
@@ -4187,17 +4458,85 @@
    4
   ],
   "campo": "Campo do Castelo, Melides",
-  "arbitro": null,
+  "arbitro": "Tomás Pissarra",
   "treinadores": [
    "José Guerreiro",
    "Carlos Neves"
   ],
-  "marcadores": [],
-  "vermelhos": [],
-  "onzes": {},
-  "fonte": null,
-  "sem_ficha": true,
-  "nota": "Só o resultado foi publicado: falta a ficha deste jogo."
+  "marcadores": [
+   {
+    "eq": "PIN",
+    "nome": "Dimuca Quingumba",
+    "min": "19"
+   },
+   {
+    "eq": "PIN",
+    "nome": "Diogo Baião",
+    "min": "82"
+   },
+   {
+    "eq": "PIN",
+    "nome": "Diogo Tomé",
+    "min": "89"
+   },
+   {
+    "eq": "PIN",
+    "nome": "Diogo Baião",
+    "min": "90+2"
+   }
+  ],
+  "vermelhos": [
+   {
+    "eq": "MEL",
+    "nome": "José Batista",
+    "min": "77"
+   }
+  ],
+  "onzes": {
+   "MEL": {
+    "titulares": [
+     "Romeu Parreira",
+     "Simão Silva",
+     "Rodrigo Candeias",
+     "Pedro Machado",
+     "Gonçalo Valente",
+     "Francisco Matos",
+     "Bernardo Matos",
+     "Rodrigo Pereira",
+     "André Fiuza",
+     "Eduardo Morais",
+     "Gonçalo Silva"
+    ],
+    "suplentes": [
+     "Miguel Jorge",
+     "Tomás Gomes",
+     "André Salvado",
+     "Ricardo Costa"
+    ]
+   },
+   "PIN": {
+    "titulares": [
+     "Rafael Mendão",
+     "Dimuca Quingumba",
+     "Kenedi Oliveira",
+     "João Martinho",
+     "Gabriel Santos",
+     "Brás Tchuda",
+     "Gerson Ferreira",
+     "Gonçalo Boto",
+     "Jorge Iguarán",
+     "Bruno Grou",
+     "Derasse Mendes"
+    ],
+    "suplentes": [
+     "Diogo Baião",
+     "José Marinheiro",
+     "Diogo Tomé",
+     "Afonso Almeida"
+    ]
+   }
+  },
+  "fonte": null
  },
  {
   "j": 9,

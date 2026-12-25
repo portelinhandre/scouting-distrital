@@ -6,7 +6,16 @@
   "cor2": "#f5c800",
   "campo": "Campo Municipal, Afonsoeiro",
   "treinador": "Evaldo",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "Filipe Peralta",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "José Lobo",
+    "funcao": "Fisioterapeuta"
+   }
+  ],
   "setores": {
    "GR": [
     "Gonçalo Domingos"
@@ -44,16 +53,16 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Camisola amarela com riscas pretas nas mangas, calção verde, meias amarelas",
+    "desc": "Camisola amarela com mangas verdes, calção verde, meias brancas",
     "camisola": {
-     "base": "#f6c90e",
-     "manga": "#f6c90e",
-     "gola": "#161616",
+     "base": "#f6cf1c",
+     "manga": "#12783f",
+     "gola": "#12783f",
      "riscas": null,
      "ombro": null
     },
-    "calcao": "#0fa968",
-    "meias": "#f3e24a"
+    "calcao": "#12783f",
+    "meias": "#ffffff"
    },
    {
     "tipo": "Alternativo",
@@ -70,33 +79,33 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "Todo azul-marinho",
+    "desc": "Camisola azul-turquesa, calção e meias pretos",
     "camisola": {
-     "base": "#23286b",
-     "manga": "#23286b",
-     "gola": "#ffffff",
+     "base": "#2f8fae",
+     "manga": "#2f8fae",
+     "gola": "#2f8fae",
      "riscas": null,
      "ombro": null
     },
-    "calcao": "#1f2a55",
-    "meias": "#1f2a55"
+    "calcao": "#161616",
+    "meias": "#161616"
    },
    {
     "tipo": "Guarda-redes 2",
-    "desc": "Todo laranja",
+    "desc": "Camisola azul; calção e meias por confirmar",
     "camisola": {
-     "base": "#f4772c",
-     "manga": "#f4772c",
-     "gola": "#ffffff",
+     "base": "#1b46b8",
+     "manga": "#1b46b8",
+     "gola": "#1b2a55",
      "riscas": null,
      "ombro": null
     },
-    "calcao": "#f4702a",
-    "meias": "#f4702a"
+    "calcao": null,
+    "meias": null
    }
   ],
-  "marca": "adidas",
-  "equip_nota": "Loja da Desportiva, artigos de julho de 2026. Alternativo: fotografia do Jornal de Desporto de 25 de outubro de 2026, com camisola Aronick; falta confirmar a época.",
+  "marca": "Aronick",
+  "equip_nota": "Principal e guarda-redes: fotografias na ficha da FPF de 13/12/2026; o principal foi confirmado como o desta época. Alternativo: fotografia do Jornal de Desporto de 25 de outubro de 2026.",
   "pos_fonte": "zerozero"
  },
  "ALC": {
@@ -106,7 +115,16 @@
   "cor2": "#ffffff",
   "campo": "Campo Francisco Catalão, Alcochete",
   "treinador": "Cláudio Pires",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "José Tavares",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "João Ferreira",
+    "funcao": "Fisioterapeuta"
+   }
+  ],
   "setores": {},
   "alcunhas": {},
   "equipamentos": [
@@ -139,14 +157,20 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
+    "desc": "Camisola azul; calção e meias por confirmar",
+    "camisola": {
+     "base": "#2f86dc",
+     "manga": "#2f86dc",
+     "gola": "#2f86dc",
+     "riscas": null,
+     "ombro": null
+    },
     "calcao": null,
     "meias": null
    }
   ],
   "marca": "adidas",
-  "equip_nota": "Principal confirmado em 2026/27 por fotografia do Jornal de Desporto de 19 de setembro de 2026. Alternativo: loja da Desportiva, 2025/26, por confirmar."
+  "equip_nota": "Principal confirmado em 2026/27 por fotografia do Jornal de Desporto de 19 de setembro de 2026. Alternativo: loja da Desportiva, 2025/26, por confirmar. Guarda-redes: fotografias na ficha da FPF de 13/12/2026."
  },
  "ALS": {
   "nome": "AC Alcacerense",
@@ -155,7 +179,16 @@
   "cor2": "#e0b52a",
   "campo": "Estádio Municipal, Alcácer do Sal",
   "treinador": "José Rodrigues",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "Francisco Fortunato",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Diogo Santos",
+    "funcao": "Treinador estagiário"
+   }
+  ],
   "setores": {
    "GR": [
     "José Morna",
@@ -196,6 +229,20 @@
   "equipamentos": [
    {
     "tipo": "Principal",
+    "desc": "Camisola metade amarela e metade verde; calção e meias por confirmar",
+    "camisola": {
+     "base": "#f2d21b",
+     "manga": "#f2d21b",
+     "gola": "#1e9a4a",
+     "riscas": null,
+     "ombro": null,
+     "metade": "#1e9a4a"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
     "desc": "Camisola branca com faixa verde e amarela ao centro, calção e meias brancos",
     "camisola": {
      "base": "#ffffff",
@@ -213,22 +260,21 @@
     "meias": "#ffffff"
    },
    {
-    "tipo": "Alternativo",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
-   },
-   {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
+    "desc": "Camisola cinzenta e preta, às manchas; calção e meias por confirmar",
+    "camisola": {
+     "base": "#6b6b6b",
+     "manga": "#6b6b6b",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
     "calcao": null,
     "meias": null
    }
   ],
-  "marca": null,
-  "equip_nota": "Fotografia do Jornal de Desporto de 3 de outubro de 2026, na antevisão da 1.ª jornada. O zerozero indica a marca Play. Falta confirmar se é este o principal.",
+  "marca": "Play",
+  "equip_nota": "Principal, guarda-redes e marca: fotografias na ficha da FPF de 13/12/2026; o principal foi confirmado como o desta época. Alternativo: fotografia do Jornal de Desporto de 3 de outubro de 2026.",
   "nota": "José Rodrigues aparece nas fichas desde a 7.ª jornada, no lugar de José Pereira. A troca não foi noticiada.",
   "pos_fonte": "zerozero"
  },
@@ -258,7 +304,11 @@
    },
    {
     "nome": "Nuno Sobral",
-    "funcao": "Diretor técnico"
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Pedro Mestre",
+    "funcao": "Fisioterapeuta"
    }
   ],
   "setores": {
@@ -291,29 +341,23 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Camisola vermelha, calção preto",
+    "desc": "Camisola às riscas verticais vermelhas e brancas, com mangas vermelhas; calção e meias por confirmar",
     "camisola": {
      "base": "#d3202a",
      "manga": "#d3202a",
      "gola": "#d3202a",
-     "riscas": null,
+     "riscas": "#ffffff",
      "ombro": null
     },
-    "calcao": "#161616",
+    "calcao": null,
     "meias": null
    },
    {
     "tipo": "Alternativo",
-    "desc": "Camisola branca e vermelha, calção azul, meias vermelhas",
-    "camisola": {
-     "base": "#ffffff",
-     "manga": "#ffffff",
-     "gola": "#cf1f2e",
-     "riscas": null,
-     "ombro": null
-    },
-    "calcao": "#1f4fc0",
-    "meias": "#cf1f2e"
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
    },
    {
     "tipo": "Guarda-redes",
@@ -324,7 +368,7 @@
    }
   ],
   "marca": null,
-  "equip_nota": "Principal: fotografia do Jornal de Desporto de 4 de outubro de 2026; pode ser camisola de treino, mas as cores batem com as dos veteranos. Alternativo: cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores."
+  "equip_nota": "Principal: fotografias na ficha da FPF de 13/12/2026, com o emblema do clube. Faltam o alternativo, o de guarda-redes e a marca."
  },
  "CAR": {
   "nome": "Juventude Desportiva do Carvalhal",
@@ -333,14 +377,26 @@
   "cor2": "#ffffff",
   "campo": "Parque Desportivo, Carvalhal",
   "treinador": "Rúben Nunes",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "Diogo Sobral",
+    "funcao": "Treinador-adjunto"
+   }
+  ],
   "setores": {},
   "alcunhas": {},
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "[por confirmar]",
-    "camisola": null,
+    "desc": "Camisola azul com faixa diagonal branca e gola branca; calção e meias por confirmar",
+    "camisola": {
+     "base": "#1f4fc4",
+     "manga": "#1f4fc4",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null,
+     "faixa": "#ffffff"
+    },
     "calcao": null,
     "meias": null
    },
@@ -353,14 +409,20 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
+    "desc": "Camisola magenta com gola branca; calção e meias por confirmar",
+    "camisola": {
+     "base": "#a81f7a",
+     "manga": "#a81f7a",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
     "calcao": null,
     "meias": null
    }
   ],
-  "marca": null,
-  "equip_nota": "Sem fonte para os equipamentos desta época. As cores da página vêm do emblema."
+  "marca": "Play",
+  "equip_nota": "Fotografias dos jogadores na ficha da FPF de 13/12/2026, com o emblema do clube. Faltam os calções, as meias e o alternativo."
  },
  "MEL": {
   "nome": "Juventude Desportiva Melidense",
@@ -369,7 +431,12 @@
   "cor2": "#f3ef1a",
   "campo": "Campo do Castelo, Melides",
   "treinador": "José Guerreiro",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "António Jorge Pinto",
+    "funcao": "Treinador-adjunto"
+   }
+  ],
   "setores": {
    "GR": [
     "André Marques",
@@ -437,7 +504,7 @@
    }
   ],
   "marca": "Lacatoni (2025/26)",
-  "equip_nota": "Fotografias do Jornal de Desporto de março e abril de 2026 e Football Kit Archive, época 2025/26. Falta confirmar 2026/27."
+  "equip_nota": "Fotografias do Jornal de Desporto de março e abril de 2026 e Football Kit Archive (2025/26). As cores da camisola aparecem também nas fotografias da ficha da FPF de 13/12/2026."
  },
  "OLI": {
   "nome": "Bairro do Olival",
@@ -452,8 +519,14 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "[por confirmar]",
-    "camisola": null,
+    "desc": "Camisola de riscas verticais verdes e brancas; calção e meias por confirmar",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#12603f",
+     "riscas": "#12603f",
+     "ombro": null
+    },
     "calcao": null,
     "meias": null
    },
@@ -466,14 +539,21 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
+    "desc": "Camisola branca e cor-de-rosa, com mangas cor-de-rosa; calção e meias por confirmar",
+    "camisola": {
+     "base": "#f2eef2",
+     "manga": "#e8328c",
+     "gola": "#e8328c",
+     "riscas": null,
+     "ombro": null,
+     "degrade": "#e8328c"
+    },
     "calcao": null,
     "meias": null
    }
   ],
   "marca": null,
-  "equip_nota": "Sem fonte para os equipamentos desta época. As cores da página vêm do emblema.",
+  "equip_nota": "Principal e guarda-redes: fotografias dos jogadores na ficha da FPF de 13/12/2026, confirmadas como desta época. Faltam os calções, as meias, o alternativo e a marca.",
   "nota": "Duarte Tavares é o treinador desde outubro. O nome completo do clube está por confirmar."
  },
  "PIN": {
@@ -573,10 +653,23 @@
     },
     "calcao": "#161616",
     "meias": "#1d9a4c"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Camisola verde; calção e meias por confirmar",
+    "camisola": {
+     "base": "#3fae5a",
+     "manga": "#3fae5a",
+     "gola": "#3fae5a",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
    }
   ],
-  "marca": "Adidas",
-  "equip_nota": "Principal e guarda-redes: fotografias do Jornal de Desporto de dezembro de 2026. Alternativo: cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores.",
+  "marca": null,
+  "equip_nota": "Principal e guarda-redes: fotografias do Jornal de Desporto de dezembro de 2026. Alternativo: cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores. Guarda-redes 2: fotografias na ficha da FPF de 13/12/2026. Marca por confirmar: o logótipo das fotografias da ficha não se lê e não parece ser o da Adidas.",
   "nota": "O jogo com o Alcacerense terminou 7–1 na ficha. A tabela do Jornal de Desporto conta menos três golos."
  },
  "QUI": {
@@ -694,8 +787,14 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "[por confirmar]",
-    "camisola": null,
+    "desc": "Camisola preta; calção e meias por confirmar",
+    "camisola": {
+     "base": "#1b1b1d",
+     "manga": "#1b1b1d",
+     "gola": "#1b1b1d",
+     "riscas": null,
+     "ombro": null
+    },
     "calcao": null,
     "meias": null
    },
@@ -708,14 +807,20 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
+    "desc": "Camisola azul; calção e meias por confirmar",
+    "camisola": {
+     "base": "#27509c",
+     "manga": "#27509c",
+     "gola": "#27509c",
+     "riscas": null,
+     "ombro": null
+    },
     "calcao": null,
     "meias": null
    }
   ],
   "marca": null,
-  "equip_nota": "Sem fonte para os equipamentos desta época. As cores da página vêm do emblema."
+  "equip_nota": "Fotografias dos jogadores na ficha da FPF de 13/12/2026, confirmadas como camisolas de jogo. Faltam os calções, as meias, o alternativo e a marca."
  },
  "AGM": {
   "nome": "CDR Águas de Moura",
@@ -724,7 +829,12 @@
   "cor2": "#ffffff",
   "campo": "Campo do Olival, Águas de Moura",
   "treinador": "Shawn Omrani",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "Filipe Batista",
+    "funcao": "Treinador-adjunto"
+   }
+  ],
   "setores": {
    "GR": [
     "Francisco Tchimbavo",
@@ -762,12 +872,12 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Camisola vermelha e preta em degradé, calção vermelho e preto, meias pretas",
+    "desc": "Camisola às riscas verticais vermelhas e pretas, calção vermelho e preto, meias pretas",
     "camisola": {
-     "base": "#b81f2c",
-     "manga": "#b81f2c",
+     "base": "#d3202a",
+     "manga": "#d3202a",
      "gola": "#161616",
-     "riscas": null,
+     "riscas": "#161616",
      "ombro": null
     },
     "calcao": "#b81f2c",
@@ -794,8 +904,8 @@
     "meias": null
    }
   ],
-  "marca": "G7 Sport",
-  "equip_nota": "Fotografia do Jornal de Desporto de 20 de agosto de 2026, no jogo com o Pinhalnovense.",
+  "marca": "Umbro",
+  "equip_nota": "Camisolas e marca: fotografias na ficha da FPF de 13/12/2026. Calção e meias: fotografia do Jornal de Desporto de 20 de agosto de 2026, no jogo com o Pinhalnovense.",
   "pos_fonte": "zerozero"
  }
 }
