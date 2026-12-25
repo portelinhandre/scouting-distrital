@@ -1492,5 +1492,306 @@
     }
    ]
   }
- ]
+ ],
+ "tecnica": {
+  "BRA": {
+   "l": [
+    [
+     "João Baía",
+     "Treinador"
+    ]
+   ],
+   "f": "scbraga.pt"
+  },
+  "GIL": {
+   "l": [
+    [
+     "Cláudio Miranda",
+     "Treinador"
+    ],
+    [
+     "Diogo Sousa",
+     "Treinador-adjunto"
+    ],
+    [
+     "Luís Cansado",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "Bernardo Silva",
+     "Preparador físico"
+    ],
+    [
+     "Mário Martins",
+     "Analista"
+    ]
+   ],
+   "f": "gilvicentefc.pt/treinador-sub-15"
+  },
+  "FCP": {
+   "l": [
+    [
+     "José Miranda",
+     "Treinador"
+    ],
+    [
+     "Nuno Maia",
+     "Treinador-adjunto"
+    ],
+    [
+     "José Semedo",
+     "Treinador-adjunto"
+    ],
+    [
+     "Pedro Santos",
+     "Treinador-adjunto"
+    ],
+    [
+     "Miguel Moreira",
+     "Treinador-adjunto"
+    ],
+    [
+     "Igor Bastos",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "André Oliveira",
+     "Preparador físico"
+    ]
+   ],
+   "f": "fcporto.pt, 28/07/2026"
+  },
+  "VSC": {
+   "l": [
+    [
+     "Pedro João",
+     "Treinador"
+    ],
+    [
+     "João Pedro Vilaça",
+     "Treinador-adjunto"
+    ],
+    [
+     "Bruno Ferreira",
+     "Treinador-adjunto"
+    ],
+    [
+     "Marcelo Meira",
+     "Treinador-adjunto"
+    ]
+   ],
+   "f": "vitoriasc.pt, 29/07/2026"
+  },
+  "TAB": {
+   "l": [
+    [
+     "Magno Fonseca",
+     "Treinador"
+    ]
+   ],
+   "f": "zerozero, ficha de 04/11/2026"
+  },
+  "TON": {
+   "l": [
+    [
+     "Gonçalo Costa",
+     "Treinador"
+    ],
+    [
+     "Flávio Cruz",
+     "Equipa técnica"
+    ],
+    [
+     "Domingos Costa",
+     "Equipa técnica"
+    ],
+    [
+     "Daniel Ribeiro",
+     "Equipa técnica"
+    ]
+   ],
+   "f": "zerozero.pt/equipa/cd-tondela/15125 (funções divergentes)"
+  },
+  "PAC": {
+   "l": [
+    [
+     "Pedro Lino",
+     "Treinador"
+    ],
+    [
+     "Martim Batista",
+     "Treinador-adjunto"
+    ],
+    [
+     "André Sousa",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "Tomás Costa",
+     "Preparador físico"
+    ]
+   ],
+   "f": "zerozero.pt/equipa/pacos-de-ferreira/7062"
+  },
+  "SLB": {
+   "l": [
+    [
+     "Rui Silva",
+     "Treinador"
+    ],
+    [
+     "Emílio Sarnago",
+     "Equipa técnica"
+    ]
+   ],
+   "f": "slbenfica.pt, 05/07/2026"
+  },
+  "SCP": {
+   "l": [
+    [
+     "Filipe Santos",
+     "Treinador"
+    ],
+    [
+     "Pedro Loureiro",
+     "Treinador-adjunto"
+    ],
+    [
+     "Diogo Valente",
+     "Treinador-adjunto"
+    ],
+    [
+     "João Eusébio",
+     "Treinador-adjunto"
+    ],
+    [
+     "Tiago Simões",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "André Cruz",
+     "Preparador físico"
+    ],
+    [
+     "João Proença",
+     "Analista"
+    ]
+   ],
+   "f": "abola.pt, 29/07/2026"
+  },
+  "POR": {
+   "l": [
+    [
+     "Miguel Marreiros",
+     "Treinador"
+    ],
+    [
+     "Herlander Pereira",
+     "Treinador-adjunto"
+    ],
+    [
+     "António Marreiro",
+     "Treinador estagiário"
+    ],
+    [
+     "Miguel Gonçalves",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "Pedro Marreiros",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "Luís Costa",
+     "Delegado"
+    ]
+   ],
+   "f": "futebol.portimonense.pt"
+  },
+  "ALV": {
+   "l": [
+    [
+     "Vasco Rodrigues",
+     "Treinador"
+    ],
+    [
+     "Pedro Morgado",
+     "Treinador-adjunto"
+    ],
+    [
+     "Filipe Patrício",
+     "Treinador-adjunto"
+    ],
+    [
+     "Nuno Castela",
+     "Treinador-adjunto"
+    ],
+    [
+     "Rafael Lahne",
+     "Treinador-adjunto"
+    ]
+   ],
+   "f": "zerozero.pt/equipa/fc-alverca/12572"
+  },
+  "SAN": {
+   "l": [
+    [
+     "Cláudio Madruga",
+     "Treinador"
+    ],
+    [
+     "António Dias",
+     "Treinador-adjunto"
+    ],
+    [
+     "Miguel Cláudio",
+     "Treinador-adjunto"
+    ],
+    [
+     "Nuno Teixeira",
+     "Treinador-adjunto"
+    ],
+    [
+     "Filipe Monteiro",
+     "Treinador de guarda-redes"
+    ]
+   ],
+   "f": "zerozero.pt/equipa/academica-santarem/10050"
+  },
+  "EST": {
+   "l": [
+    [
+     "Diogo Fernandes",
+     "Treinador"
+    ],
+    [
+     "António Leite",
+     "Treinador-adjunto"
+    ]
+   ],
+   "f": "zerozero.pt/equipa/estoril-praia/7070"
+  },
+  "FAR": {
+   "l": [
+    [
+     "Marcelo Russo",
+     "Treinador"
+    ],
+    [
+     "Alexandre Augusto",
+     "Treinador-adjunto"
+    ]
+   ],
+   "f": "zerozero.pt/equipa/farense/6931"
+  },
+  "BEL": {
+   "l": [
+    [
+     "Mário Branco",
+     "Treinador de guarda-redes"
+    ]
+   ],
+   "f": "zerozero.pt/equipa/belenenses/7072"
+  }
+ }
 }
