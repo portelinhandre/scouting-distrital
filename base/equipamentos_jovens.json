@@ -1317,6 +1317,36 @@
    ],
    "marca": "Adidas",
    "equip_nota": "Equipamentos do clube. Fonte: loja oficial do clube na Desportiva (modelo 2024-26). O principal foi confirmado como o da época 2026/27; o de guarda-redes não tem época indicada."
+  },
+  "FEL": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Azul com riscas verticais vermelhas, gola azul debruada a vermelho",
+     "camisola": {
+      "base": "#1d4aa8",
+      "manga": "#1d4aa8",
+      "gola": "#d3202e",
+      "riscas": "#d3202e"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco com riscas azuis de contorno vermelho, gola e punhos azuis",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#1d4aa8",
+      "riscas": "#1d4aa8"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "G Sport",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: descrição do Football Kit Archive, lançamento de 6 de agosto de 2026."
   }
  },
  "usa": {
@@ -1423,6 +1453,26 @@
    "OLH": "OLH",
    "DJO": "DJO",
    "CAA": "CAA"
+  },
+  "sub23": {
+   "SCP": "SCP",
+   "EST": "EST",
+   "FEL": "FEL",
+   "RIO": "RIO",
+   "ACV": "ACV",
+   "MOR": "MOR",
+   "FAM": "FAM",
+   "SLB": "SLB",
+   "TOR": "TOR",
+   "VIZ": "VIZ",
+   "FAR": "FAR",
+   "PEN": "PEN",
+   "AMA": "AMA",
+   "GIL": "GIL",
+   "POR": "POR",
+   "LEI": "LEX",
+   "ULE": "UDL",
+   "MAR": "CSM"
   }
  }
 }

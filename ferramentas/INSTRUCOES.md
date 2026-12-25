@@ -53,11 +53,20 @@ Campos opcionais da camisola: `riscas` (verticais), `aneis` (horizontais), `faix
 
 ## Menu e downloads
 
-- `#` é o início, com a escolha entre Distrital e FPF. `#distrital` mostra as provas da AF Setúbal; `#fpf` (seniores), `#fpf-sub-19`, `#fpf-sub-17` e `#fpf-sub-15` mostram as nacionais por escalão. Uma prova nova entra sozinha na área certa: `nac` ou `simples` é FPF, e `escalao` escolhe o separador.
+- `#` é o início, com a escolha entre Distrital e FPF. `#distrital` mostra as provas da AF Setúbal; `#fpf` (seniores), `#fpf-sub-23`, `#fpf-sub-19`, `#fpf-sub-17` e `#fpf-sub-15` mostram as nacionais por escalão. Uma prova nova entra sozinha na área certa: `nac` ou `simples` é FPF, e `escalao` escolhe o separador.
 - `#1`, `#2a` e `#2b` são as provas; a sigla abre a equipa e `#j11-alv-agm` o jogo.
 - `exportar.js` faz o PDF e o PowerPoint a partir de `dados.json`, no momento do download. Não há ficheiros para refazer à segunda-feira: basta `dados.json`. Só se mexe em `exportar.js` se mudar o formato dos dados. `fontes.js` traz os tipos de letra do PDF.
 - O download usa a função `downloads` declarada no artifact. Não a retires.
 - Há uma cópia em https://portelinhandre.github.io/scouting-distrital/ (repositório portelinhandre/scouting-distrital, ramo main), onde qualquer pessoa pode descarregar. Leva os mesmos ficheiros alterados. Quem não pode descarregar no artifact vê um link para lá.
+
+## Liga Next Gen, sub-23 (FPF; antiga Liga Revelação)
+
+`base/sub23.json` (dados) → `python3 ferramentas/sub23.py AAAA-MM-DD` → `sub23.json` (o que a página lê). Só a época 2026/27 e só dados de equipa, sem plantéis nem marcadores. Emblemas em `emblemas/S23-XXX.png`; equipamentos pela lista `usa.sub23` de `base/equipamentos_jovens.json`.
+
+- **Primeira fase concluída**: tabela única de 20 equipas, 16 jogos cada, 160 resultados. A tabela bate com a publicada em pontos e golos: não é preciso mexer. Desempate por diferença de golos e golos marcados, não por confronto direto. O motor para se deixar de bater com `pontos`. A jornada de cada jogo foi deduzida das datas e confirmada com os calendários do Benfica, do Gil Vicente e da 1.ª jornada.
+- **2.ª fase** (`fase2`): cada jogo é `[data, casa, fora, [golos casa, golos fora] ou null, jornada]`. `campeao`: 14 jornadas, de 5/1 a 27/4/2027, calendário completo. `taca`: duas séries de seis, de 19/1 a 27/4; só se conhecem a 1.ª e a 6.ª jornada e os jogos do Gil Vicente e do Benfica. Acrescenta os jogos em falta quando houver fonte (30 por série) e os resultados todas as semanas.
+- Por confirmar: treinador do Leixões; se passa um ou dois por série à fase preliminar da Taça Next Gen (Record diz um, Dia de Jogo diz dois).
+- **Fontes que abrem**: apostaganha.com/equipas/XXX-u23/ (jogos da época com data e resultado, e a tabela), apostascomvalor.com/stats/football/portugal/liga-revelacao-u23, fcfsad.pt/sub-23/classificacao, gilvicentefc.pt/sub-23/ e serbenfiquista.com (calendários). Poucos pedidos de cada vez.
 
 ## Nacional Sub-15, I Divisão (FPF)
 
