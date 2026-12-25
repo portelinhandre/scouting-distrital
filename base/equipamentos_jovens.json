@@ -1288,6 +1288,35 @@
    ],
    "marca": "[por confirmar]",
    "equip_nota": "Equipamentos do clube. Fonte: cores registadas na página do clube na AF Porto, que não indica a época nem o desenho da camisola."
+  },
+  "CAA": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Riscas azul-escuras e brancas com detalhes dourados, calção azul-escuro e meias brancas com topo azul-escuro",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#26304a",
+      "gola": "#26304a",
+      "riscas": "#26304a"
+     },
+     "calcao": "#26304a",
+     "meias": "#ffffff"
+    },
+    {
+     "tipo": "Guarda-redes",
+     "desc": "Vermelho com listas brancas nas mangas",
+     "camisola": {
+      "base": "#d0142c",
+      "manga": "#d0142c",
+      "gola": "#d0142c"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Adidas",
+   "equip_nota": "Equipamentos do clube. Fonte: loja oficial do clube na Desportiva (modelo 2024-26). O principal foi confirmado como o da época 2026/27; o de guarda-redes não tem época indicada."
   }
  },
  "usa": {
@@ -1392,7 +1421,8 @@
    "AVS": "AVS",
    "LOU": "LUL",
    "OLH": "OLH",
-   "DJO": "DJO"
+   "DJO": "DJO",
+   "CAA": "CAA"
   }
  }
 }
