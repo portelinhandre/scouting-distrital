@@ -69,7 +69,22 @@ Prova à parte, com ficheiros próprios: `base/sub15.json` (dados) → `python3 
 - Só conta a época atual. Um resultado sem data ou sem prova de que é desta época não entra (as legendas de fotografias do zerozero misturam épocas).
 - Fontes que funcionam por pesquisa: páginas de equipa sub-15 do zerozero (não uses páginas de estádio), osbelenenses.com, fcalverca.pt ("JOGOS | …"), O Setubalense, estorilpraia.pt, futebol.portimonense.pt, fcporto.ws, glorioso1904.pt e Sofascore. Cuidado com rioavefc.pt/feminino/iniciados, que é a equipa feminina.
 - Classificações intermédias da série (fcfamalicao.pt/academia/sub-15/classificacao, vitoriasc.pt/sub-15) servem para deduzir resultados. Só entra um marcador deduzido quando é o único possível com a tabela oficial.
-- Não passes a outra prova da FPF enquanto faltarem resultados desta.
+- Os resultados em falta continuam por confirmar: tenta completá-los todas as semanas, por pesquisa.
 - Se `sub15.py` der ERRO, corrige os dados, nunca o motor. Se não houver nada novo, não alteres nada: a data mostrada é a da última pesquisa com dados.
 - O regulamento de 2026/27 (quem passa ao apuramento de campeão) está por confirmar. Quando a primeira fase acabar (janeiro de 2027), pára e descreve no resumo: a segunda fase é uma prova nova.
 - Emblemas em `emblemas/S15-XXX.png`: sites oficiais (Feirense, Belenenses, Taboeira), Wikipédia e SeekLogo. Sem ficheiro, a página mostra a sigla; `sub15.py` precisa da pasta `emblemas/` para saber quais existem, por isso descarrega também os S15-*.png.
+
+## Liga 3 e Campeonato de Portugal (FPF, seniores)
+
+Prova à parte: `base/nacional.json` (dados) → `python3 ferramentas/nacional.py AAAA-MM-DD` → `nacional.json` (o que a página lê). Seis séries: `l3a`, `l3b`, `cp1` a `cp4`. `constroi.py` e `sub15.py` não lhe tocam.
+
+- **Todas as segundas-feiras**, por série: acrescenta os jogos da jornada a `resultados` (`j`, `casa`, `fora`, `golos` [casa, fora], `data` AAAA-MM-DD); troca `marcados` pelos jogos da jornada seguinte, com `hora` de Portugal continental ou null; mantém em `marcados` os jogos em atraso e os remarcados; atualiza `oficial` (pontos publicados por equipa) e `ordem` (ordem publicada, que decide os empates em pontos).
+- As siglas estão em `equipas`. Os emblemas são `emblemas/NAC-XXX.png`: `nacional.py` precisa de os encontrar, por isso descarrega-os também.
+- **Fontes que abrem:** `apostaganha.com/equipas/…` (resultados com data, por equipa) e `placardefutebol.com.br` (calendário e horas: hora de Brasília, mais 3 em Lisboa no inverno e mais 4 no verão). Para o CP, adovarense.pt. Por pesquisa normal: FPF, zerozero, O Jogo, Record, A Bola. Não abras diretamente os sites que recusam acesso.
+- **Confere cada resultado em duas fontes** e a tabela calculada com a publicada. Um resultado só com uma fonte ou com fontes que se contradizem não entra: fica em `marcados`, com a data do jogo, e a página mostra-o como em atraso sem resultado conhecido.
+- A segunda volta é a mesma jornada mais 9 (Liga 3) ou mais 13 (CP), com a casa trocada; o motor cria esses jogos com as datas de `datas`. Exceções já tratadas: SAL-MAC conta como J16 e MAC-SAL joga-se a 30/1/2027 (J3); IMO-LAG conta como J15 e LAG-IMO joga-se a 24/1/2027 (J2); CIN-MAC (J10) jogou-se em Cinfães; COV-LUS (J14) foi antecipado. JUV-SCB (J9) está adiado sem data: quando houver data, muda `data` em `marcados`.
+- `tecnica`: [nome, função] por sigla, só com fonte de 2026/27. O principal tem a função `Treinador`. Treinador principal por confirmar: SJV, VIM, USE, MAL, NAZ, REA, JUV, DEZ, LAG, POR. O do FAZ é interino, anunciado em novembro: confirma se continua. As trocas de treinador são frequentes: procura-as todas as semanas.
+- `notas`: uma frase por equipa. DEZ: a desclassificação decidida pelo Conselho de Disciplina está suspensa pelo tribunal; vê se há novidades. Se houver retirada de pontos ou desclassificação efetiva, pára e descreve no resumo.
+- Fim da primeira fase: Liga 3 a 30/1/2027, CP a 17/4/2027. A segunda fase é uma prova nova: pára e descreve no resumo.
+- Se `nacional.py` der ERRO, corrige os dados, nunca o motor. Se não conseguires completar uma jornada, publica o que está confirmado.
+- Os números são só do campeonato. Não há fichas de jogo, marcadores, plantéis nem equipamentos para estas provas.
