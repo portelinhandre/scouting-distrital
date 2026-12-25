@@ -1146,16 +1146,16 @@
  "CAS": {
   "equipamentos": [
    {
-    "tipo": "Usado em jogo",
-    "desc": "Amarelo com ombros e calção verdes",
+    "tipo": "Principal",
+    "desc": "Amarelo com ombros e mangas verdes, calção e meias verdes",
     "camisola": {
      "base": "#f5cf1b",
-     "manga": "#f5cf1b",
+     "manga": "#12803f",
      "gola": "#12803f",
      "ombro": "#12803f"
     },
     "calcao": "#12803f",
-    "meias": null
+    "meias": "#12803f"
    },
    {
     "tipo": "Alternativo",
@@ -1166,7 +1166,7 @@
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Fotografia de imprensa regional: jogo na Guarda, 8 de novembro de 2026. Sem etiqueta oficial: a designação é uma leitura das fotografias."
+  "equip_nota": "Fotografias da Rádio AVfm em dois jogos em casa, com a Ovarense (agosto) e o Florgrade (novembro de 2026), e de um jogo na Guarda. Sem etiqueta oficial: a designação é uma leitura das fotografias."
  },
  "MAC": {
   "equipamentos": [
@@ -1249,7 +1249,7 @@
   "equipamentos": [
    {
     "tipo": "Usado em jogo",
-    "desc": "Listas vermelhas e pretas, calção preto",
+    "desc": "Listas vermelhas e pretas, calção e meias pretos",
     "camisola": {
      "base": "#c8202f",
      "manga": "#c8202f",
@@ -1257,7 +1257,7 @@
      "riscas": "#17181a"
     },
     "calcao": "#17181a",
-    "meias": null
+    "meias": "#17181a"
    },
    {
     "tipo": "Alternativo",
@@ -1273,11 +1273,16 @@
  "ALP": {
   "equipamentos": [
    {
-    "tipo": "Principal",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "tipo": "Usado em jogo",
+    "desc": "Listas azuis e brancas, calção e meias azuis, fora de casa",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#1f4fb0",
+     "gola": "#1f4fb0",
+     "riscas": "#1f4fb0"
+    },
+    "calcao": "#1f4fb0",
+    "meias": "#1f4fb0"
    },
    {
     "tipo": "Alternativo",
@@ -1285,10 +1290,21 @@
     "camisola": null,
     "calcao": null,
     "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Cinzento",
+    "camisola": {
+     "base": "#b4b7bb",
+     "manga": "#b4b7bb",
+     "gola": "#17181a"
+    },
+    "calcao": "#b4b7bb",
+    "meias": "#b4b7bb"
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Sem fonte encontrada para esta época."
+  "equip_nota": "Fotografias da Rádio AVfm: jogo em Ovar, 1 de novembro de 2026. Sem etiqueta oficial: a designação é uma leitura das fotografias."
  },
  "CIN": {
   "equipamentos": [
@@ -1397,6 +1413,18 @@
   "equipamentos": [
    {
     "tipo": "Usado em jogo",
+    "desc": "Listas amarelas e vermelhas, calção preto, em Ovar",
+    "camisola": {
+     "base": "#f5cf1b",
+     "manga": "#f5cf1b",
+     "gola": "#c8202f",
+     "riscas": "#c8202f"
+    },
+    "calcao": "#17181a",
+    "meias": null
+   },
+   {
+    "tipo": "Usado em jogo",
     "desc": "Preto com pormenores amarelos e vermelhos, calção preto",
     "camisola": {
      "base": "#17181a",
@@ -1407,15 +1435,19 @@
     "meias": null
    },
    {
-    "tipo": "Alternativo",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "tipo": "Guarda-redes",
+    "desc": "Verde",
+    "camisola": {
+     "base": "#17925a",
+     "manga": "#17925a",
+     "gola": "#17925a"
+    },
+    "calcao": "#17925a",
+    "meias": "#17925a"
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Fotografia de imprensa regional: jogo na Guarda, 6 de dezembro de 2026. Sem etiqueta oficial: a designação é uma leitura das fotografias."
+  "equip_nota": "Fotografias da Rádio AVfm (Ovar, setembro de 2026) e da imprensa regional (Guarda, 6 de dezembro de 2026). Sem etiqueta oficial: a designação é uma leitura das fotografias."
  },
  "MLV": {
   "equipamentos": [
@@ -1740,11 +1772,15 @@
  "NAZ": {
   "equipamentos": [
    {
-    "tipo": "Principal",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "tipo": "Usado em jogo",
+    "desc": "Laranja, calção e meias brancos, fora de casa",
+    "camisola": {
+     "base": "#ee7a1c",
+     "manga": "#ee7a1c",
+     "gola": "#ee7a1c"
+    },
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
    },
    {
     "tipo": "Alternativo",
@@ -1755,20 +1791,20 @@
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Sem fonte encontrada para esta época."
+  "equip_nota": "Fotografia do Diário de Leiria: jogo em Castelo Branco, dezembro de 2026. Sem etiqueta oficial: a designação é uma leitura das fotografias."
  },
  "FAZ": {
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Amarelo (2025/26)",
+    "desc": "Amarelo-torrado com vivos pretos, calção igual, meias amarelas",
     "camisola": {
-     "base": "#f5cf1b",
-     "manga": "#f5cf1b",
+     "base": "#f0a02c",
+     "manga": "#f0a02c",
      "gola": "#17181a"
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#f0a02c",
+    "meias": "#f5cf1b"
    },
    {
     "tipo": "Alternativo",
@@ -1776,10 +1812,21 @@
     "camisola": null,
     "calcao": null,
     "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Grená",
+    "camisola": {
+     "base": "#8f1d35",
+     "manga": "#8f1d35",
+     "gola": "#8f1d35"
+    },
+    "calcao": null,
+    "meias": null
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Fotografia da festa do título distrital, em maio de 2026. Falta confirmar 2026/27."
+  "equip_nota": "Fotografia de O Almeirinense: jogo em casa da Taça de Portugal com o Estrela da Amadora, outubro de 2026. O tom exato pode variar com a edição da fotografia."
  },
  "SIN": {
   "equipamentos": [
