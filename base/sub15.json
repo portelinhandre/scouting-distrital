@@ -615,6 +615,76 @@
       2
      ],
      "data": null
+    },
+    {
+     "j": 1,
+     "casa": "TON",
+     "fora": "RIO",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-08-29"
+    },
+    {
+     "j": 2,
+     "casa": "GIL",
+     "fora": "TAB",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 9,
+     "casa": "FEI",
+     "fora": "TON",
+     "golos": [
+      3,
+      4
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 14,
+     "casa": "GIL",
+     "fora": "FAM",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-01"
+    },
+    {
+     "j": 15,
+     "casa": "FAM",
+     "fora": "PAC",
+     "golos": [
+      5,
+      1
+     ],
+     "data": "2026-12-05"
+    },
+    {
+     "j": 16,
+     "casa": "PAC",
+     "fora": "GIL",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-12-08"
+    },
+    {
+     "j": 1,
+     "casa": "VSC",
+     "fora": "GIL",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-08-29"
     }
    ]
   },
@@ -1486,6 +1556,56 @@
      "fora": "EST",
      "golos": [
       1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "SAN",
+     "fora": "FAR",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 14,
+     "casa": "BEL",
+     "fora": "FAR",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-12-01"
+    },
+    {
+     "j": 2,
+     "casa": "ANC",
+     "fora": "FAR",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "SAN",
+     "fora": "BEL",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "BEL",
+     "fora": "ANC",
+     "golos": [
+      7,
       1
      ],
      "data": null

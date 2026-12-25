@@ -38,6 +38,8 @@ for S in B['series']:
         if x['gm'] is not None and len(velho)==x['j'] and som(velho)!=(x['gm'],x['gs'],x['pts']): erros.append(f"{t}: {som(velho)} != tabela")
         nov=[q for q in feitos if q['data']>=B['tabela_data']]
         ag=None
+        # todos os resultados desde a tabela conhecidos: os pontos atuais calculam-se
+        if t not in agora and x['gm'] is not None and nov and all(q['golos'] for q in nov) and x['j']+len(nov)==len(feitos): agora[t]=(len(feitos),x['pts']+som(nov)[2])
         if t in agora:
             j,p=agora[t];ag=dict(j=j,pts=p)
             kn=[q for q in nov if q['golos']]
