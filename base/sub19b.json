@@ -823,6 +823,16 @@
       2
      ],
      "data": null
+    },
+    {
+     "j": 11,
+     "casa": "LIM",
+     "fora": "MIR",
+     "golos": [
+      4,
+      1
+     ],
+     "data": null
     }
    ]
   },
@@ -914,8 +924,8 @@
      "v": 5,
      "e": 2,
      "d": 2,
-     "gm": null,
-     "gs": null,
+     "gm": 20,
+     "gs": 6,
      "pts": 17
     },
     {
@@ -954,8 +964,8 @@
      "v": 3,
      "e": 3,
      "d": 3,
-     "gm": null,
-     "gs": null,
+     "gm": 8,
+     "gs": 12,
      "pts": 12
     },
     {
@@ -984,8 +994,8 @@
      "v": 3,
      "e": 1,
      "d": 5,
-     "gm": null,
-     "gs": null,
+     "gm": 13,
+     "gs": 15,
      "pts": 10
     },
     {
@@ -1004,8 +1014,8 @@
      "v": 0,
      "e": 1,
      "d": 8,
-     "gm": null,
-     "gs": null,
+     "gm": 4,
+     "gs": 34,
      "pts": 1
     }
    ],
@@ -1064,9 +1074,12 @@
      "j": 2,
      "casa": "SAN",
      "fora": "TRA",
-     "golos": null,
+     "golos": [
+      3,
+      0
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 2,
@@ -1112,9 +1125,12 @@
      "j": 3,
      "casa": "SAN",
      "fora": "ARR",
-     "golos": null,
+     "golos": [
+      3,
+      0
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 3,
@@ -1160,9 +1176,11 @@
      "j": 4,
      "casa": "ARR",
      "fora": "TRA",
-     "golos": null,
-     "data": null,
-     "desfecho": "E"
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
     },
     {
      "j": 4,
@@ -1208,9 +1226,11 @@
      "j": 5,
      "casa": "SAN",
      "fora": "ACV",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
     },
     {
      "j": 5,
@@ -1236,25 +1256,33 @@
      "j": 5,
      "casa": "LOU",
      "fora": "BMR",
-     "golos": null,
+     "golos": [
+      3,
+      0
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 5,
      "casa": "TRA",
      "fora": "LEI",
-     "golos": null,
-     "data": null,
-     "desfecho": "D"
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
     },
     {
      "j": 6,
      "casa": "ACV",
      "fora": "ARR",
-     "golos": null,
+     "golos": [
+      5,
+      0
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 6,
@@ -1300,9 +1328,12 @@
      "j": 7,
      "casa": "ARR",
      "fora": "NOG",
-     "golos": null,
+     "golos": [
+      4,
+      0
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 7,
@@ -1348,9 +1379,11 @@
      "j": 8,
      "casa": "ACV",
      "fora": "TRA",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
     },
     {
      "j": 8,
@@ -1397,9 +1430,11 @@
      "j": 9,
      "casa": "ACV",
      "fora": "NOG",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
     },
     {
      "j": 9,
@@ -1466,9 +1501,12 @@
      "j": 10,
      "casa": "LEI",
      "fora": "ARR",
-     "golos": null,
+     "golos": [
+      2,
+      3
+     ],
      "data": null,
-     "desfecho": "D"
+     "deduzido": true
     },
     {
      "j": 10,
@@ -1599,8 +1637,8 @@
      "v": 8,
      "e": 0,
      "d": 2,
-     "gm": null,
-     "gs": null,
+     "gm": 22,
+     "gs": 6,
      "pts": 24
     },
     {
@@ -2239,9 +2277,11 @@
      "j": 9,
      "casa": "AMA",
      "fora": "ELV",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      4,
+      1
+     ],
+     "data": null
     },
     {
      "j": 10,
@@ -2420,8 +2460,8 @@
      "v": 8,
      "e": 1,
      "d": 2,
-     "gm": null,
-     "gs": null,
+     "gm": 29,
+     "gs": 8,
      "pts": 25
     },
     {
@@ -2500,8 +2540,8 @@
      "v": 1,
      "e": 4,
      "d": 6,
-     "gm": null,
-     "gs": null,
+     "gm": 8,
+     "gs": 24,
      "pts": 7
     },
     {
@@ -2719,9 +2759,12 @@
      "j": 4,
      "casa": "VFC",
      "fora": "LGC",
-     "golos": null,
+     "golos": [
+      3,
+      0
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 4,
@@ -4466,6 +4509,30 @@
     [
      "Gonçalo Pinto",
      "Treinador"
+    ]
+   ]
+  },
+  "CAL": {
+   "l": [
+    [
+     "José Simões",
+     "Treinador"
+    ],
+    [
+     "Renato Galveias",
+     "Treinador adjunto"
+    ],
+    [
+     "Rafael Creio",
+     "Treinador adjunto"
+    ],
+    [
+     "Tiago Guimarães",
+     "Preparador físico"
+    ],
+    [
+     "Ricardo Gonçalves",
+     "Treinador de guarda-redes"
     ]
    ]
   }
