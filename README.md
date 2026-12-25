@@ -1,8 +1,8 @@
 # Scouting
 
-Plataforma de scouting da época 2026/27: seniores da AF Setúbal (1.ª Divisão e 2.ª Divisão, Séries A e B) e provas nacionais da FPF (Liga 3, Campeonato de Portugal, Liga Next Gen sub-23, Sub-19, Sub-17 e Sub-15). Atualizada às segundas-feiras.
+Plataforma de scouting da época 2026/27: seniores da AF Setúbal (1.ª Divisão e 2.ª Divisão, Séries A e B) e provas nacionais da FPF (Liga 3, Campeonato de Portugal, Liga Next Gen sub-23, Sub-19, Sub-17 e Sub-15) e futebol feminino da FPF (Liga BPI). Atualizada às segundas-feiras.
 
-- Início com a escolha entre Distrital e FPF (esta dividida por escalão), pesquisa e uma página por prova, equipa e jogo.
+- Início com a escolha entre Distrital, FPF (dividida por escalão) e Feminino, pesquisa e uma página por prova, equipa e jogo.
 - Download do scouting de cada equipa em PDF ou PowerPoint, feito no browser.
 
 É uma página estática: `index.html` lê `dados.json`, que é gerado por `ferramentas/constroi.py` a partir da pasta `base/`.

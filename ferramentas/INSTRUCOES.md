@@ -61,12 +61,22 @@ Campos opcionais da camisola: `riscas` (verticais), `aneis` (horizontais), `faix
 
 ## Liga Next Gen, sub-23 (FPF; antiga Liga Revelação)
 
-`base/sub23.json` (dados) → `python3 ferramentas/sub23.py AAAA-MM-DD` → `sub23.json` (o que a página lê). Só a época 2026/27 e só dados de equipa, sem plantéis nem marcadores. Emblemas em `emblemas/S23-XXX.png`; equipamentos pela lista `usa.sub23` de `base/equipamentos_jovens.json`.
+`base/sub23.json` (dados) → `python3 ferramentas/sub23.py AAAA-MM-DD` → `sub23.json` (o que a página lê). Só a época 2026/27. Emblemas em `emblemas/S23-XXX.png`; equipamentos pela lista `usa.sub23` de `base/equipamentos_jovens.json`.
 
 - **Primeira fase concluída**: tabela única de 20 equipas, 16 jogos cada, 160 resultados. A tabela bate com a publicada em pontos e golos: não é preciso mexer. Desempate por diferença de golos e golos marcados, não por confronto direto. O motor para se deixar de bater com `pontos`. A jornada de cada jogo foi deduzida das datas e confirmada com os calendários do Benfica, do Gil Vicente e da 1.ª jornada.
 - **2.ª fase** (`fase2`): cada jogo é `[data, casa, fora, [golos casa, golos fora] ou null, jornada]`. `campeao`: 14 jornadas, de 5/1 a 27/4/2027, calendário completo. `taca`: duas séries de seis, de 19/1 a 27/4; só se conhecem a 1.ª e a 6.ª jornada e os jogos do Gil Vicente e do Benfica. Acrescenta os jogos em falta quando houver fonte (30 por série) e os resultados todas as semanas.
+- **Jogadores** (`base/jogadores_s23.json`): plantéis dos sites dos clubes e marcadores da primeira fase (Flashscore). Regra: só entra o nome de quem tem 18 anos confirmados por data de nascimento (ficha do clube ou do Soccerway); dos outros guarda-se só a contagem (`omitidos`), e a data de nascimento nunca se guarda. A lista da primeira fase está fechada: não é preciso mexer nela todas as semanas. `adultos` é id do Flashscore → [nome, posição]; `marcadores` usa esses ids.
 - Por confirmar: treinador do Leixões; se passa um ou dois por série à fase preliminar da Taça Next Gen (Record diz um, Dia de Jogo diz dois).
 - **Fontes que abrem**: apostaganha.com/equipas/XXX-u23/ (jogos da época com data e resultado, e a tabela), apostascomvalor.com/stats/football/portugal/liga-revelacao-u23, fcfsad.pt/sub-23/classificacao, gilvicentefc.pt/sub-23/ e serbenfiquista.com (calendários). Poucos pedidos de cada vez.
+
+## Futebol feminino (FPF; área própria, `#feminino`)
+
+- Só provas da FPF, nada distrital. Divisões: Liga BPI (feita), II, III e IV Divisão e formação (por fazer). O menu mostra só as que têm dados: na página, `ESF` liga o `nivel` da série a cada endereço.
+- Ficheiros: `base/feminino.json` (resultados, jogos marcados, datas, equipa técnica, pontos e golos oficiais), `base/jogadores_fem.json` (plantéis e marcadoras), `base/equipamentos_fem.json`; `python3 ferramentas/feminino.py` gera `feminino.json`. Chaves `FEM-XXX`.
+- Todas as segundas: 1) resultados novos em `resultados` (Flashscore, liga-de-futebol-feminino-bpi) e tirar esses jogos de `marcados`; juntar os jogos marcados das jornadas seguintes; 2) `ordem`, `oficial` e `golos` pela tabela publicada; o motor dá ERRO se não bater; 3) `python3 ferramentas/jogadores_fem.py AAAA-MM-DD` para plantéis e marcadoras (rever os nomes novos que ele assinalar, em `NM`/`AC`); 4) data em `atualizado`; 5) correr o motor.
+- A segunda volta repete a primeira com a casa trocada: a jornada n+9 é o inverso da jornada n. Sporting-Marítimo da 11.ª jornada foi antecipado; Marítimo-Sporting da 2.ª está por jogar, sem data; Benfica-Vitória SC da 3.ª está em atraso (3/1/2027, por confirmar).
+- Formato 2026/27: 10 equipas, 18 jornadas. 1.º: fase principal da Liga dos Campeões. 2.º e 3.º: qualificação. 8.º e 9.º: play-off de manutenção. 10.º desce.
+- Jogadoras: não pôr o nome de quem se saiba ser menor. Nos escalões de formação, nunca nomes.
 
 ## Nacional Sub-15, I Divisão (FPF)
 

@@ -1,0 +1,2459 @@
+{
+"data": "2026-12-25",
+"plantel": {
+"SLB": {
+"j": [
+[
+"Lena Pauels",
+1,
+"GR",
+7,
+630,
+0,
+0,
+0
+],
+[
+"Catarina Amado",
+19,
+"DEF",
+6,
+499,
+0,
+0,
+0
+],
+[
+"Ana Borges",
+11,
+"DEF",
+2,
+21,
+0,
+1,
+0
+],
+[
+"Oluwatosin Demehin",
+4,
+"DEF",
+5,
+378,
+0,
+0,
+0
+],
+[
+"Diana Gomes",
+22,
+"DEF",
+7,
+522,
+1,
+1,
+0
+],
+[
+"Marit Lund",
+5,
+"DEF",
+7,
+604,
+2,
+1,
+0
+],
+[
+"Tinkara Testen",
+31,
+"DEF",
+5,
+360,
+0,
+0,
+0
+],
+[
+"Anna Csiki",
+14,
+"MED",
+7,
+470,
+1,
+0,
+0
+],
+[
+"Caroline-Sophie Moller",
+10,
+"MED",
+7,
+570,
+2,
+0,
+0
+],
+[
+"Andreia Norton",
+8,
+"MED",
+7,
+281,
+2,
+0,
+0
+],
+[
+"Pauleta",
+21,
+"MED",
+6,
+338,
+0,
+1,
+0
+],
+[
+"Carolina Tristão",
+23,
+"MED",
+5,
+211,
+0,
+0,
+0
+],
+[
+"Froya Dorsin",
+7,
+"AVA",
+7,
+487,
+2,
+0,
+0
+],
+[
+"Chandra Davidson",
+25,
+"AVA",
+7,
+372,
+4,
+1,
+0
+],
+[
+"Flourish Sabastine",
+18,
+"AVA",
+7,
+257,
+0,
+0,
+0
+],
+[
+"Ziqin Shao",
+26,
+"AVA",
+5,
+110,
+0,
+0,
+0
+],
+[
+"Nycole Raysla",
+9,
+"AVA",
+6,
+432,
+4,
+0,
+0
+],
+[
+"Lúcia Alves",
+13,
+"AVA",
+6,
+372,
+1,
+0,
+0
+]
+],
+"omitidos": 1,
+"golos_omitidos": 0
+},
+"FCP": {
+"j": [
+[
+"Cora Brendle",
+1,
+"GR",
+8,
+720,
+0,
+0,
+0
+],
+[
+"Mariana Azevedo",
+17,
+"DEF",
+2,
+159,
+0,
+0,
+0
+],
+[
+"Vânia Duarte",
+24,
+"DEF",
+5,
+304,
+1,
+0,
+0
+],
+[
+"Lana Golob",
+4,
+"DEF",
+8,
+583,
+1,
+1,
+0
+],
+[
+"Ema Gonçalves",
+2,
+"DEF",
+1,
+30,
+0,
+1,
+0
+],
+[
+"Inês Nogueira",
+20,
+"DEF",
+8,
+504,
+0,
+2,
+0
+],
+[
+"Alice Reto",
+5,
+"DEF",
+5,
+416,
+0,
+0,
+0
+],
+[
+"Daniela Santos",
+30,
+"DEF",
+8,
+698,
+1,
+0,
+0
+],
+[
+"Letícia Almeida",
+6,
+"MED",
+7,
+255,
+0,
+2,
+0
+],
+[
+"Angeline da Costa",
+14,
+"MED",
+5,
+133,
+1,
+0,
+0
+],
+[
+"Maria Negrão",
+10,
+"MED",
+8,
+703,
+1,
+1,
+0
+],
+[
+"Fátima Pinto",
+18,
+"MED",
+7,
+620,
+1,
+3,
+0
+],
+[
+"Morgan Stone",
+8,
+"MED",
+8,
+567,
+1,
+1,
+0
+],
+[
+"Ana Teles",
+11,
+"MED",
+4,
+37,
+0,
+0,
+0
+],
+[
+"Eliza Turner",
+12,
+"MED",
+8,
+649,
+2,
+1,
+0
+],
+[
+"Maria Ferreira",
+7,
+"AVA",
+8,
+564,
+1,
+2,
+0
+],
+[
+"Lina Jamai",
+19,
+"AVA",
+4,
+51,
+0,
+0,
+0
+],
+[
+"Alex Kerr",
+9,
+"AVA",
+7,
+479,
+2,
+0,
+0
+],
+[
+"Fatumata Sisse",
+23,
+"AVA",
+5,
+289,
+1,
+1,
+0
+],
+[
+"Soraya França",
+15,
+"AVA",
+4,
+137,
+1,
+1,
+0
+]
+],
+"omitidos": 1,
+"golos_omitidos": 0
+},
+"BRA": {
+"j": [
+[
+"Aline Lima",
+1,
+"GR",
+4,
+360,
+0,
+0,
+0
+],
+[
+"Samantha Murphy",
+11,
+"GR",
+4,
+360,
+0,
+1,
+0
+],
+[
+"Alícia Correia",
+19,
+"DEF",
+8,
+488,
+0,
+1,
+0
+],
+[
+"Emilia Hirche",
+17,
+"DEF",
+8,
+708,
+0,
+2,
+0
+],
+[
+"Leah Lewis",
+5,
+"DEF",
+7,
+630,
+3,
+2,
+0
+],
+[
+"Maria Miller",
+2,
+"DEF",
+7,
+472,
+1,
+1,
+0
+],
+[
+"Ashley Moon",
+21,
+"DEF",
+3,
+149,
+0,
+0,
+0
+],
+[
+"Maria Alagoa",
+8,
+"MED",
+6,
+159,
+0,
+0,
+0
+],
+[
+"Marie Blommaert",
+30,
+"MED",
+1,
+24,
+0,
+0,
+0
+],
+[
+"Nádia Bravo",
+86,
+"MED",
+8,
+633,
+0,
+1,
+0
+],
+[
+"Inês Maia",
+20,
+"MED",
+4,
+244,
+1,
+1,
+0
+],
+[
+"Ana Rute",
+23,
+"MED",
+6,
+239,
+0,
+1,
+0
+],
+[
+"Cristiana Vieira",
+25,
+"MED",
+6,
+392,
+0,
+0,
+0
+],
+[
+"Francisca Castro",
+42,
+"AVA",
+4,
+66,
+0,
+0,
+0
+],
+[
+"Margaret Detrizio",
+14,
+"AVA",
+7,
+196,
+0,
+0,
+0
+],
+[
+"Marta Ferreira",
+38,
+"AVA",
+8,
+561,
+0,
+0,
+0
+],
+[
+"Maribel Flores",
+7,
+"AVA",
+8,
+451,
+0,
+0,
+0
+],
+[
+"Inês Gonçalves",
+57,
+"AVA",
+6,
+272,
+0,
+0,
+0
+],
+[
+"Lidiane",
+10,
+"AVA",
+8,
+398,
+1,
+0,
+0
+],
+[
+"McKenna Martinez",
+22,
+"AVA",
+8,
+575,
+2,
+2,
+0
+],
+[
+"Malu Schmidt",
+9,
+"AVA",
+8,
+543,
+5,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0
+},
+"SCP": {
+"j": [
+[
+"Cassie Coster",
+99,
+"GR",
+8,
+720,
+0,
+0,
+0
+],
+[
+"Ashley Barron",
+41,
+"DEF",
+5,
+450,
+1,
+0,
+0
+],
+[
+"Érica Cancelinha",
+4,
+"DEF",
+4,
+216,
+0,
+0,
+0
+],
+[
+"Mackenzie Cherry",
+26,
+"DEF",
+3,
+98,
+0,
+0,
+0
+],
+[
+"Ágata Filipa Pimenta",
+16,
+"DEF",
+6,
+458,
+1,
+0,
+0
+],
+[
+"Georgia Eaton-Collins",
+6,
+"DEF",
+8,
+720,
+0,
+1,
+0
+],
+[
+"Madalena Marau",
+28,
+"DEF",
+5,
+228,
+0,
+0,
+0
+],
+[
+"Emma Ramírez",
+23,
+"DEF",
+8,
+691,
+0,
+0,
+0
+],
+[
+"Florencia Bonsegundo",
+19,
+"MED",
+4,
+90,
+0,
+0,
+0
+],
+[
+"Andreia Bravo",
+39,
+"MED",
+8,
+557,
+0,
+1,
+0
+],
+[
+"Beatriz Cameirão",
+15,
+"MED",
+8,
+694,
+2,
+0,
+0
+],
+[
+"Joana Martins",
+7,
+"MED",
+7,
+321,
+0,
+0,
+0
+],
+[
+"Ruby Grant",
+8,
+"MED",
+8,
+553,
+0,
+1,
+0
+],
+[
+"Jeneva Hernandez-Gray",
+2,
+"MED",
+1,
+53,
+1,
+0,
+0
+],
+[
+"Brenda Perez",
+11,
+"MED",
+6,
+144,
+0,
+1,
+0
+],
+[
+"Carla Armengol",
+20,
+"AVA",
+6,
+305,
+1,
+0,
+0
+],
+[
+"Neuza Besugo",
+10,
+"AVA",
+8,
+384,
+1,
+1,
+0
+],
+[
+"Maisa Correia",
+42,
+"AVA",
+1,
+14,
+0,
+0,
+0
+],
+[
+"Ana Dias",
+52,
+"AVA",
+7,
+283,
+2,
+0,
+0
+],
+[
+"Telma Encarnação",
+9,
+"AVA",
+8,
+624,
+5,
+1,
+0
+],
+[
+"Miri O'Donnel",
+78,
+"AVA",
+3,
+86,
+0,
+0,
+0
+],
+[
+"Joana Reis",
+null,
+"AVA",
+1,
+8,
+0,
+1,
+0
+],
+[
+"Carolina Santiago",
+13,
+"AVA",
+5,
+223,
+1,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0
+},
+"VAL": {
+"j": [
+[
+"Erin Seppi",
+31,
+"GR",
+8,
+720,
+0,
+0,
+0
+],
+[
+"Margaux Chauvet",
+16,
+"DEF",
+5,
+273,
+0,
+1,
+0
+],
+[
+"Ana Cruz",
+5,
+"DEF",
+7,
+246,
+0,
+0,
+0
+],
+[
+"Carolina Ferreira",
+7,
+"DEF",
+6,
+479,
+1,
+0,
+0
+],
+[
+"Constança Maia",
+71,
+"DEF",
+2,
+45,
+0,
+0,
+0
+],
+[
+"Constance Maia",
+71,
+"DEF",
+4,
+47,
+0,
+0,
+0
+],
+[
+"Sara Monteiro",
+2,
+"DEF",
+8,
+720,
+0,
+2,
+0
+],
+[
+"Marie Mulot",
+4,
+"DEF",
+8,
+460,
+0,
+3,
+0
+],
+[
+"Joana Silva",
+3,
+"DEF",
+7,
+497,
+1,
+3,
+1
+],
+[
+"Matilde Sousa",
+15,
+"DEF",
+7,
+527,
+0,
+4,
+1
+],
+[
+"Maria Cruz",
+20,
+"MED",
+3,
+35,
+0,
+0,
+0
+],
+[
+"Melanie Florentino",
+19,
+"MED",
+8,
+132,
+0,
+0,
+0
+],
+[
+"Gesa Marashi",
+14,
+"MED",
+5,
+408,
+1,
+1,
+0
+],
+[
+"Vanessa Marques",
+17,
+"MED",
+7,
+621,
+1,
+0,
+0
+],
+[
+"Matilde Nave",
+27,
+"MED",
+8,
+641,
+2,
+1,
+0
+],
+[
+"Marcie O'Meara",
+23,
+"MED",
+1,
+8,
+0,
+0,
+0
+],
+[
+"Charlotte Schmit",
+8,
+"MED",
+5,
+337,
+0,
+0,
+0
+],
+[
+"Inês Silva",
+77,
+"MED",
+8,
+378,
+0,
+0,
+0
+],
+[
+"Kelly Bullock",
+9,
+"AVA",
+8,
+635,
+2,
+0,
+0
+],
+[
+"Cristina Ferreira",
+10,
+"AVA",
+5,
+210,
+0,
+0,
+0
+],
+[
+"Marta Gestera",
+11,
+"AVA",
+8,
+485,
+1,
+1,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0
+},
+"TOR": {
+"j": [
+[
+"Rute Costa",
+66,
+"GR",
+7,
+630,
+0,
+0,
+0
+],
+[
+"Carolina Joia",
+55,
+"GR",
+1,
+90,
+0,
+0,
+0
+],
+[
+"Bárbara Lopes",
+68,
+"DEF",
+8,
+677,
+0,
+0,
+0
+],
+[
+"Nuria Mendoza",
+14,
+"DEF",
+8,
+720,
+1,
+1,
+0
+],
+[
+"Catarina Pereira",
+16,
+"DEF",
+7,
+472,
+0,
+0,
+0
+],
+[
+"Carolina Pimenta",
+33,
+"DEF",
+5,
+106,
+0,
+0,
+0
+],
+[
+"Bruna Ramos",
+2,
+"DEF",
+8,
+600,
+0,
+0,
+0
+],
+[
+"Ella Tonkin",
+4,
+"DEF",
+8,
+720,
+3,
+0,
+0
+],
+[
+"Vera Cid",
+18,
+"MED",
+1,
+23,
+1,
+0,
+0
+],
+[
+"Raquel Ferreira",
+77,
+"MED",
+8,
+605,
+1,
+1,
+0
+],
+[
+"Sophie Hoban",
+5,
+"MED",
+7,
+281,
+1,
+0,
+0
+],
+[
+"Gerda Konst",
+21,
+"MED",
+8,
+640,
+1,
+0,
+0
+],
+[
+"Nicole Nunes",
+88,
+"MED",
+8,
+686,
+0,
+1,
+0
+],
+[
+"Rafaela Rufino",
+8,
+"MED",
+2,
+28,
+0,
+0,
+0
+],
+[
+"Daniuska Rodriguez",
+7,
+"MED",
+7,
+343,
+0,
+0,
+0
+],
+[
+"Maria Guerreiro",
+19,
+"AVA",
+3,
+54,
+0,
+0,
+0
+],
+[
+"Maile Hayes",
+6,
+"AVA",
+8,
+647,
+3,
+1,
+0
+],
+[
+"Janaína Weimer",
+9,
+"AVA",
+7,
+211,
+3,
+1,
+0
+],
+[
+"Jennie Lakip",
+22,
+"AVA",
+5,
+71,
+2,
+0,
+0
+],
+[
+"Bárbara Latorre",
+10,
+"AVA",
+5,
+210,
+4,
+0,
+0
+],
+[
+"Daniela Silva",
+11,
+"AVA",
+4,
+106,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0
+},
+"RAC": {
+"j": [
+[
+"Taylor Rath",
+1,
+"GR",
+6,
+540,
+0,
+1,
+0
+],
+[
+"Adriana Rocha",
+71,
+"GR",
+2,
+180,
+0,
+0,
+0
+],
+[
+"Brennan Cole",
+16,
+"DEF",
+1,
+90,
+0,
+0,
+0
+],
+[
+"Alexis Legowski",
+15,
+"DEF",
+7,
+630,
+1,
+0,
+0
+],
+[
+"Matilda McNamara",
+33,
+"DEF",
+7,
+630,
+0,
+1,
+0
+],
+[
+"Ana Nogueira",
+26,
+"DEF",
+5,
+388,
+1,
+2,
+0
+],
+[
+"Marta Salvador",
+79,
+"DEF",
+1,
+4,
+0,
+0,
+0
+],
+[
+"Ana Tomaz",
+19,
+"DEF",
+5,
+68,
+0,
+0,
+0
+],
+[
+"Caetana Vicente",
+5,
+"DEF",
+6,
+201,
+0,
+0,
+0
+],
+[
+"Rieke Dieckmann",
+17,
+"MED",
+8,
+603,
+2,
+0,
+0
+],
+[
+"Carolina Rocha",
+7,
+"MED",
+7,
+374,
+0,
+1,
+0
+],
+[
+"Gabi Gonçalves",
+99,
+"MED",
+2,
+53,
+0,
+0,
+0
+],
+[
+"Pamela Gonzalez",
+6,
+"MED",
+8,
+711,
+0,
+1,
+0
+],
+[
+"Meredith Haakenson",
+14,
+"MED",
+4,
+298,
+0,
+0,
+0
+],
+[
+"Aryssa Mahrt",
+2,
+"MED",
+6,
+269,
+0,
+0,
+0
+],
+[
+"Catarina Realista",
+8,
+"MED",
+4,
+146,
+0,
+0,
+0
+],
+[
+"Daniela Santos",
+22,
+"MED",
+6,
+465,
+0,
+1,
+0
+],
+[
+"Leidina Semedo",
+4,
+"MED",
+1,
+90,
+0,
+1,
+0
+],
+[
+"Joana Silva",
+3,
+"MED",
+6,
+466,
+0,
+0,
+0
+],
+[
+"Suzuka Yosue",
+10,
+"MED",
+7,
+419,
+0,
+1,
+0
+],
+[
+"Motunrayo Ezekiel",
+23,
+"AVA",
+2,
+92,
+0,
+0,
+0
+],
+[
+"Gabriela Gonçalves",
+99,
+"AVA",
+2,
+35,
+0,
+0,
+0
+],
+[
+"Laura Luís",
+28,
+"AVA",
+6,
+144,
+0,
+1,
+0
+],
+[
+"Luriane Tavares",
+11,
+"AVA",
+1,
+33,
+0,
+0,
+0
+],
+[
+"Liz Worden",
+9,
+"AVA",
+5,
+269,
+0,
+1,
+0
+]
+],
+"omitidos": 1,
+"golos_omitidos": 3
+},
+"RIO": {
+"j": [
+[
+"Genevieve Crenshaw",
+1,
+"GR",
+8,
+720,
+0,
+0,
+0
+],
+[
+"Itaf Alkisi",
+4,
+"DEF",
+7,
+585,
+0,
+2,
+0
+],
+[
+"Sofia Almeida",
+20,
+"DEF",
+1,
+2,
+0,
+0,
+0
+],
+[
+"Ana Assucena",
+15,
+"DEF",
+7,
+429,
+0,
+0,
+0
+],
+[
+"Inês Barge",
+27,
+"DEF",
+5,
+385,
+0,
+0,
+0
+],
+[
+"Ana Ribeiro",
+55,
+"DEF",
+6,
+460,
+1,
+2,
+0
+],
+[
+"Rita Almeida",
+23,
+"MED",
+8,
+650,
+0,
+1,
+0
+],
+[
+"Bárbara Azevedo",
+5,
+"MED",
+8,
+642,
+0,
+0,
+0
+],
+[
+"Rielee Fetty",
+2,
+"MED",
+7,
+568,
+0,
+0,
+0
+],
+[
+"Zofia Gietkowska",
+16,
+"MED",
+7,
+383,
+0,
+0,
+0
+],
+[
+"Mafalda Nunes",
+8,
+"MED",
+8,
+276,
+1,
+1,
+0
+],
+[
+"Regina Pereira",
+12,
+"MED",
+7,
+541,
+0,
+0,
+0
+],
+[
+"Telma Pereira",
+31,
+"MED",
+7,
+181,
+0,
+0,
+0
+],
+[
+"Maria Rodrigues",
+17,
+"MED",
+3,
+77,
+0,
+0,
+0
+],
+[
+"Noa Selimhodzic",
+21,
+"MED",
+8,
+706,
+1,
+0,
+0
+],
+[
+"Madison Wolfbauer",
+6,
+"MED",
+4,
+315,
+0,
+1,
+0
+],
+[
+"Mackenzie Anthony",
+24,
+"AVA",
+5,
+286,
+0,
+0,
+0
+],
+[
+"Cláudia Chiper",
+22,
+"AVA",
+3,
+88,
+0,
+0,
+0
+],
+[
+"Vitória Coelho",
+7,
+"AVA",
+3,
+4,
+0,
+0,
+0
+],
+[
+"Beatriz Conduto",
+10,
+"AVA",
+6,
+265,
+0,
+0,
+0
+],
+[
+"Lauren Smith",
+9,
+"AVA",
+6,
+357,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0
+},
+"VSC": {
+"j": [
+[
+"Bárbara Santos",
+30,
+"GR",
+2,
+180,
+0,
+0,
+0
+],
+[
+"Tiffany Sornpao",
+1,
+"GR",
+5,
+450,
+0,
+0,
+0
+],
+[
+"Paula Fernandes",
+6,
+"DEF",
+4,
+186,
+0,
+0,
+0
+],
+[
+"Gabi Zidoi",
+3,
+"DEF",
+7,
+527,
+0,
+2,
+0
+],
+[
+"Madeline Gravante",
+13,
+"DEF",
+7,
+630,
+0,
+2,
+0
+],
+[
+"Inês Queiroga",
+24,
+"DEF",
+3,
+199,
+0,
+0,
+0
+],
+[
+"Luana Rafael",
+22,
+"DEF",
+4,
+199,
+0,
+0,
+0
+],
+[
+"Jaime Turrentine",
+15,
+"DEF",
+7,
+630,
+0,
+1,
+0
+],
+[
+"Betinha",
+10,
+"MED",
+7,
+408,
+0,
+2,
+0
+],
+[
+"Elene Errasti",
+77,
+"MED",
+7,
+572,
+1,
+0,
+0
+],
+[
+"Marta Gago",
+87,
+"MED",
+5,
+413,
+0,
+2,
+0
+],
+[
+"Lia Howard",
+9,
+"MED",
+4,
+33,
+0,
+0,
+0
+],
+[
+"Samara Lino",
+21,
+"MED",
+2,
+59,
+0,
+0,
+0
+],
+[
+"Filipa Manso-Preto",
+16,
+"MED",
+1,
+90,
+0,
+1,
+0
+],
+[
+"Mafalda Mariano",
+20,
+"MED",
+5,
+347,
+0,
+0,
+0
+],
+[
+"Matilde Silva",
+11,
+"MED",
+7,
+369,
+0,
+1,
+0
+],
+[
+"Samantha Wiehe",
+17,
+"MED",
+7,
+610,
+1,
+0,
+0
+],
+[
+"Erin Bailey",
+7,
+"AVA",
+4,
+104,
+0,
+0,
+0
+],
+[
+"Rita Dias",
+70,
+"AVA",
+6,
+153,
+0,
+0,
+0
+],
+[
+"Maria Baleia",
+19,
+"AVA",
+7,
+179,
+0,
+1,
+0
+],
+[
+"Maria Salgado",
+80,
+"AVA",
+6,
+441,
+0,
+0,
+0
+],
+[
+"Jordyn Wickers",
+32,
+"AVA",
+4,
+151,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0
+},
+"MAR": {
+"j": [
+[
+"Carolina Rodrigues",
+1,
+"GR",
+8,
+720,
+0,
+0,
+0
+],
+[
+"Catarina Abreu",
+14,
+"DEF",
+4,
+55,
+0,
+0,
+0
+],
+[
+"Duda Nascimento",
+13,
+"DEF",
+5,
+341,
+0,
+0,
+0
+],
+[
+"Diana Freitas",
+15,
+"DEF",
+5,
+406,
+0,
+1,
+0
+],
+[
+"Samanta Freitas",
+25,
+"DEF",
+3,
+183,
+0,
+0,
+0
+],
+[
+"Schuyler Riese",
+8,
+"DEF",
+8,
+720,
+0,
+2,
+0
+],
+[
+"Débora Jesus",
+28,
+"MED",
+1,
+9,
+0,
+0,
+0
+],
+[
+"Madalena Contente",
+30,
+"MED",
+3,
+245,
+0,
+0,
+0
+],
+[
+"Rita Coutinho",
+10,
+"MED",
+6,
+451,
+0,
+0,
+0
+],
+[
+"Sara Ferreira",
+11,
+"MED",
+5,
+363,
+0,
+0,
+0
+],
+[
+"Mia Foster",
+9,
+"MED",
+5,
+450,
+1,
+1,
+0
+],
+[
+"Simone Freitas",
+22,
+"MED",
+1,
+22,
+0,
+1,
+0
+],
+[
+"Jenna Holtz",
+2,
+"MED",
+8,
+720,
+0,
+0,
+0
+],
+[
+"Jessie Hunt",
+5,
+"MED",
+8,
+717,
+0,
+0,
+0
+],
+[
+"Carolina Nunes",
+6,
+"MED",
+6,
+100,
+0,
+0,
+0
+],
+[
+"Leah Oliveira",
+16,
+"MED",
+6,
+126,
+0,
+0,
+0
+],
+[
+"Sulamyta Alves",
+20,
+"AVA",
+3,
+157,
+0,
+1,
+0
+],
+[
+"Bruninha",
+7,
+"AVA",
+4,
+237,
+0,
+1,
+0
+],
+[
+"Érica Costa",
+12,
+"AVA",
+8,
+645,
+2,
+2,
+0
+],
+[
+"Érica Silva",
+21,
+"AVA",
+7,
+621,
+0,
+0,
+0
+]
+],
+"omitidos": 1,
+"golos_omitidos": 0
+}
+},
+"marcadores": {
+"SLB": [
+[
+"Chandra Davidson",
+4
+],
+[
+"Nycole Raysla",
+4
+],
+[
+"Andreia Norton",
+2
+],
+[
+"Froya Dorsin",
+2
+],
+[
+"Caroline-Sophie Moller",
+2
+],
+[
+"Marit Lund",
+2
+],
+[
+"Lúcia Alves",
+1
+],
+[
+"Anna Csiki",
+1
+],
+[
+"Diana Gomes",
+1
+]
+],
+"FCP": [
+[
+"Alex Kerr",
+2
+],
+[
+"Eliza Turner",
+2
+],
+[
+"Angeline da Costa",
+1
+],
+[
+"Soraya França",
+1
+],
+[
+"Fatumata Sisse",
+1
+],
+[
+"Vânia Duarte",
+1
+],
+[
+"Maria Ferreira",
+1
+],
+[
+"Morgan Stone",
+1
+],
+[
+"Lana Golob",
+1
+],
+[
+"Fátima Pinto",
+1
+],
+[
+"Daniela Santos",
+1
+],
+[
+"Maria Negrão",
+1
+]
+],
+"BRA": [
+[
+"Malu Schmidt",
+5
+],
+[
+"Leah Lewis",
+3
+],
+[
+"McKenna Martinez",
+2
+],
+[
+"Inês Maia",
+1
+],
+[
+"Lidiane",
+1
+],
+[
+"Maria Miller",
+1
+]
+],
+"SCP": [
+[
+"Telma Encarnação",
+5
+],
+[
+"Ana Dias",
+2
+],
+[
+"Beatriz Cameirão",
+2
+],
+[
+"Jeneva Hernandez-Gray",
+1
+],
+[
+"Carolina Santiago",
+1
+],
+[
+"Carla Armengol",
+1
+],
+[
+"Neuza Besugo",
+1
+],
+[
+"Ashley Barron",
+1
+],
+[
+"Ágata Filipa Pimenta",
+1
+]
+],
+"VAL": [
+[
+"Kelly Bullock",
+2
+],
+[
+"Matilde Nave",
+2
+],
+[
+"Gesa Marashi",
+1
+],
+[
+"Carolina Ferreira",
+1
+],
+[
+"Marta Gestera",
+1
+],
+[
+"Joana Silva",
+1
+],
+[
+"Vanessa Marques",
+1
+]
+],
+"TOR": [
+[
+"Bárbara Latorre",
+4
+],
+[
+"Janaína Weimer",
+3
+],
+[
+"Maile Hayes",
+3
+],
+[
+"Ella Tonkin",
+3
+],
+[
+"Jennie Lakip",
+2
+],
+[
+"Vera Cid",
+1
+],
+[
+"Sophie Hoban",
+1
+],
+[
+"Raquel Ferreira",
+1
+],
+[
+"Gerda Konst",
+1
+],
+[
+"Nuria Mendoza",
+1
+]
+],
+"RAC": [
+[
+"Rieke Dieckmann",
+2
+],
+[
+"Ana Nogueira",
+1
+],
+[
+"Alexis Legowski",
+1
+]
+],
+"RIO": [
+[
+"Mafalda Nunes",
+1
+],
+[
+"Ana Ribeiro",
+1
+],
+[
+"Noa Selimhodzic",
+1
+]
+],
+"VSC": [
+[
+"Elene Errasti",
+1
+],
+[
+"Samantha Wiehe",
+1
+]
+],
+"MAR": [
+[
+"Érica Costa",
+2
+],
+[
+"Mia Foster",
+1
+]
+]
+}
+}

@@ -1,7 +1,12 @@
-# Constrói sub23.json (Liga Next Gen, a antiga Liga Revelação, sub-23) a partir de base/sub23.json: primeira fase (tabela única, 160 jogos) e 2.ª fase. Só dados de equipa.
+# Constrói sub23.json (Liga Next Gen, a antiga Liga Revelação, sub-23) a partir de base/sub23.json: primeira fase (tabela única, 160 jogos) e 2.ª fase. Jogadores: só maiores de 18 anos, de base/jogadores_s23.json.
 import json,os,sys
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/sub23.json'),encoding='utf-8'))
-hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];K=lambda t:'S23-'+t
+hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];K=lambda t:'S23-'+t;JS=json.load(open(os.path.join(R,'base/jogadores_s23.json'),encoding='utf-8'))
+def jog(t,gm):
+    m=JS['marcadores'][t];g=dict((JS['adultos'][i][0],q) for i,q in m['j']);p=JS['plantel'][t];sg=sum(g.values())+m['omitidos']
+    if sg>gm: erros.append(f'{t}: os marcadores somam {sg} golos, a tabela {gm}')
+    return dict(plantel=[dict(nome=n,num=u,setor=s,g=g.get(n,0)) for n,u,s in p['j']],plantel_fonte=p['fonte'],parcial=p['parcial'],omitidos=p['omitidos'],marcadores=sorted(([n,q] for n,q in g.items()),key=lambda x:-x[1]),golos_omitidos=m['omitidos'],sem_autor=gm-sg)
+
 pl=lambda n,a,b:f"{n} {a if n==1 else b}"
 # equipamentos do mesmo clube, já na plataforma (a página copia-os da equipa sénior)
 from equip_jovens import eqj
@@ -61,11 +66,11 @@ for S in [dict(B,id='s23',serie='única')]:
         if any(q[3] for q in mj): f3['reg']=next(dict(y,pos=i) for i,y in enumerate(tabela(gr,[q for q in jf if q[1] in gr]),1) if y['t']==K(t))
         nota='' if ca or len(mj)==10 else 'Da 2.ª fase só se conhece parte do calendário: '+pl(len(mj),'jogo','jogos')+' de 10.'
         for y in L: y.pop('m');y.pop('s')
-        EQ[K(t)]=dict(sig=t,emblema=True,nome=nm[t][0],curto=nm[t][1],cor='#0c3f48',cor2='#ffc53d',pos=pos,reg={c:x[c] for c in('j','v','e','d','gm','gs','pts')},agora=None,forma=[y['r'] for y in u],fortes=V[:5],vigiar=W[:5],res=L,conhecidos=len(L),proximos=[],f3=f3,**({'nota':nota} if nota else {}),tecnica=[dict(nome=a,funcao=f) for a,f in B['tecnica'].get(t,{}).get('l',[])],**({'kit':KIT[t]} if t in KIT else eqj('sub23',t)))
+        EQ[K(t)]=dict(sig=t,emblema=True,nome=nm[t][0],curto=nm[t][1],cor='#0c3f48',cor2='#ffc53d',pos=pos,reg={c:x[c] for c in('j','v','e','d','gm','gs','pts')},agora=None,forma=[y['r'] for y in u],fortes=V[:5],vigiar=W[:5],res=L,conhecidos=len(L),proximos=[],f3=f3,**({'nota':nota} if nota else {}),**jog(t,x['gm']),tecnica=[dict(nome=a,funcao=f) for a,f in B['tecnica'].get(t,{}).get('l',[])],**({'kit':KIT[t]} if t in KIT else eqj('sub23',t)))
     ul=sorted((g for g in F if g['j']>=jor-1),key=lambda g:(-g['j'],g['data']))
     out.append(dict(id='s23',f3='s23f',simples=True,fim=fim,prova='Liga Next Gen (antiga Liga Revelação)',curto='Liga Next Gen',assoc='FPF, sub-23',escalao='Sub-23',jornada=jor,apuram=8,
       zona='A linha separa os oito primeiros, que jogam o apuramento de campeão, dos doze que jogam o acesso à Taça Next Gen. Cada equipa fez 16 jogos e não defrontou todas as outras.',
-      aviso=f'Conhecem-se {len(F)} dos 160 resultados.' if not fim else 'Primeira fase concluída, com os 160 resultados.',ordem=[K(x['t']) for x in tab],equipas=EQ,jogos={},ultimos=[dict(j=g['j'],data=g['data'],casa=K(g['casa']),fora=K(g['fora']),golos=g['golos']) for g in ul],proxima=[],marcadores=[]))
+      aviso=f'Conhecem-se {len(F)} dos 160 resultados.' if not fim else 'Primeira fase concluída, com os 160 resultados.',data_jog=JS['data'],ordem=[K(x['t']) for x in tab],equipas=EQ,jogos={},ultimos=[dict(j=g['j'],data=g['data'],casa=K(g['casa']),fora=K(g['fora']),golos=g['golos']) for g in ul],proxima=[],marcadores=sorted(([JS['adultos'][i][0],K(t),g] for t in JS['marcadores'] for i,g in JS['marcadores'][t]['j']),key=lambda m:-m[2])[:20]))
     print(len(F),'de 160 resultados, jornada',jor)
 if erros: print('ERRO:','\n'.join(erros));sys.exit(1)
 fase3=dict(id='s23f',escalao='Sub-23',nome='2.ª fase',curto='2.ª fase',titulo='Liga Next Gen: 2.ª\u00a0fase',lead='Os oito primeiros discutem o título; os outros doze, o acesso à Taça Next Gen.',tc='Apuramento de campeão',tm='Acesso à Taça Next Gen',resumo='Apuramento de campeão, a partir de 5 de janeiro',eq={K(t):dict(nome=n,curto=c,sig=t,emblema=True,serie='única',leg=f'{lug[t]}.º na 1.ª fase') for t,n,c in B['equipas']},
