@@ -5,6 +5,7 @@ hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];K=lambd
 pl=lambda n,a,b:f"{n} {a if n==1 else b}"
 tem=lambda t:os.path.exists(os.path.join(R,'emblemas',K(t)+'.png'))
 # equipamentos do mesmo clube, já na plataforma (a página copia-os da equipa sénior)
+from equip_jovens import eqj
 KIT=dict(BRA='NAC-BRB',VSC='NAC-VSB',PAC='NAC-PAC',BEM='NAC-BEI',VFC='NAC-VFC',ALV='NAC-ALB',REA='NAC-REA',AMO='NAC-AMO')
 F=B['fase2'];FA=dict(campeao=F['campeao'],manut=F['manutencao']);nomes={t:(n,c) for S in B['series'] for t,n,c in S['equipas']};onde={t:S['serie'] for S in B['series'] for t,_,_ in S['equipas']}
 fase={t:k for k,f in FA.items() for t in f['equipas']}
@@ -80,7 +81,7 @@ for S in B['series']:
         k=fase[t];mj=[q for q in FA[k]['jogos'] if t in q[2:4]]
         f3=dict(fase=k,serie=None,adv=[K(a) for a in FA[k]['equipas'] if a!=t],jogos=[jogo(q) for q in mj])
         if any(q[4] for q in mj): f3['reg']=next(dict(y,pos=i) for i,y in enumerate(TB[k],1) if y['t']==K(t))
-        EQ[K(t)]=dict(sig=t,emblema=tem(t),nome=nomes[t][0],curto=nomes[t][1],cor='#0c3f48',cor2='#ffc53d',pos=pos,reg={c:x[c] for c in('j','v','e','d','gm','gs','pts')},agora=None,forma=[q['r'] for q in u] if all(q['r'] for q in u) else [],fortes=P[:5],vigiar=W[:5],res=res,conhecidos=len(con),proximos=[],f3=f3,tecnica=[dict(nome=a,funcao=f) for a,f in B['tecnica'].get(t,{}).get('l',[])],**({'kit':KIT[t]} if t in KIT else {}))
+        EQ[K(t)]=dict(sig=t,emblema=tem(t),nome=nomes[t][0],curto=nomes[t][1],cor='#0c3f48',cor2='#ffc53d',pos=pos,reg={c:x[c] for c in('j','v','e','d','gm','gs','pts')},agora=None,forma=[q['r'] for q in u] if all(q['r'] for q in u) else [],fortes=P[:5],vigiar=W[:5],res=res,conhecidos=len(con),proximos=[],f3=f3,tecnica=[dict(nome=a,funcao=f) for a,f in B['tecnica'].get(t,{}).get('l',[])],**({'kit':KIT[t]} if t in KIT else eqj('sub17',t)))
     con=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos']) for (a,b),q in J.items() if q['golos']];sm=90-len(con);ded=sum(bool(r.get('deduzido')) for r in S['resultados'])
     out.append(dict(id=S['id'],f3='s17f',simples=True,fim=True,prova=f"Nacional Sub-17, I\u00a0Divisão, Série\u00a0{S['serie']}",curto=f"Sub-17 {S['serie']}",assoc='FPF',escalao='Sub-17',jornada=18,apuram=5,
       zona='A linha separa os cinco primeiros, que seguem para o apuramento de campeão, dos cinco que jogam a manutenção.',

@@ -1,0 +1,934 @@
+{
+ "clubes": {
+  "FCP": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Riscas largas azuis e brancas, mangas e gola brancas",
+     "camisola": {
+      "base": "#1d46a8",
+      "manga": "#ffffff",
+      "gola": "#ffffff",
+      "riscas": "#ffffff"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Rubi escuro com gola polo e detalhes creme",
+     "camisola": {
+      "base": "#4a1f45",
+      "manga": "#4a1f45",
+      "gola": "#4a1f45"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Terceiro",
+     "desc": "Azul-claro com painéis e gola azuis",
+     "camisola": {
+      "base": "#cfeef0",
+      "manga": "#2a62c4",
+      "gola": "#2a62c4"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Quarto",
+     "desc": "Preto com detalhes laranja, calção e meias pretos",
+     "camisola": {
+      "base": "#17181a",
+      "manga": "#17181a",
+      "gola": "#f07a1e"
+     },
+     "calcao": "#17181a",
+     "meias": "#17181a"
+    },
+    {
+     "tipo": "Guarda-redes",
+     "desc": "Verde-lima",
+     "camisola": {
+      "base": "#b4dc3c",
+      "manga": "#b4dc3c",
+      "gola": "#b4dc3c"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "New Balance",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: fotografias da apresentação (Flashscore) e loja oficial da Liga Portugal."
+  },
+  "SLB": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Vermelho com gola branca e três riscas brancas nos ombros",
+     "camisola": {
+      "base": "#d9141e",
+      "manga": "#d9141e",
+      "gola": "#ffffff"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco com padrão floral, gola polo e punhos vermelhos",
+     "camisola": {
+      "base": "#f4f1ea",
+      "manga": "#f4f1ea",
+      "gola": "#c8202f"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Terceiro",
+     "desc": "Preto com padrão rosa e vermelho nos ombros",
+     "camisola": {
+      "base": "#15172a",
+      "manga": "#15172a",
+      "gola": "#15172a",
+      "ombro": "#b81e5a"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Adidas",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: fotografias da apresentação (Flashscore) e loja oficial da Liga Portugal."
+  },
+  "SCP": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Listas horizontais verdes e brancas, gola branca, calção preto e meias às listas",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#ffffff",
+      "aneis": "#1f5a3c"
+     },
+     "calcao": "#17181a",
+     "meias": "#1f5a3c"
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Dourado com detalhes pretos, calção e meias dourados",
+     "camisola": {
+      "base": "#c9a665",
+      "manga": "#c9a665",
+      "gola": "#17181a"
+     },
+     "calcao": "#c9a665",
+     "meias": "#c9a665"
+    },
+    {
+     "tipo": "Guarda-redes",
+     "desc": "Preto com padrão verde e cinzento em ziguezague",
+     "camisola": {
+      "base": "#1b2326",
+      "manga": "#1b2326",
+      "gola": "#17181a"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Nike",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: loja oficial do clube."
+  },
+  "RIO": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Branco com duas riscas verdes, gola verde",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#0f8a4c",
+      "centro": [
+       "#0f8a4c",
+       "#ffffff",
+       "#ffffff",
+       "#0f8a4c"
+      ]
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Azul-marinho com padrão ondulado azul-claro",
+     "camisola": {
+      "base": "#1f3a5c",
+      "manga": "#1f3a5c",
+      "gola": "#7fb2d9"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Adidas",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: fotografias da apresentação (Flashscore)."
+  },
+  "FAM": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Branco com mangas e gola azul-marinho, calção branco",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#1c2a4a",
+      "gola": "#1c2a4a"
+     },
+     "calcao": "#ffffff",
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Azul-petróleo escuro, calção igual",
+     "camisola": {
+      "base": "#173a56",
+      "manga": "#173a56",
+      "gola": "#173a56"
+     },
+     "calcao": "#173a56",
+     "meias": null
+    },
+    {
+     "tipo": "Terceiro",
+     "desc": "Verde-menta claro com detalhes dourados, calção igual",
+     "camisola": {
+      "base": "#c3d6cc",
+      "manga": "#c3d6cc",
+      "gola": "#b99a4e"
+     },
+     "calcao": "#c3d6cc",
+     "meias": null
+    }
+   ],
+   "marca": "Puma",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: fotografias da apresentação (Flashscore) e loja oficial da Liga Portugal."
+  },
+  "GIL": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Azul com gola branca e punhos brancos e vermelhos",
+     "camisola": {
+      "base": "#1f62d6",
+      "manga": "#1f62d6",
+      "gola": "#ffffff"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco-creme com riscas finas, gola polo e punhos vermelhos",
+     "camisola": {
+      "base": "#fbf7f0",
+      "manga": "#fbf7f0",
+      "gola": "#c8202f"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Terceiro",
+     "desc": "Preto com gola e detalhes rosa",
+     "camisola": {
+      "base": "#17181a",
+      "manga": "#17181a",
+      "gola": "#e0439b"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Joma",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: fotografias da apresentação (Flashscore) e loja oficial da Liga Portugal."
+  },
+  "MOR": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Xadrez verde e branco, calção preto e meias brancas",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#137a45",
+      "xadrez": "#137a45"
+     },
+     "calcao": "#17181a",
+     "meias": "#ffffff"
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Amarelo com xadrez discreto",
+     "camisola": {
+      "base": "#f5cc1a",
+      "manga": "#f5cc1a",
+      "gola": "#f5cc1a"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "CDT",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: fotografias do clube."
+  },
+  "CPI": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Preto com gola e punhos vermelhos e brancos",
+     "camisola": {
+      "base": "#17181a",
+      "manga": "#17181a",
+      "gola": "#c8202f"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco com ombros pretos e detalhes vermelhos",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#c8202f",
+      "ombro": "#17181a"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Terceiro",
+     "desc": "Listas horizontais vermelhas e azul-claras",
+     "camisola": {
+      "base": "#c4203a",
+      "manga": "#c4203a",
+      "gola": "#bfe0e6",
+      "aneis": "#bfe0e6"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Adidas",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: fotografias da apresentação (Flashscore) e loja oficial do clube."
+  },
+  "ACV": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Preto com gola e punhos brancos",
+     "camisola": {
+      "base": "#1c1d20",
+      "manga": "#1c1d20",
+      "gola": "#ffffff"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco com detalhes pretos e cor de vinho, calção branco",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#3a3034"
+     },
+     "calcao": "#ffffff",
+     "meias": null
+    },
+    {
+     "tipo": "Terceiro",
+     "desc": "Bordô, inspirado no vinho do Dão, com gola branca",
+     "camisola": {
+      "base": "#7a2748",
+      "manga": "#7a2748",
+      "gola": "#ffffff"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Joma",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: fotografias da apresentação (Flashscore) e loja oficial do clube."
+  },
+  "VIZ": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Azul-claro com riscas finas brancas, gola polo branca",
+     "camisola": {
+      "base": "#5aa9e2",
+      "manga": "#5aa9e2",
+      "gola": "#ffffff"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Preto com gola e punhos azul-claros",
+     "camisola": {
+      "base": "#17181a",
+      "manga": "#17181a",
+      "gola": "#2f9ad6"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Terceiro",
+     "desc": "Branco com gola e punhos azul-marinho",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#1c2a4a"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Kappa",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: loja oficial da Liga Portugal."
+  },
+  "TOR": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Bordô que passa a azul-marinho em baixo e nas mangas",
+     "camisola": {
+      "base": "#8c1f38",
+      "manga": "#5a2044",
+      "gola": "#1f2a55",
+      "degrade": "#1f2a55"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco com gola e punhos azul-escuros",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#2b2558"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Umbro",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: loja oficial da Liga Portugal."
+  },
+  "UDL": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Branco com detalhes vermelhos e azuis",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#c8202f"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Cinzento-escuro com desenhos do Castelo de Leiria",
+     "camisola": {
+      "base": "#3d3d42",
+      "manga": "#3d3d42",
+      "gola": "#17181a"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "CDT",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: loja oficial da Liga Portugal; alternativo pelo Footy Headlines."
+  },
+  "FAR": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Preto com banda diagonal branca",
+     "camisola": {
+      "base": "#1a1a1c",
+      "manga": "#1a1a1c",
+      "gola": "#ffffff",
+      "faixa": "#ffffff"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Verde-escuro com riscas finas e gola brancas",
+     "camisola": {
+      "base": "#0f5a4c",
+      "manga": "#0f5a4c",
+      "gola": "#ffffff"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Terceiro",
+     "desc": "Preto e cinzento com gola e punhos brancos",
+     "camisola": {
+      "base": "#2a2a30",
+      "manga": "#2a2a30",
+      "gola": "#ffffff"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Quarto",
+     "desc": "Azul-turquesa com gola branca",
+     "camisola": {
+      "base": "#18a3b0",
+      "manga": "#18a3b0",
+      "gola": "#ffffff"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Lacatoni",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: loja oficial do clube."
+  },
+  "ORI": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Grená com detalhes amarelos na gola e nos punhos",
+     "camisola": {
+      "base": "#5e1a2c",
+      "manga": "#5e1a2c",
+      "gola": "#d8b25a"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco com detalhes amarelos e grená na gola e nos punhos",
+     "camisola": {
+      "base": "#f3edf0",
+      "manga": "#f3edf0",
+      "gola": "#8a5a2c"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Guarda-redes",
+     "desc": "Azul-claro",
+     "camisola": {
+      "base": "#4aa6e0",
+      "manga": "#4aa6e0",
+      "gola": "#4aa6e0"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Guarda-redes",
+     "desc": "Preto",
+     "camisola": {
+      "base": "#26242a",
+      "manga": "#26242a",
+      "gola": "#26242a"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: site oficial do clube."
+  },
+  "FEI": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Azul com gola e punhos brancos e vermelhos",
+     "camisola": {
+      "base": "#1f4fb0",
+      "manga": "#1f4fb0",
+      "gola": "#ffffff"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco com padrão cinzento discreto, gola polo",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#e4e4e6"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Terceiro",
+     "desc": "Bordô com gola e punhos amarelos",
+     "camisola": {
+      "base": "#6e1f30",
+      "manga": "#6e1f30",
+      "gola": "#f0c22e"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Kelme",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: Football Kit Archive e Footy Headlines (sem fotografia oficial do principal e do terceiro)."
+  },
+  "TON": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Riscas verdes e amarelas, mangas amarelas",
+     "camisola": {
+      "base": "#127a40",
+      "manga": "#f2cf1d",
+      "gola": "#17181a",
+      "riscas": "#f2cf1d"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Puma",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: loja oficial da Liga Portugal."
+  },
+  "ACA": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Preto",
+     "camisola": {
+      "base": "#17181a",
+      "manga": "#17181a",
+      "gola": "#17181a"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#e4e4e6"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Puma",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: loja oficial da Liga Portugal."
+  },
+  "CSM": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Riscas vermelhas e verdes, gola branca",
+     "camisola": {
+      "base": "#d0213a",
+      "manga": "#d0213a",
+      "gola": "#ffffff",
+      "riscas": "#0f8064"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco com faixa verde ao centro, gola e punhos verdes e vermelhos",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#14532f",
+      "centro": [
+       "#14532f",
+       "#14532f"
+      ]
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Terceiro",
+     "desc": "Bordô com gola branca",
+     "camisola": {
+      "base": "#6e1c2c",
+      "manga": "#6e1c2c",
+      "gola": "#ffffff"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Hummel",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: fotografias da apresentação (Flashscore) e loja oficial da Liga Portugal."
+  },
+  "CHA": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Azul-marinho com faixa vermelha ao centro, gola branca",
+     "camisola": {
+      "base": "#25305e",
+      "manga": "#25305e",
+      "gola": "#ffffff",
+      "centro": [
+       "#b01c3e",
+       "#b01c3e",
+       "#b01c3e"
+      ]
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Cor-de-rosa",
+     "camisola": {
+      "base": "#e59ac4",
+      "manga": "#e59ac4",
+      "gola": "#e59ac4"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Hummel",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: loja oficial da Liga Portugal."
+  },
+  "LEX": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Riscas vermelhas e brancas, mangas brancas",
+     "camisola": {
+      "base": "#d3202c",
+      "manga": "#ffffff",
+      "gola": "#d3202c",
+      "riscas": "#ffffff"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Preto com linhas finas aos quadrados",
+     "camisola": {
+      "base": "#1a1a1c",
+      "manga": "#1a1a1c",
+      "gola": "#d9c7a3"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Umbro",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: loja oficial da Liga Portugal."
+  },
+  "EST": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Amarelo com detalhes azuis",
+     "camisola": {
+      "base": "#f5c81e",
+      "manga": "#f5c81e",
+      "gola": "#2d5fa8"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Azul-turquesa em degradê",
+     "camisola": {
+      "base": "#4cc4c6",
+      "manga": "#3aaab4",
+      "gola": "#1f3f5a"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Terceiro",
+     "desc": "Azul-marinho com riscas discretas e letras douradas",
+     "camisola": {
+      "base": "#1b2340",
+      "manga": "#1b2340",
+      "gola": "#1b2340"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Reebok",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: fotografias da apresentação (Flashscore)."
+  },
+  "NAC": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Riscas pretas e brancas, calção preto",
+     "camisola": {
+      "base": "#17181a",
+      "manga": "#ffffff",
+      "gola": "#17181a",
+      "riscas": "#ffffff"
+     },
+     "calcao": "#17181a",
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "[por confirmar]",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Kappa",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: fotografias da apresentação (Flashscore)."
+  },
+  "AMA": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Riscas verdes e vermelhas escuras",
+     "camisola": {
+      "base": "#8c1c2c",
+      "manga": "#8c1c2c",
+      "gola": "#ffffff",
+      "riscas": "#0f5a3c"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco com detalhes escuros",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#17181a"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Adidas",
+   "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: fotografias da apresentação (Flashscore)."
+  }
+ },
+ "usa": {
+  "sub19": {
+   "FCP": "FCP",
+   "RIO": "RIO",
+   "FEI": "FEI",
+   "ACV": "ACV",
+   "FAM": "FAM",
+   "GIL": "GIL",
+   "MOR": "MOR",
+   "VIZ": "VIZ",
+   "SCP": "SCP",
+   "SLB": "SLB",
+   "TOR": "TOR",
+   "CPI": "CPI",
+   "ORI": "ORI",
+   "FAR": "FAR",
+   "LEI": "UDL"
+  },
+  "sub19b": {
+   "MOR": "MOR",
+   "CHA": "CHA",
+   "TON": "TON",
+   "ACV": "ACV",
+   "NAC": "NAC",
+   "EST": "EST",
+   "AMA": "AMA",
+   "ACA": "ACA",
+   "LEI": "LEX"
+  },
+  "sub17": {
+   "FCP": "FCP",
+   "RIO": "RIO",
+   "FAM": "FAM",
+   "ACA": "ACA",
+   "FEI": "FEI",
+   "SLB": "SLB",
+   "CPI": "CPI",
+   "SCP": "SCP",
+   "EST": "EST",
+   "TOR": "TOR",
+   "LEI": "LEX",
+   "CNA": "NAC"
+  },
+  "sub17b": {
+   "GIL": "GIL",
+   "MOR": "MOR",
+   "FAM": "FAM",
+   "VIZ": "VIZ",
+   "TON": "TON",
+   "ACV": "ACV",
+   "RIO": "RIO",
+   "UDL": "UDL",
+   "SLB": "SLB",
+   "FAR": "FAR",
+   "POB": "FCP",
+   "SPB": "SCP",
+   "MAR": "CSM",
+   "EST": "AMA"
+  },
+  "sub15": {
+   "FCP": "FCP",
+   "FEI": "FEI",
+   "TON": "TON",
+   "FAM": "FAM",
+   "GIL": "GIL",
+   "RIO": "RIO",
+   "SLB": "SLB",
+   "SCP": "SCP",
+   "EST": "EST",
+   "FAR": "FAR"
+  },
+  "sub15b": {
+   "MOR": "MOR",
+   "VIZ": "VIZ",
+   "ACA": "ACA",
+   "ACV": "ACV",
+   "TOR": "TOR",
+   "UDL": "UDL",
+   "CSM": "CSM",
+   "SLB": "SLB",
+   "CPI": "CPI",
+   "POB": "FCP",
+   "SPB": "SCP",
+   "LEI": "LEX"
+  }
+ }
+}

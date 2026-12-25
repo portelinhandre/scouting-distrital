@@ -274,6 +274,17 @@
     "meias": null
    },
    {
+    "tipo": "Terceiro",
+    "desc": "Amarelo com mangas pretas e faixa branca em baixo",
+    "camisola": {
+     "base": "#f2dc1c",
+     "manga": "#17181a",
+     "gola": "#17181a"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
     "tipo": "Guarda-redes",
     "desc": "Azul-petróleo; há outro rosa",
     "camisola": {
@@ -673,6 +684,17 @@
      "gola": "#ffffff"
     },
     "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Bordô, calção igual",
+    "camisola": {
+     "base": "#7c1b34",
+     "manga": "#7c1b34",
+     "gola": "#7c1b34"
+    },
+    "calcao": "#7c1b34",
     "meias": null
    },
    {
@@ -1659,6 +1681,21 @@
      ]
     },
     "calcao": "#1f4fb0",
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com risca vermelha ao centro e detalhes azuis",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#1f4fb0",
+     "centro": [
+      "#1f4fb0",
+      "#c8202f"
+     ]
+    },
+    "calcao": null,
     "meias": null
    },
    {

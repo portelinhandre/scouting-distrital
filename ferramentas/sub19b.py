@@ -8,6 +8,7 @@ pl=lambda n,a,b:f"{n} {a if n==1 else b}"
 tem=lambda t:os.path.exists(os.path.join(R,'emblemas',K(t)+'.png'))
 F3=B['fase3'];nomes={};onde={}
 # equipamentos do mesmo clube, já na plataforma (a página copia-os da equipa sénior)
+from equip_jovens import eqj
 KIT=dict(LIM='NAC-LIM',SAN='NAC-SAJ',SER='NAC-STN',CAL='NAC-CAL',BEL='NAC-BEL',JUV='NAC-JUV',LDC='NAC-LOU',VAR='NAC-VAR',PAC='NAC-PAC',BMR='NAC-BEI',MRV='NAC-MLV',ELV='NAC-ELV',LGC='NAC-LUS',ATL='NAC-ATL',AMO='NAC-AMO',VFC='NAC-VFC',COI='CIN',MON='CMO')
 def tabela(L,jogos):
     T={t:dict(t=K(t),j=0,v=0,e=0,d=0,gm=0,gs=0,pts=0) for t in L}
@@ -93,7 +94,7 @@ for S in B['series']:
         f3=dict(fase=fc,serie=next((s['nome'] for s in MA['series'] if t in s['equipas']),None),adv=[K(a) for a in grupo.get(t,[]) if a!=t],jogos=[jogo(q) for q in mj])
         if any(q[3] for q in mj):
             G=grupo[t];f3['reg']=next(dict(y,pos=i) for i,y in enumerate(tabela(G,[q for _,q in jf if q[1] in G]),1) if y['t']==K(t))
-        EQ[K(t)]=dict(sig=t,emblema=tem(t),nome=nomes[t][0],curto=nomes[t][1],cor='#0c3f48',cor2='#ffc53d',pos=pos,reg={k:x[k] for k in('j','v','e','d','gm','gs','pts')},agora=ag,forma=[q['r'] for q in u] if ok else [],fortes=F[:5],vigiar=W[:5],res=res,conhecidos=len(con),proximos=[],f3=f3,tecnica=[dict(nome=a,funcao=f) for a,f in B['tecnica'].get(t,{}).get('l',[])],**({'kit':KIT[t]} if t in KIT else {}),**({'nota':'Falta saber quem ganhou em alguns jogos: a tabela conta só os '+str(x['j'])+' resultados conhecidos até à 10.ª jornada.'} if x.get('parcial') else {}))
+        EQ[K(t)]=dict(sig=t,emblema=tem(t),nome=nomes[t][0],curto=nomes[t][1],cor='#0c3f48',cor2='#ffc53d',pos=pos,reg={k:x[k] for k in('j','v','e','d','gm','gs','pts')},agora=ag,forma=[q['r'] for q in u] if ok else [],fortes=F[:5],vigiar=W[:5],res=res,conhecidos=len(con),proximos=[],f3=f3,tecnica=[dict(nome=a,funcao=f) for a,f in B['tecnica'].get(t,{}).get('l',[])],**({'kit':KIT[t]} if t in KIT else eqj('sub19b',t)),**({'nota':'Falta saber quem ganhou em alguns jogos: a tabela conta só os '+str(x['j'])+' resultados conhecidos até à 10.ª jornada.'} if x.get('parcial') else {}))
     con=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos']) for (a,b),q in J.items() if q['golos']]
     n=len(con);de=sum(q['des'] is not None for q in J.values());ded=sum(bool(r.get('deduzido')) for r in S['resultados'])
     sem=nt-n-de

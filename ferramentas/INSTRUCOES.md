@@ -171,3 +171,7 @@ Onde se acharam mais resultados: a API de notícias da Rádio Cova da Beira (`ht
 - Siglas: SAN é a Sanjoanense e SAT a Académica de Santarém; MRV o Marialvas e MNH o Marinhas; LOU o Lourosa e LDC o Louletano; LUS o Lusitânia (Açores) e LGC o Lusitano de Évora; COI o Comércio e Indústria.
 - Emblemas em falta: MNH, STM e CON.
 - Sites de clubes com crónicas dos Sub-19, por API (`/wp-json/wp/v2/posts?search=sub-19&after=…`): afsfut.pt, estrelamadora.pt, moreirensefc.pt (a equipa B é a «Sub-18»; ver «Resultados do fim de semana») e osbelenenses.com. Também mdb.pt (Mirandela) e magazineserrano.pt (Séries B e C). Consulta-os todas as semanas.
+
+## Equipamentos dos escalões jovens
+
+`base/equipamentos_jovens.json`: `clubes` (equipamentos da equipa principal de cada clube, época 2026/27) e `usa` (que clube corresponde a cada sigla, escalão a escalão). A mesma sigla pode ser de clubes diferentes: `LEI` é a UD Leiria nos Sub-19 I e o Leixões nos outros; `EST` é o Estoril ou, nos Sub-17 II, o Estrela da Amadora; `MAR` é o Marítimo nos Sub-17 II. Os motores leem-no por `ferramentas/equip_jovens.py`, só quando a equipa não está no `KIT` do próprio motor. Para juntar um clube: acrescenta-o a `clubes` e a `usa`, e volta a correr os motores dos escalões jovens. Cores só de fotografias oficiais ou de fonte da época; sem fonte, `camisola: null` e `[por confirmar]`. Além de `riscas`, `aneis`, `faixa`, `centro`, `ombro`, `metade` e `degrade`, a camisola aceita `xadrez`.
