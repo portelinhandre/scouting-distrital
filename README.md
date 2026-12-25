@@ -1,6 +1,6 @@
-# Scouting distrital de Setúbal
+# Scouting
 
-Plataforma de scouting das equipas seniores da AF Setúbal (1.ª Divisão e 2.ª Divisão, Séries A e B), época 2026/27. Atualizada às segundas-feiras.
+Plataforma de scouting da época 2026/27: seniores da AF Setúbal (1.ª Divisão e 2.ª Divisão, Séries A e B) e provas nacionais da FPF (Liga 3, Campeonato de Portugal, Sub-19, Sub-17 e Sub-15). Atualizada às segundas-feiras.
 
 - Início com a escolha entre Distrital e FPF (esta dividida por escalão), pesquisa e uma página por prova, equipa e jogo.
 - Download do scouting de cada equipa em PDF ou PowerPoint, feito no browser.
