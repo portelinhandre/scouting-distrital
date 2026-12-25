@@ -211,9 +211,11 @@
      "j": 1,
      "casa": "AFS",
      "fora": "LIM",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
     },
     {
      "j": 1,
@@ -272,17 +274,22 @@
      "j": 2,
      "casa": "LIM",
      "fora": "FRE",
-     "golos": null,
+     "golos": [
+      2,
+      4
+     ],
      "data": null,
-     "desfecho": "D"
+     "deduzido": true
     },
     {
      "j": 2,
      "casa": "MOR",
      "fora": "AFS",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      3,
+      0
+     ],
+     "data": null
     },
     {
      "j": 2,
@@ -389,9 +396,12 @@
      "j": 4,
      "casa": "MOR",
      "fora": "FRE",
-     "golos": null,
+     "golos": [
+      5,
+      2
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 4,
@@ -830,6 +840,16 @@
      "fora": "MIR",
      "golos": [
       4,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "AFS",
+     "fora": "FRE",
+     "golos": [
+      5,
       1
      ],
      "data": null
@@ -2356,6 +2376,16 @@
      "j": 11,
      "casa": "LUS",
      "fora": "EST",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "MRV",
+     "fora": "AMA",
      "golos": [
       1,
       2
@@ -4508,6 +4538,38 @@
    "l": [
     [
      "Gonçalo Pinto",
+     "Treinador"
+    ]
+   ]
+  },
+  "AFS": {
+   "l": [
+    [
+     "José Rafael Vieira",
+     "Treinador"
+    ]
+   ]
+  },
+  "AMA": {
+   "l": [
+    [
+     "Bruno Bernardo",
+     "Treinador"
+    ]
+   ]
+  },
+  "MOR": {
+   "l": [
+    [
+     "Simão Machado",
+     "Treinador"
+    ]
+   ]
+  },
+  "LOU": {
+   "l": [
+    [
+     "Hélder Amaral",
      "Treinador"
     ]
    ]

@@ -91,7 +91,7 @@ Ficheiros próprios: `base/sub15b.json` (dados) → `python3 ferramentas/sub15b.
 - Se o desempate da FPF for diferente (o motor usa pontos, diferença de golos e golos marcados), diz no resumo.
 - **Fontes que resultam por pesquisa** (modo "extended"): em russo, com `allowed_domains` `vseprosport.ru` e `1vse-pro-sport.com.ua`: "до 15 лет, Чемпионат Национальный 2 Дивизион 26/27 EQUIPAS результаты" (dá resultados e tabelas; às vezes troca datas); "competitionId=29990 seasonId=106" em `resultados.fpf.pt` (as fichas dão os treinadores principais); fpf.pt "Sub-15 II Divisão 3.ª fase sorteada"; mdb.pt (Mirandela), magazineserrano.pt (Celoricense), cdnacional.pt, diadejogo.pt (Moreirense). Confere sempre com as somas das equipas.
 - Equipas técnicas conhecidas: Mirandela, Vizela, AVS, Moreirense, Olhanense e União Sport. As outras estão por confirmar.
-- Sem emblema (mostram a sigla): Celoricense, Vieirense, Amiense, Odiáxere, EFBO, D. João I e Colégio Atlântico. Emblemas em `emblemas/S2-XXX.png`.
+- Sem emblema (mostram a sigla): Celoricense, Vieirense, Amiense, Odiáxere, EFBO e D. João I. Emblemas em `emblemas/S2-XXX.png`.
 - **Equipamentos**: `KIT`, em `sub15.py` e `sub15b.py`, liga a equipa sub-15 à equipa sénior do mesmo clube. A página copia de lá os equipamentos: não os repitas.
 
 ## Liga 3 e Campeonato de Portugal (FPF, seniores)
@@ -157,3 +157,4 @@ Onde se acharam mais resultados: a API de notícias da Rádio Cova da Beira (`ht
 - Fontes: jornaldedesporto.pt (Série D, com resultados e classificação), jovenspromessas.pt (sorteio), acores.rtp.pt (Lusitânia), cdnacional.pt e, por pesquisa, sofascore.com e besoccer.com.
 - Siglas: SAN é a Sanjoanense e SAT a Académica de Santarém; MRV o Marialvas e MNH o Marinhas; LOU o Lourosa e LDC o Louletano; LUS o Lusitânia (Açores) e LGC o Lusitano de Évora; COI o Comércio e Indústria.
 - Emblemas em falta: MNH, STM e CON.
+- Sites de clubes com crónicas dos Sub-19, por API (`/wp-json/wp/v2/posts?search=sub-19&after=…`): afsfut.pt, estrelamadora.pt, moreirensefc.pt (a equipa B é a «Sub-18»; ver «Resultados do fim de semana») e osbelenenses.com. Também mdb.pt (Mirandela) e magazineserrano.pt (Séries B e C). Consulta-os todas as semanas.

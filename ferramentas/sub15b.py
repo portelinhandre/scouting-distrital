@@ -7,6 +7,7 @@ tem=lambda t:os.path.exists(os.path.join(R,'emblemas',K(t)+'.png'))
 F3=B['fase3'];nomes={};onde={}
 # equipamentos do mesmo clube, já na plataforma (a página copia-os da equipa sénior)
 KIT=dict(BRB='NAC-BRB',VSB='NAC-VSB',VAR='NAC-VAR',CHA='NAC-CHB',SAL='NAC-SAL',BEI='NAC-BEI',SAJ='NAC-SAJ',REA='NAC-REA',CAL='NAC-CAL',ELV='NAC-ELV',JUV='NAC-JUV',BEL='NAC-BEL',BAR='BAR')
+COR=dict(CAA='#16264f')
 def tabela(L,jogos):
     T={t:dict(t=K(t),j=0,v=0,e=0,d=0,gm=0,gs=0,pts=0) for t in L}
     for d,a,b,g in jogos:
@@ -81,7 +82,7 @@ for S in B['series']:
         f3=dict(fase=fc,serie=next((s['nome'] for s in MA['series'] if t in s['equipas']),None),adv=[K(a) for a in grupo.get(t,[]) if a!=t],jogos=[jogo(q) for q in mj])
         if any(q[3] for q in mj):
             G=grupo[t];f3['reg']=next(dict(y,pos=i) for i,y in enumerate(tabela(G,[q for _,q in jf if q[1] in G]),1) if y['t']==K(t))
-        EQ[K(t)]=dict(sig=t,emblema=tem(t),nome=nomes[t][0],curto=nomes[t][1],cor='#0c3f48',cor2='#ffc53d',pos=pos,reg={k:x[k] for k in('j','v','e','d','gm','gs','pts')},agora=None,forma=[q['r'] for q in u] if ok else [],fortes=F[:5],vigiar=W[:5],res=res,conhecidos=len(con),proximos=[],f3=f3,tecnica=[dict(nome=a,funcao=f) for a,f in B['tecnica'].get(t,{}).get('l',[])],**({'kit':KIT[t]} if t in KIT else {}))
+        EQ[K(t)]=dict(sig=t,emblema=tem(t),nome=nomes[t][0],curto=nomes[t][1],cor=COR.get(t,'#0c3f48'),cor2='#ffc53d',pos=pos,reg={k:x[k] for k in('j','v','e','d','gm','gs','pts')},agora=None,forma=[q['r'] for q in u] if ok else [],fortes=F[:5],vigiar=W[:5],res=res,conhecidos=len(con),proximos=[],f3=f3,tecnica=[dict(nome=a,funcao=f) for a,f in B['tecnica'].get(t,{}).get('l',[])],**({'kit':KIT[t]} if t in KIT else {}))
     con=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos']) for (a,b),q in J.items() if q['golos']]
     ult=[q for q in con if q['j']>=10]
     out.append(dict(id=S['id'],f3='s2f',simples=True,fim=True,prova=f"Nacional Sub-15, II\u00a0Divisão, Série\u00a0{S['serie']}",curto=f"II Div. Série {S['serie']}",assoc='FPF',escalao='Sub-15',jornada=11,apuram=2,zona=S['zona'],
