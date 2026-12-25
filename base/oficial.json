@@ -1,0 +1,88 @@
+{
+ "fonte": "Classificação oficial da FPF após a 12.ª jornada; pontos confirmados pelo Jornal de Desporto",
+ "jornada": 12,
+ "pontos": {
+  "PES": 29,
+  "SES": 24,
+  "CPI": 22,
+  "CMO": 21,
+  "CIN": 21,
+  "GRA": 20,
+  "PAL": 19,
+  "BAR": 18,
+  "VGA": 17,
+  "MOI": 16,
+  "ALF": 14,
+  "CHA": 13,
+  "SEI": 12,
+  "USA": 12,
+  "AMO": 11,
+  "LAG": 0
+ },
+ "golos": {
+  "PES": [
+   23,
+   7
+  ],
+  "SES": [
+   25,
+   11
+  ],
+  "CPI": [
+   22,
+   18
+  ],
+  "CMO": [
+   22,
+   16
+  ],
+  "CIN": [
+   24,
+   21
+  ],
+  "GRA": [
+   20,
+   14
+  ],
+  "PAL": [
+   31,
+   23
+  ],
+  "BAR": [
+   17,
+   15
+  ],
+  "VGA": [
+   19,
+   18
+  ],
+  "MOI": [
+   18,
+   19
+  ],
+  "ALF": [
+   16,
+   19
+  ],
+  "CHA": [
+   17,
+   19
+  ],
+  "SEI": [
+   16,
+   21
+  ],
+  "USA": [
+   16,
+   20
+  ],
+  "AMO": [
+   17,
+   21
+  ],
+  "LAG": [
+   3,
+   44
+  ]
+ }
+}

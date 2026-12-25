@@ -1,0 +1,170 @@
+[
+{
+"j": 13,
+"data": "2027-01-10",
+"casa": "AMO",
+"fora": "CIN",
+"campo": "Parque do Serrado, Amora"
+},
+{
+"j": 13,
+"data": "2027-01-10",
+"casa": "USA",
+"fora": "BAR",
+"campo": "Campo Miróbriga, Santiago do Cacém"
+},
+{
+"j": 13,
+"data": "2027-01-10",
+"casa": "GRA",
+"fora": "SES",
+"campo": "Estádio Municipal, Grândola"
+},
+{
+"j": 13,
+"data": "2027-01-10",
+"casa": "PAL",
+"fora": "MOI",
+"campo": "Campo Cornélio Palma, Palmela"
+},
+{
+"j": 13,
+"data": "2027-01-10",
+"casa": "SEI",
+"fora": "CPI",
+"campo": "Estádio Municipal do Bravo, Seixal"
+},
+{
+"j": 13,
+"data": "2027-01-10",
+"casa": "ALF",
+"fora": "LAG",
+"campo": "Complexo Desportivo, Alfarim"
+},
+{
+"j": 13,
+"data": "2027-01-10",
+"casa": "CMO",
+"fora": "CHA",
+"campo": "Campo da Liberdade, Montijo"
+},
+{
+"j": 13,
+"data": "2027-01-10",
+"casa": "PES",
+"fora": "VGA",
+"campo": "Campo dos Pescadores, Costa de Caparica"
+},
+{
+"j": 14,
+"data": "2027-01-17",
+"casa": "PES",
+"fora": "CIN",
+"campo": "Campo dos Pescadores, Costa de Caparica"
+},
+{
+"j": 14,
+"data": "2027-01-17",
+"casa": "BAR",
+"fora": "AMO",
+"campo": "Campo da Verderena, Barreiro"
+},
+{
+"j": 14,
+"data": "2027-01-17",
+"casa": "SES",
+"fora": "USA",
+"campo": "Estádio Vila Amália, Sesimbra"
+},
+{
+"j": 14,
+"data": "2027-01-17",
+"casa": "MOI",
+"fora": "GRA",
+"campo": "Juncal Desportos, Moita"
+},
+{
+"j": 14,
+"data": "2027-01-17",
+"casa": "CPI",
+"fora": "PAL",
+"campo": "Estádio Municipal José Martins Vieira, Cova da Piedade"
+},
+{
+"j": 14,
+"data": "2027-01-17",
+"casa": "LAG",
+"fora": "SEI",
+"campo": "Campo Adelino Cais Esteves, Lagameças"
+},
+{
+"j": 14,
+"data": "2027-01-17",
+"casa": "CHA",
+"fora": "ALF",
+"campo": "Campo do Cassapo, Charneca de Caparica"
+},
+{
+"j": 14,
+"data": "2027-01-17",
+"casa": "VGA",
+"fora": "CMO",
+"campo": "Estádio Municipal, Sines"
+},
+{
+"j": 15,
+"data": "2027-01-24",
+"casa": "CIN",
+"fora": "BAR",
+"campo": "Campo da Bela Vista, Setúbal"
+},
+{
+"j": 15,
+"data": "2027-01-24",
+"casa": "AMO",
+"fora": "SES",
+"campo": "Parque do Serrado, Amora"
+},
+{
+"j": 15,
+"data": "2027-01-24",
+"casa": "USA",
+"fora": "MOI",
+"campo": "Campo Miróbriga, Santiago do Cacém"
+},
+{
+"j": 15,
+"data": "2027-01-24",
+"casa": "GRA",
+"fora": "CPI",
+"campo": "Estádio Municipal, Grândola"
+},
+{
+"j": 15,
+"data": "2027-01-24",
+"casa": "PAL",
+"fora": "LAG",
+"campo": "Campo Cornélio Palma, Palmela"
+},
+{
+"j": 15,
+"data": "2027-01-24",
+"casa": "SEI",
+"fora": "CHA",
+"campo": "Estádio Municipal do Bravo, Seixal"
+},
+{
+"j": 15,
+"data": "2027-01-24",
+"casa": "ALF",
+"fora": "VGA",
+"campo": "Complexo Desportivo, Alfarim"
+},
+{
+"j": 15,
+"data": "2027-01-24",
+"casa": "CMO",
+"fora": "PES",
+"campo": "Campo da Liberdade, Montijo"
+}
+]

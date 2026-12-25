@@ -1,0 +1,916 @@
+{
+ "ALM": {
+  "nome": "Almada AC",
+  "curto": "Almada",
+  "cor": "#1d2a78",
+  "cor2": "#f2d21f",
+  "campo": "Sem campo próprio disponível: tem jogado na Arrentela e na Charneca de Caparica",
+  "treinador": "Fausto Gonçalves",
+  "tecnica": [],
+  "setores": {},
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola amarela, calção azul, meias amarelas",
+    "camisola": {
+     "base": "#f7e11b",
+     "manga": "#f7e11b",
+     "gola": "#f7e11b",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#1a2fbe",
+    "meias": "#f7e11b"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola azul, calção amarelo, meias azuis",
+    "camisola": {
+     "base": "#1a2fbe",
+     "manga": "#1a2fbe",
+     "gola": "#1a2fbe",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#f7e11b",
+    "meias": "#1a2fbe"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "equip_nota": "Cores habituais do clube segundo a Wikipédia, sem indicação de época.",
+  "nota": "Nuno Cirilo saiu a 10 de dezembro; Fausto Gonçalves aparece como treinador na ficha de 20 de dezembro. O campo do Pragal está indisponível e a equipa recebe em casa emprestada."
+ },
+ "ARR": {
+  "nome": "AC Arrentela",
+  "curto": "Arrentela",
+  "cor": "#b3141b",
+  "cor2": "#ffe100",
+  "campo": "Campo da Boa Hora, Arrentela",
+  "treinador": "Filipe Santos",
+  "tecnica": [
+   {
+    "nome": "Pedro Pinto",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Bruna Santos",
+    "funcao": "Treinadora de guarda-redes"
+   }
+  ],
+  "setores": {},
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola amarela, calção branco, meias brancas (veteranos)",
+    "camisola": {
+     "base": "#f4d316",
+     "manga": "#f4d316",
+     "gola": "#cf1f2e",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Todo preto com pormenores dourados",
+    "camisola": {
+     "base": "#161616",
+     "manga": "#161616",
+     "gola": "#b99a4a",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#161616",
+    "meias": "#161616"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Adidas",
+  "equip_nota": "Alternativo: fotografia do Jornal de Desporto de 4 de setembro de 2026, no jogo com o SC Moitense. Principal: cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores."
+ },
+ "BAN": {
+  "nome": "UDC Banheirense",
+  "curto": "Banheirense",
+  "cor": "#17181c",
+  "cor2": "#1f6fb0",
+  "campo": "Complexo Desportivo Avelino Costa Rodrigues, Baixa da Banheira",
+  "treinador": "Ricardo Jesus",
+  "tecnica": [
+   {
+    "nome": "Ivo Filipe",
+    "funcao": "Team manager"
+   }
+  ],
+  "setores": {
+   "GR": [
+    "Diogo Rodrigues",
+    "Gabriel Araújo",
+    "Pedro Brandão"
+   ],
+   "DEF": [
+    "Fernando Rendeiro",
+    "Tiago Caliço",
+    "Rafael Lopes",
+    "Rafael Monteiro",
+    "Hugo Dores",
+    "Tiago Ferreira"
+   ],
+   "MED": [
+    "Carlos Ferreira",
+    "Rodrigo Marques",
+    "Alfredo Júnior",
+    "Simão Afonso",
+    "Tomás Braz",
+    "Afonso Jerónimo"
+   ],
+   "AVA": [
+    "João Adão",
+    "Gonçalo Toscano",
+    "Guilherme Fernandes",
+    "Aduramane Morato",
+    "Filipe Maia",
+    "Rodrigo Melo"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Todo preto (veteranos)",
+    "camisola": {
+     "base": "#161616",
+     "manga": "#161616",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#161616",
+    "meias": "#161616"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola laranja, calção e meias pretos",
+    "camisola": {
+     "base": "#f27a1f",
+     "manga": "#f27a1f",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#161616",
+    "meias": "#161616"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "G7 Sport",
+  "equip_nota": "Laranja: fotografias do Jornal de Desporto de 22 de novembro e 6 de dezembro de 2026; falta confirmar se é o principal ou o alternativo. Preto: cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores."
+ },
+ "BMA": {
+  "nome": "Beira Mar AC de Almada",
+  "curto": "Beira Mar de Almada",
+  "cor": "#161616",
+  "cor2": "#3fae49",
+  "campo": "Campo do Beira Mar AC, Cacilhas",
+  "treinador": "Luís Costa",
+  "tecnica": [
+   {
+    "nome": "Diogo Martins",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Gonçalo Bicho",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Vítor Carvalho",
+    "funcao": "Diretor técnico"
+   },
+   {
+    "nome": "Bruno Bicho",
+    "funcao": "Apoio diretivo"
+   }
+  ],
+  "setores": {},
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola verde com faixa diagonal branca",
+    "camisola": {
+     "base": "#1c7a4a",
+     "manga": "#1c7a4a",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null,
+     "faixa": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Claw",
+  "equip_nota": "Fotografia do Jornal de Desporto de 23 de outubro de 2026. Faltam o calção e as meias.",
+  "nota": "Regresso ao futebol sénior depois de vários anos, com muitos jogadores vindos dos juniores."
+ },
+ "CRI": {
+  "nome": "CRI, Alhos Vedros",
+  "curto": "CRI",
+  "cor": "#05633d",
+  "cor2": "#ffe23a",
+  "campo": "Parque Desportivo Artur Ferreira Gouveia, Alhos Vedros",
+  "treinador": "Nelson Bento",
+  "tecnica": [],
+  "setores": {
+   "GR": [
+    "Mário Correia",
+    "Filipe Nunes"
+   ],
+   "DEF": [
+    "Miguel Matos",
+    "Guilherme Peixeiro",
+    "Milton Amaral"
+   ],
+   "MED": [
+    "Alex Martin",
+    "David Monteiro",
+    "Vituar Sanca",
+    "Duarte Santos",
+    "Jerónimo Lopes",
+    "Rodrigo Silva",
+    "Ricardo Bento",
+    "Santiago Silva",
+    "David Cardoso",
+    "André Almeida"
+   ],
+   "AVA": [
+    "Simão Rodrigues",
+    "António Oliveira",
+    "Gonçalo Caeiro",
+    "Diogo Mata",
+    "João Cabrita",
+    "Tchilésio Ferreira",
+    "Handerson Pio",
+    "Rodrigo Vaz",
+    "Muhamed Waziri"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola amarela com pormenores verdes, calção verde, meias amarelas",
+    "camisola": {
+     "base": "#f4d316",
+     "manga": "#f4d316",
+     "gola": "#1f8f5a",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#1f8f5a",
+    "meias": "#f4d316"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo laranja",
+    "camisola": {
+     "base": "#f0522b",
+     "manga": "#f0522b",
+     "gola": "#f0522b",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#f0522b",
+    "meias": "#f0522b"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Todo roxo",
+    "camisola": {
+     "base": "#4a2f8f",
+     "manga": "#4a2f8f",
+     "gola": "#4a2f8f",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#4a2f8f",
+    "meias": "#4a2f8f"
+   }
+  ],
+  "marca": "Adidas",
+  "equip_nota": "Fotografias do Jornal de Desporto de 25 de setembro e 6 de dezembro de 2026.",
+  "nota": "O jogo da 9.ª jornada em Paio Pires não se realizou, por falta de policiamento. A decisão está por conhecer.",
+  "pos_fonte": "zerozero"
+ },
+ "FAB": {
+  "nome": "GD Fabril do Barreiro",
+  "curto": "Desportivo Fabril",
+  "cor": "#0f4a35",
+  "cor2": "#e8912d",
+  "campo": "Estádio Alfredo da Silva, Lavradio",
+  "treinador": "Victor Conceição",
+  "tecnica": [
+   {
+    "nome": "Luís Galveias",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Paulo Loureiro",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Gonçalo Matos",
+    "funcao": "Treinador de guarda-redes"
+   },
+   {
+    "nome": "Tiago Canelas",
+    "funcao": "Analista"
+   },
+   {
+    "nome": "Custódio Galveias",
+    "funcao": "Diretor técnico"
+   },
+   {
+    "nome": "Filipe Carrilho",
+    "funcao": "Secretário técnico"
+   }
+  ],
+  "setores": {
+   "GR": [
+    "Rúben Rocha",
+    "Francisco Rodrigues"
+   ],
+   "DEF": [
+    "Rafael Simões",
+    "Fábio Espírito Santo"
+   ],
+   "MED": [
+    "Gonçalo Grilo",
+    "João Soares",
+    "Diogo Nunes"
+   ],
+   "AVA": [
+    "Fábio Mendes",
+    "Pedro Nunes",
+    "Rodrigo Onofre",
+    "Diogo Ferreira"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola verde, calção branco, meias verdes",
+    "camisola": {
+     "base": "#0a7a35",
+     "manga": "#0a7a35",
+     "gola": "#0a7a35",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#ffffff",
+    "meias": "#0a7a35"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola branca com duas listas verdes no peito, calção e meias brancos",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#0f7a45",
+     "riscas": null,
+     "ombro": null,
+     "peito": "#0f7a45"
+    },
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo laranja",
+    "camisola": {
+     "base": "#f27a1f",
+     "manga": "#f27a1f",
+     "gola": "#f27a1f",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#f27a1f",
+    "meias": null
+   }
+  ],
+  "marca": "Joma",
+  "equip_nota": "Principal: cores habituais do clube segundo a Wikipédia, sem indicação de época. Branco e guarda-redes: fotografias do Jornal de Desporto de setembro e dezembro de 2026, com camisola Joma."
+ },
+ "PAI": {
+  "nome": "Paio Pires FC",
+  "curto": "Paio Pires",
+  "cor": "#1b1b1b",
+  "cor2": "#e0262b",
+  "campo": "Estádio Vale da Abelha, Paio Pires",
+  "treinador": "André Branco",
+  "tecnica": [],
+  "setores": {
+   "GR": [
+    "João Ribeiro",
+    "Jordy Évora"
+   ],
+   "DEF": [
+    "Eurico Martins",
+    "Onildo Costa"
+   ],
+   "MED": [
+    "João Pena",
+    "Rafael Sardo",
+    "Henrique Santos",
+    "Afonso Santos",
+    "Gonçalo Ribeiro"
+   ],
+   "AVA": [
+    "Cláudio Soares",
+    "Kurt Lopes",
+    "Pedro Barros"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Riscas verticais pretas e brancas, calção e meias brancos",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#161616",
+     "riscas": "#161616",
+     "ombro": null
+    },
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Preto com branco nas mangas",
+    "camisola": {
+     "base": "#1b1b1d",
+     "manga": "#1b1b1d",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo 2",
+    "desc": "Branco com preto nas mangas",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "adidas",
+  "equip_nota": "Loja da Desportiva: principal de agosto de 2025, alternativos de abril de 2026; por confirmar se se mantêm em 2026/27.",
+  "nota": "O jogo da 9.ª jornada com o CRI não se realizou, por falta de policiamento. A decisão está por conhecer.",
+  "pos_fonte": "zerozero"
+ },
+ "QTC": {
+  "nome": "AD Quinta do Conde",
+  "curto": "Quinta do Conde",
+  "cor": "#2a1a66",
+  "cor2": "#ffffff",
+  "campo": "Campo António Xavier de Lima, Quinta do Conde",
+  "treinador": "Álvaro Mendes",
+  "tecnica": [
+   {
+    "nome": "Gabi",
+    "funcao": "Treinador-adjunto (na pré-época)"
+   },
+   {
+    "nome": "Joaquim Silvestre",
+    "funcao": "Treinador-adjunto (na pré-época)"
+   },
+   {
+    "nome": "André Santos",
+    "funcao": "Treinador de guarda-redes (na pré-época)"
+   }
+  ],
+  "setores": {
+   "GR": [
+    "Afonso Martins",
+    "Tiago Lança"
+   ],
+   "DEF": [
+    "Pedro Gonçalves",
+    "Pedro Simão",
+    "Hugo Melo",
+    "Pedro Duarte",
+    "Ricardo Martins",
+    "Rodrigo Félix",
+    "Rafael Monteiro",
+    "Bernardo Lopes"
+   ],
+   "MED": [
+    "André Sancho",
+    "Wilson Cabral",
+    "Pedro Mendes",
+    "Hugo Tungumuna",
+    "Francisco Caetano"
+   ],
+   "AVA": [
+    "Tiago Galamba",
+    "Guilherme Lourenço",
+    "Santiago Oliveira",
+    "David Mata",
+    "Tiago Machado",
+    "Rui Conceição",
+    "Bruno Ferreira"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Todo azul-marinho",
+    "camisola": {
+     "base": "#1c2a5e",
+     "manga": "#1c2a5e",
+     "gola": "#1c2a5e",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#1c2a5e",
+    "meias": "#1c2a5e"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola branca com faixa vertical azul ao centro, calção e meias brancos",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null,
+     "centro": [
+      "#1c2a5e",
+      "#1c2a5e"
+     ]
+    },
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "equip_nota": "Cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores.",
+  "nota": "Álvaro Mendes substituiu Nelson Costa em novembro e está no banco desde a 8.ª jornada.",
+  "pos_fonte": "zerozero"
+ },
+ "SCM": {
+  "nome": "GD Sport Club Moitense",
+  "curto": "SC Moitense",
+  "cor": "#20295e",
+  "cor2": "#ffffff",
+  "campo": "Complexo Municipal, Vale da Amoreira",
+  "treinador": "Ricardo Agostinho",
+  "tecnica": [],
+  "setores": {
+   "GR": [
+    "Gonçalo Gomes",
+    "Miguel Marques"
+   ],
+   "DEF": [
+    "Pedro Rolo",
+    "João Sapy"
+   ],
+   "MED": [
+    "Cleyton Carvalho",
+    "Etiandro Gomes",
+    "César Uco",
+    "Diogo Cardoso",
+    "Gonçalo Ferro",
+    "Edmilson Mendes"
+   ],
+   "AVA": [
+    "Alexandre Boucinha",
+    "Paulo Santos",
+    "Bruno Silva",
+    "Filipe Gomes"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola branca com linhas azul-marinho cruzadas, calção e meias brancos",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#1c2a5e",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "equip_nota": "Fotografia do Jornal de Desporto de 4 de setembro de 2026, no jogo com o Arrentela. Falta confirmar se é este o principal.",
+  "nota": "O clube tem pouco mais de um ano e faz a primeira época no futebol da AF Setúbal."
+ },
+ "TRA": {
+  "nome": "CF Trafaria",
+  "curto": "Trafaria",
+  "cor": "#2b1f7a",
+  "cor2": "#f7e92b",
+  "campo": "Campo Pepita, Trafaria",
+  "treinador": "Paulo Bicho",
+  "tecnica": [],
+  "setores": {
+   "GR": [
+    "João Santos",
+    "João Ribeiro"
+   ],
+   "DEF": [
+    "Duarte Ferreira",
+    "Filipe Nunes"
+   ],
+   "MED": [
+    "Juan Chaparro",
+    "Luís Pinto",
+    "Rafael Araújo",
+    "Brauly Barbosa",
+    "João Pires",
+    "Pedro Gomes",
+    "André Simões"
+   ],
+   "AVA": [
+    "Bacar Rocha",
+    "Bruno Gomes",
+    "Márcio Neto",
+    "Nelson Amaral",
+    "Kelson Aboobakar",
+    "Bráulio Gomes",
+    "Rui Gomes",
+    "Raí Ferreira",
+    "Luís Kaquinda",
+    "Anderson Correia"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Riscas verticais azuis e amarelas, calção e meias azuis",
+    "camisola": {
+     "base": "#f4d316",
+     "manga": "#f4d316",
+     "gola": "#1f4fc0",
+     "riscas": "#1f4fc0",
+     "ombro": null
+    },
+    "calcao": "#1f4fc0",
+    "meias": "#1f4fc0"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola e calção brancos, meias amarelas",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#ffffff",
+    "meias": "#f4d316"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "equip_nota": "Cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores.",
+  "nota": "Paulo Bicho substituiu Alexandre Bonito e está no banco desde a 4.ª jornada."
+ },
+ "VIN": {
+  "nome": "SC Vinhense",
+  "curto": "Vinhense",
+  "cor": "#0f5e2f",
+  "cor2": "#ffffff",
+  "campo": "Campo da Quinta da Carvalheira, Alhos Vedros",
+  "treinador": "Augusto Mata",
+  "tecnica": [],
+  "setores": {},
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola listada verde e branca, calção preto, meias listadas verdes e brancas",
+    "camisola": {
+     "base": "#0f7a45",
+     "manga": "#0f7a45",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null,
+     "aneis": "#ffffff"
+    },
+    "calcao": "#161616",
+    "meias": "#0f7a45"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Todo preto",
+    "camisola": {
+     "base": "#161616",
+     "manga": "#161616",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#161616",
+    "meias": "#161616"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "equip_nota": "Cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores. A página não diz se as listas são horizontais ou verticais.",
+  "nota": "O treinador Augusto Mata é conhecido por Guta."
+ },
+ "ZAM": {
+  "nome": "ACRUT Zambujalense",
+  "curto": "Zambujalense",
+  "cor": "#1c4f78",
+  "cor2": "#e0b83a",
+  "campo": "Campo da ACRUTZ, Zambujal",
+  "treinador": "Hugo Oliveira",
+  "tecnica": [],
+  "setores": {
+   "GR": [
+    "João Oliveira",
+    "Lourenço Saraiva"
+   ],
+   "DEF": [
+    "Miguel Silva",
+    "Igor Veríssimo",
+    "Bernardo Veríssimo",
+    "Nuno Pereira"
+   ],
+   "MED": [
+    "Pedro Pereira",
+    "Daniel Gomes",
+    "Daniel Santos",
+    "Diogo Formiga"
+   ],
+   "AVA": [
+    "João Coelho",
+    "Wilson Semedo",
+    "Beferson Leitão",
+    "Heverton Ido"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola vermelha com branco nas mangas, calção e meias azuis",
+    "camisola": {
+     "base": "#cf1130",
+     "manga": "#cf1130",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#2a2fb4",
+    "meias": "#1f3f9e"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola azul, calção e meias vermelhos",
+    "camisola": {
+     "base": "#1450d2",
+     "manga": "#1450d2",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#b8082c",
+    "meias": "#b8082c"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo amarelo com preto nas mangas",
+    "camisola": {
+     "base": "#f6c90e",
+     "manga": "#f6c90e",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#efe63a",
+    "meias": "#efe63a"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Todo azul-claro",
+    "camisola": {
+     "base": "#6d9fc4",
+     "manga": "#6d9fc4",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#83c6ea",
+    "meias": "#83c6ea"
+   }
+  ],
+  "marca": "adidas",
+  "equip_nota": "Loja da Desportiva, artigos de 2025/26; por confirmar se se mantêm em 2026/27.",
+  "pos_fonte": "zerozero"
+ }
+}

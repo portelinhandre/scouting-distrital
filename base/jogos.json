@@ -1,0 +1,7965 @@
+[
+{
+"j": 1,
+"data": "2026-10-05",
+"casa": "ALF",
+"fora": "CMO",
+"golos": [
+2,
+4
+],
+"campo": "Complexo Desportivo, Alfarim",
+"arbitro": "Vasco Mira (Barreiro)",
+"treinadores": [
+"Dinis Rosa",
+"Fábio Rego"
+],
+"marcadores": [
+{
+"eq": "ALF",
+"nome": "Diogo Galvão",
+"min": "16"
+},
+{
+"eq": "ALF",
+"nome": "Diogo Galvão",
+"min": "52"
+},
+{
+"eq": "CMO",
+"nome": "Luís Elói",
+"min": "58"
+},
+{
+"eq": "CMO",
+"nome": "João Moura",
+"min": "60"
+},
+{
+"eq": "CMO",
+"nome": "Tiago Miguel",
+"min": "88"
+},
+{
+"eq": "CMO",
+"nome": "João Moura",
+"min": "90"
+}
+],
+"vermelhos": [],
+"onzes": {
+"ALF": {
+"titulares": [
+"Rafael Farinha",
+"Gabriel Henriques",
+"Alex Correia",
+"Iuri Gonçalves",
+"Tiago Silva",
+"Henrique Rosa",
+"Henrique Ezequiel",
+"Hernâni Aguiar",
+"Mário Abreu",
+"Diogo Galvão",
+"Manuel Ezequiel"
+],
+"suplentes": [
+"Miguel Gatinho",
+"Micael Pereira",
+"Enderson Santos",
+"Tiago Duarte"
+]
+},
+"CMO": {
+"titulares": [
+"Simão Cavaco",
+"Miguel Pinéu",
+"Fábio Marinheiro",
+"Gabriel Piçarra",
+"Santiago Furtado",
+"Gui Oliveira",
+"Jorge Ramos",
+"João Moura",
+"Luís Elói",
+"André Caeiro",
+"Omar Alani"
+],
+"suplentes": [
+"Miguel Loureiro",
+"João Caminata",
+"Tiago Miguel",
+"Gustavo Santo",
+"Duarte Ferreira"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-alfarim-2-co.html"
+},
+{
+"j": 1,
+"data": "2026-10-04",
+"casa": "CHA",
+"fora": "PAL",
+"golos": [
+1,
+2
+],
+"campo": "Campo do Cassapo, Charneca de Caparica",
+"arbitro": "Tomás Pissarra (Barreiro)",
+"treinadores": [
+"Ricardo Aires",
+"Luís Conceição"
+],
+"marcadores": [
+{
+"eq": "PAL",
+"nome": "William Fambé",
+"min": "48"
+},
+{
+"eq": "PAL",
+"nome": "Beymer Candoque",
+"min": "60"
+},
+{
+"eq": "CHA",
+"nome": "Tiago Mendes",
+"min": "69"
+}
+],
+"vermelhos": [],
+"onzes": {
+"CHA": {
+"titulares": [
+"Afonso Teixeira",
+"Tiago Mendes",
+"Alexandre Silva",
+"Guilherme Sampaio",
+"David Barroso",
+"Diogo Camões",
+"Rodrigo António",
+"Duarte Raposo",
+"Leandro Lopes",
+"Bruno Pinheiro",
+"Diogo Ferreira"
+],
+"suplentes": [
+"Diogo Lopes",
+"Gustavo Naia",
+"Afonso Longa",
+"Pedro Lopes",
+"David Fortuna"
+]
+},
+"PAL": {
+"titulares": [
+"José Marinheiro",
+"Rodrigo Vinagre",
+"Rafael Pascoal",
+"Gonçalo Teixeira",
+"Afonso Machado",
+"Duarte Rolo",
+"Rafael Alfredo",
+"William Fambé",
+"António Pereira",
+"Helmut Ari",
+"Beymer Candoque"
+],
+"suplentes": [
+"Diogo Mendes",
+"João Jerónimo",
+"Rui Carreira",
+"Miguel Manhita"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-charneca-1.html"
+},
+{
+"j": 1,
+"data": "2026-10-04",
+"casa": "CPI",
+"fora": "USA",
+"golos": [
+2,
+3
+],
+"campo": "Estádio Municipal José Martins Vieira, Cova da Piedade",
+"arbitro": "André Pessoa (Setúbal)",
+"treinadores": [
+"Henrique Silva",
+"Carlos Ferreira"
+],
+"marcadores": [
+{
+"eq": "USA",
+"nome": "Simão Silva",
+"min": "21"
+},
+{
+"eq": "USA",
+"nome": "Manuel Godinho",
+"min": "30"
+},
+{
+"eq": "CPI",
+"nome": "Simão Nunes",
+"min": "42"
+},
+{
+"eq": "CPI",
+"nome": "Lourenço Sousa",
+"min": "63"
+},
+{
+"eq": "USA",
+"nome": "Rhuan Terra",
+"min": "69"
+}
+],
+"vermelhos": [],
+"onzes": {
+"CPI": {
+"titulares": [
+"Petterson Santos",
+"França",
+"Tiago Feiteira",
+"Vasco Ramalho",
+"Hugo Sousa",
+"Luís Leal",
+"Flávio Moniz",
+"Afonso Correia",
+"Simão Nunes",
+"Xavier Duarte",
+"Pedro Francisco"
+],
+"suplentes": [
+"Gonçalo Castela",
+"Lourenço Sousa",
+"Duarte Ramos",
+"Daniel Carvalha",
+"Gui Tavares"
+]
+},
+"USA": {
+"titulares": [
+"João Correia",
+"Vavá",
+"Rúben Cabral",
+"Rhuan Terra",
+"Edmilson Gomes",
+"Shélcio Balbúrdio",
+"Luís Andrade",
+"Simão Silva",
+"Manuel Godinho",
+"Fábio Dieb",
+"Epifânio Cá"
+],
+"suplentes": [
+"Samba Landim",
+"Tiago Brito",
+"Renildo Fonseca",
+"Henrique Sequeira",
+"David Cabral"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-c-piedade-2-u.html"
+},
+{
+"j": 1,
+"data": "2026-10-04",
+"casa": "LAG",
+"fora": "GRA",
+"golos": [
+0,
+5
+],
+"campo": "Campo Adelino Cais Esteves, Lagameças",
+"arbitro": "Pedro Contumélias (Setúbal)",
+"treinadores": [
+"Hugo Mira",
+"Nuno Pinto"
+],
+"marcadores": [
+{
+"eq": "GRA",
+"nome": "Ricky",
+"min": "44"
+},
+{
+"eq": "GRA",
+"nome": "Ricky",
+"min": "52"
+},
+{
+"eq": "GRA",
+"nome": "Afonso Costa",
+"min": "55"
+},
+{
+"eq": "GRA",
+"nome": "Ricky",
+"min": "62"
+},
+{
+"eq": "GRA",
+"nome": "André Soares",
+"min": "65",
+"tipo": "ag"
+}
+],
+"vermelhos": [],
+"onzes": {
+"LAG": {
+"titulares": [
+"Martim Mendes",
+"Samuel Dias",
+"Rodrigo Fero",
+"Santiago Dias",
+"André Soares",
+"Hugo Pereira",
+"Henrique Clemente",
+"Bruno Cipriano",
+"Diogo Nascimento",
+"Fabrício Izzo",
+"Rodrigo Paulino"
+],
+"suplentes": [
+"Rafael Pais",
+"Luís Kiame",
+"Diogo Varela",
+"Martim Rocha",
+"Diogo Nunes"
+]
+},
+"GRA": {
+"titulares": [
+"Alisson Silva",
+"Tomás Jesus",
+"Alexandre Gonçalves",
+"Fernando Pira",
+"Júnior",
+"Miguel Kiame",
+"Leandro Alves",
+"Afonso Costa",
+"Telmo Tavares",
+"Alexandre Batista",
+"Ricky"
+],
+"suplentes": [
+"Bernardo Duarte",
+"Simão Sardinha",
+"Rodrigo Mira",
+"Miguel Duarte",
+"Flávio Amaro"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-lagamecas-0.html"
+},
+{
+"j": 1,
+"data": "2026-10-04",
+"casa": "MOI",
+"fora": "AMO",
+"golos": [
+2,
+1
+],
+"campo": "Juncal Desportos, Moita",
+"arbitro": "Pedro Ferreira (Setúbal)",
+"treinadores": [
+"Hugo Ferreira",
+"Jason Fortes"
+],
+"marcadores": [
+{
+"eq": "MOI",
+"nome": "Ruan Ribeiro",
+"min": "41"
+},
+{
+"eq": "AMO",
+"nome": "Martim Horta",
+"min": "51"
+},
+{
+"eq": "MOI",
+"nome": "Cajó",
+"min": "64"
+}
+],
+"vermelhos": [
+{
+"eq": "AMO",
+"nome": "Afonso Mouta",
+"min": "34"
+}
+],
+"onzes": {
+"MOI": {
+"titulares": [
+"João Crespo",
+"Roberto Lopes",
+"Paulo Arsénio",
+"João Gomes",
+"Leonardo Leiro",
+"Ruan Ribeiro",
+"Pedro Cruz",
+"João Custódio",
+"Felipe Amaral",
+"Guilherme Vale",
+"Martim Cardoso"
+],
+"suplentes": [
+"Cajó",
+"Rodrigo Nascimento",
+"David Silva",
+"Heleno Augusto",
+"José Custódio"
+]
+},
+"AMO": {
+"titulares": [
+"Rodrigo Salvador",
+"Tiago Hub",
+"Afonso Mouta",
+"Vicente Bronze",
+"Rafael Coelho",
+"Fábio Pina",
+"André Canteiro",
+"Enzo Gomes",
+"Diogo Baldé",
+"Martim Horta",
+"Afonso Henriques"
+],
+"suplentes": [
+"Nelson Fernandes",
+"Riaan Araújo",
+"Júlio Lopes",
+"Elton Bessunha",
+"Jailson Sané"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-moitense-2-amora-b.html"
+},
+{
+"j": 1,
+"data": "2026-10-04",
+"casa": "PES",
+"fora": "BAR",
+"golos": [
+1,
+0
+],
+"campo": "Campo dos Pescadores, Costa de Caparica",
+"arbitro": "Miguel Bento (Pinhal Novo)",
+"treinadores": [
+"Nuno Ferreira",
+"Jorge Prazeres"
+],
+"marcadores": [
+{
+"eq": "PES",
+"nome": "Bruninho",
+"min": "80"
+}
+],
+"vermelhos": [
+{
+"eq": "PES",
+"nome": "Jorge Matias",
+"min": "82"
+}
+],
+"onzes": {
+"PES": {
+"titulares": [
+"Rúben Cruz",
+"Gonçalo Jorge",
+"João Picoto",
+"Gonçalo Cardoso",
+"Jorge Matias",
+"Heta",
+"Afonso Récio",
+"Gildo Sambú",
+"Gonçalo Monteiro",
+"Leo Chão",
+"Bruninho"
+],
+"suplentes": [
+"Gonçalo Esteves",
+"Gonçalo Dias",
+"Miguel Barbosa",
+"João Santos"
+]
+},
+"BAR": {
+"titulares": [
+"Diogo Almeida",
+"Iero Seidi",
+"Pedro José",
+"Guilherme Candeias",
+"Matheus Prado",
+"Ezio Pinto",
+"Marcelino Sá",
+"Tomás Gutierres",
+"João Bandeira",
+"Danilson Veiga",
+"Ayrton Lima"
+],
+"suplentes": [
+"Tiago Nunes",
+"João Ratinho",
+"Calilo Cissé",
+"Ricardo Canário"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-pescadores-1.html"
+},
+{
+"j": 1,
+"data": "2026-10-04",
+"casa": "SES",
+"fora": "CIN",
+"golos": [
+2,
+1
+],
+"campo": "Estádio Vila Amália, Sesimbra",
+"arbitro": "Henrique Carvalho (Almada / Seixal)",
+"treinadores": [
+"Duarte Jorge",
+"Alfredo Lopes"
+],
+"marcadores": [
+{
+"eq": "SES",
+"nome": "André Gomes",
+"min": "35"
+},
+{
+"eq": "SES",
+"nome": "João Carmo",
+"min": "90"
+},
+{
+"eq": "CIN",
+"nome": "André Nunes",
+"min": "90"
+}
+],
+"vermelhos": [],
+"onzes": {
+"SES": {
+"titulares": [
+"Cristiano Almeida",
+"David Dias",
+"Nelson Cruz",
+"André Gomes",
+"Bernardo Soares",
+"João Pereira",
+"João Carmo",
+"João Louro",
+"Marco Lopes",
+"Francisco Sénica",
+"Hugo Caeiro"
+],
+"suplentes": [
+"Diogo Antunes",
+"Pedro Teixeira",
+"Miguel Junqueira",
+"Lourenço Aires",
+"Gustavo Santos"
+]
+},
+"CIN": {
+"titulares": [
+"Thierry Costa",
+"Guilherme Santos",
+"Guilherme Nobre",
+"Leonardo Paulino",
+"Pedro Rodrigues",
+"André Nunes",
+"Joel Gomes",
+"Bruno Costa",
+"Guilherme Grosa",
+"Martim Seca",
+"Tomás Massacote"
+],
+"suplentes": [
+"Tiago Neves",
+"Bernardo Evaristo",
+"Arthur Medeiros",
+"João Alves",
+"Eric António"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-sesimbra-2-com.html"
+},
+{
+"j": 1,
+"data": "2026-10-04",
+"casa": "VGA",
+"fora": "SEI",
+"golos": [
+1,
+1
+],
+"campo": "Estádio Municipal, Sines",
+"arbitro": "Tiago Bolegas (Setúbal)",
+"treinadores": [
+"Paulo Silva",
+"Tiago Correia"
+],
+"marcadores": [
+{
+"eq": "VGA",
+"nome": "João Oliveira",
+"min": "62"
+},
+{
+"eq": "SEI",
+"nome": "Cristiano Quaresma",
+"min": "90"
+}
+],
+"vermelhos": [],
+"onzes": {
+"VGA": {
+"titulares": [
+"Cedric Lopes",
+"Daniel Santos",
+"João Oliveira",
+"Filipe Ribeiro",
+"Sandro Conceição",
+"Alexandro Gomes",
+"Jairo Souza",
+"André Trindade",
+"Valdir Silva",
+"Modou Samb",
+"António Ribeiro"
+],
+"suplentes": [
+"Edi Silva",
+"Afonso Raposo",
+"Jefri Soares",
+"João Gonçalves",
+"Ali Echhabi"
+]
+},
+"SEI": {
+"titulares": [
+"Tiago Jota",
+"Fábio Freitas",
+"Rui Correia",
+"Fábio Delgado",
+"Rodrigo Vicente",
+"Francisco Regala",
+"Bambo",
+"Lucas Augusto",
+"Alex Graça",
+"Cristiano Quaresma",
+"Ivan Reis"
+],
+"suplentes": [
+"Leonildo Ceita",
+"Tiago Gonçalves",
+"Pedro Costa",
+"Ronivaldo Ferreira"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-v-gama-1-seixal-1.html"
+},
+{
+"j": 2,
+"data": "2026-10-11",
+"casa": "ALF",
+"fora": "PES",
+"golos": [
+1,
+0
+],
+"campo": "Complexo Desportivo, Alfarim",
+"arbitro": "Leandro Ribeiro (Almada / Seixal)",
+"treinadores": [
+"Dinis Rosa",
+"Nuno Ferreira"
+],
+"marcadores": [
+{
+"eq": "ALF",
+"nome": "Diogo Galvão",
+"min": "77"
+}
+],
+"vermelhos": [],
+"onzes": {
+"ALF": {
+"titulares": [
+"Rafael Farinha",
+"Gabriel Henriques",
+"Alex Correia",
+"Paulo Mendes",
+"Hernâni Aguiar",
+"Iuri Gonçalves",
+"Henrique Ezequiel",
+"Micael Pereira",
+"Henrique Rosa",
+"Diogo Galvão",
+"Manuel Ezequiel"
+],
+"suplentes": [
+"Miguel Gatinho",
+"Alexandre Parada"
+]
+},
+"PES": {
+"titulares": [
+"Rúben Cruz",
+"Gonçalo Jorge",
+"João Picoto",
+"Gonçalo Cardoso",
+"Afonso Récio",
+"Heta",
+"Leo Chão",
+"Gildo Sambú",
+"Gonçalo Esteves",
+"Gonçalo Monteiro",
+"Bruninho"
+],
+"suplentes": [
+"Gonçalo Dias",
+"Miguel Barbosa"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-alfarim-1.html"
+},
+{
+"j": 2,
+"data": "2026-10-11",
+"casa": "AMO",
+"fora": "CPI",
+"golos": [
+2,
+2
+],
+"campo": "Parque do Serrado, Amora",
+"arbitro": "Tomás Silva (Pinhal Novo)",
+"treinadores": [
+"Jason Fortes",
+"Henrique Silva"
+],
+"marcadores": [
+{
+"eq": "AMO",
+"nome": "Vicente Bronze",
+"min": "41"
+},
+{
+"eq": "CPI",
+"nome": "Simão Nunes",
+"min": "55"
+},
+{
+"eq": "AMO",
+"nome": "Vicente Bronze",
+"min": "75"
+},
+{
+"eq": "CPI",
+"nome": "João Marouca",
+"min": "85"
+}
+],
+"vermelhos": [],
+"onzes": {
+"AMO": {
+"titulares": [
+"João Gonçalves",
+"Guilherme Pinheiro",
+"Vicente Bronze",
+"Tiago Hub",
+"André Canteiro",
+"Nelson Fernandes",
+"Elton Bessunha",
+"Fábio Pina",
+"Diogo Baldé",
+"Martim Horta",
+"Riaan Araújo"
+],
+"suplentes": [
+"Enzo Gomes",
+"Rafael Coelho",
+"Rui Cruz",
+"Júlio Lopes",
+"Tomás Gonçalves"
+]
+},
+"CPI": {
+"titulares": [
+"João Cardoso",
+"Afonso Correia",
+"Simão Nunes",
+"Duarte Ramos",
+"Ricardo Fernandes",
+"Tiago Feiteira",
+"Luís Oliveira",
+"Vasco Ramalho",
+"Pedro Francisco",
+"Lourenço Sousa",
+"Gui Tavares"
+],
+"suplentes": [
+"Eduardo Pereira",
+"João Marouca",
+"Luís Leal",
+"Gonçalo Castela",
+"França"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-amora-b-2-c.html"
+},
+{
+"j": 2,
+"data": "2026-10-11",
+"casa": "BAR",
+"fora": "SES",
+"golos": [
+2,
+3
+],
+"campo": "Complexo Municipal, Vale da Amoreira",
+"arbitro": "Pedro Cardador (Pinhal Novo)",
+"treinadores": [
+"Jorge Prazeres",
+"Duarte Jorge"
+],
+"marcadores": [
+{
+"eq": "BAR",
+"nome": "João Ratinho",
+"min": "5"
+},
+{
+"eq": "SES",
+"nome": "André Gomes",
+"min": "48"
+},
+{
+"eq": "BAR",
+"nome": "João Bandeira",
+"min": "50"
+},
+{
+"eq": "SES",
+"nome": "João Louro",
+"min": "57"
+},
+{
+"eq": "SES",
+"nome": "David Dias",
+"min": "76"
+}
+],
+"vermelhos": [
+{
+"eq": "BAR",
+"nome": "Guilherme Candeias",
+"min": "68"
+}
+],
+"onzes": {
+"BAR": {
+"titulares": [
+"Diogo Almeida",
+"Calilo Cissé",
+"Matheus Prado",
+"Guilherme Candeias",
+"Pedro José",
+"Ezio Pinto",
+"Tomás Gutierres",
+"Ricardo Canário",
+"João Bandeira",
+"Danilson Veiga",
+"João Ratinho"
+],
+"suplentes": [
+"Wender Mafra",
+"Dionatan Santos",
+"Marcelino Sá",
+"Ricardo Moreira",
+"Ayrton Lima"
+]
+},
+"SES": {
+"titulares": [
+"Gonçalo Costa",
+"David Dias",
+"Nelson Cruz",
+"João Carmo",
+"Marco Lopes",
+"Francisco Sénica",
+"Bernardo Soares",
+"João Louro",
+"João Pereira",
+"André Gomes",
+"Hugo Caeiro"
+],
+"suplentes": [
+"Eric Silva",
+"Diogo Antunes",
+"Lourenço Aires",
+"Pedro Teixeira",
+"Rodrigo Pronto"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-barreirense-2.html"
+},
+{
+"j": 2,
+"data": "2026-10-11",
+"casa": "CIN",
+"fora": "MOI",
+"golos": [
+2,
+1
+],
+"campo": "Campo da Bela Vista, Setúbal",
+"arbitro": "Pedro Contumélias (Setúbal)",
+"treinadores": [
+"Alfredo Lopes",
+"Hugo Ferreira"
+],
+"marcadores": [
+{
+"eq": "CIN",
+"nome": "Tomás Massacote",
+"min": "40"
+},
+{
+"eq": "CIN",
+"nome": "Bernardo Evaristo",
+"min": "47"
+},
+{
+"eq": "MOI",
+"nome": "Paulo Arsénio",
+"min": "90"
+}
+],
+"vermelhos": [
+{
+"eq": "MOI",
+"nome": "João Crespo",
+"min": "45"
+}
+],
+"onzes": {
+"CIN": {
+"titulares": [
+"Thierry Costa",
+"Guilherme Santos",
+"Pedro Rodrigues",
+"Bernardo Evaristo",
+"Leonardo Paulino",
+"André Nunes",
+"Arthur Medeiros",
+"Tiago Mascarenhas",
+"João Rodrigues",
+"Martim Seca",
+"Tomás Massacote"
+],
+"suplentes": [
+"Tiago Neves",
+"João Alves",
+"Bruno Costa",
+"Joel Gomes",
+"Eric António"
+]
+},
+"MOI": {
+"titulares": [
+"João Crespo",
+"Paulo Arsénio",
+"João Gomes",
+"Felipe Amaral",
+"Ruan Souza",
+"Leonardo Leiro",
+"Pedro Cruz",
+"João Custódio",
+"Guilherme Hernandez",
+"José Custódio",
+"Martim Cardoso"
+],
+"suplentes": [
+"Tomás Lopes",
+"Cajó",
+"Pedro Oliveira",
+"Rodrigo Nascimento",
+"Diogo Maria"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-com-industria-2.html"
+},
+{
+"j": 2,
+"data": "2026-10-11",
+"casa": "GRA",
+"fora": "CHA",
+"golos": [
+3,
+3
+],
+"campo": "Estádio Municipal, Grândola",
+"arbitro": "Rodrigo Esteves (Almada / Seixal)",
+"treinadores": [
+"Nuno Pinto",
+"Ricardo Aires"
+],
+"marcadores": [
+{
+"eq": "CHA",
+"nome": "Bruno Pinheiro",
+"min": "8"
+},
+{
+"eq": "GRA",
+"nome": "Júnior",
+"min": "13"
+},
+{
+"eq": "GRA",
+"nome": "Ricky",
+"min": "36"
+},
+{
+"eq": "GRA",
+"nome": "Ricky",
+"min": "41"
+},
+{
+"eq": "CHA",
+"nome": "Bruno Pinheiro",
+"min": "59"
+},
+{
+"eq": "CHA",
+"nome": "Júnior",
+"min": "62",
+"tipo": "ag"
+}
+],
+"vermelhos": [],
+"onzes": {
+"GRA": {
+"titulares": [
+"Ricardo Gonçalves",
+"Tomás Jesus",
+"Alexandre Gonçalves",
+"Fernando Pira",
+"Júnior",
+"Leandro Alves",
+"Afonso Costa",
+"Telmo Tavares",
+"Miguel Kiame",
+"Alexandre Batista",
+"Ricky"
+],
+"suplentes": [
+"Gonçalo Batista",
+"Simão Sardinha",
+"Martim Casimiro",
+"Flávio Amaro"
+]
+},
+"CHA": {
+"titulares": [
+"Afonso Teixeira",
+"Tiago Mendes",
+"Guilherme Sampaio",
+"David Barroso",
+"Diogo Camões",
+"David Fortuna",
+"Diogo Lopes",
+"Duarte Raposo",
+"Bruno Pinheiro",
+"Diogo Oliveira",
+"Diogo Ferreira"
+],
+"suplentes": [
+"Afonso Longa",
+"Mário Escruleasa",
+"Rodrigo António",
+"Pedro Lopes",
+"Gustavo Naia"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-grandolense-3.html"
+},
+{
+"j": 2,
+"data": "2026-10-11",
+"casa": "PAL",
+"fora": "VGA",
+"golos": [
+3,
+2
+],
+"campo": "Estádio Municipal, Grândola",
+"arbitro": "Orlando Coelho (Barreiro)",
+"treinadores": [
+"Luís Conceição",
+"Paulo Silva"
+],
+"marcadores": [
+{
+"eq": "PAL",
+"nome": "William Fambé",
+"min": "21"
+},
+{
+"eq": "VGA",
+"nome": "António Ribeiro",
+"min": "50"
+},
+{
+"eq": "PAL",
+"nome": "António Pereira",
+"min": "56"
+},
+{
+"eq": "PAL",
+"nome": "William Fambé",
+"min": "66"
+},
+{
+"eq": "VGA",
+"nome": "Filipe Ribeiro",
+"min": "88"
+}
+],
+"vermelhos": [],
+"onzes": {
+"PAL": {
+"titulares": [
+"José Marinheiro",
+"Rodrigo Vinagre",
+"Rafael Pascoal",
+"Gonçalo Teixeira",
+"Afonso Machado",
+"Duarte Rolo",
+"Rafael Alfredo",
+"William Fambé",
+"António Pereira",
+"Helmut Ari",
+"Beymer Candoque"
+],
+"suplentes": [
+"Leonardo Pais",
+"Rui Carreira"
+]
+},
+"VGA": {
+"titulares": [
+"Cedric Lopes",
+"Daniel Santos",
+"Afonso Raposo",
+"João Oliveira",
+"Filipe Ribeiro",
+"Sandro Conceição",
+"Edi Silva",
+"André Trindade",
+"Valdir Silva",
+"Alexandro Gomes",
+"António Ribeiro"
+],
+"suplentes": [
+"João Viegas",
+"Jefri Soares",
+"Gonçalo Torpes",
+"Marcelo Ressurreição",
+"Vasco Fernandes"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-palmelense-3-v.html"
+},
+{
+"j": 2,
+"data": "2026-10-11",
+"casa": "SEI",
+"fora": "CMO",
+"golos": [
+3,
+3
+],
+"campo": "Estádio Municipal do Bravo, Seixal",
+"arbitro": "André Dias (Setúbal)",
+"treinadores": [
+"Tiago Correia",
+"Fábio Rego"
+],
+"marcadores": [
+{
+"eq": "CMO",
+"nome": "João Moura",
+"min": "32"
+},
+{
+"eq": "SEI",
+"nome": "Ivan Reis",
+"min": "42"
+},
+{
+"eq": "SEI",
+"nome": "Lucas Augusto",
+"min": "75"
+},
+{
+"eq": "SEI",
+"nome": "Ivan Reis",
+"min": "85"
+},
+{
+"eq": "CMO",
+"nome": "João Moura",
+"min": "90"
+},
+{
+"eq": "CMO",
+"nome": "Luís Elói",
+"min": "90"
+}
+],
+"vermelhos": [],
+"onzes": {
+"SEI": {
+"titulares": [
+"Tiago Jota",
+"Fábio Freitas",
+"Rui Correia",
+"Fábio Delgado",
+"Rodrigo Vicente",
+"Francisco Regala",
+"Bambo",
+"Lucas Augusto",
+"Alex Graça",
+"Cristiano Quaresma",
+"Ivan Reis"
+],
+"suplentes": [
+"Tomás Constantino",
+"Leonildo Ceita",
+"Pedro Pereira",
+"Marcin Adamik"
+]
+},
+"CMO": {
+"titulares": [
+"Simão Cavaco",
+"Miguel Pinéu",
+"Fábio Marinheiro",
+"Gabriel Piçarra",
+"Santiago Furtado",
+"Jorge Ramos",
+"Miguel Loureiro",
+"João Moura",
+"Luís Elói",
+"João Caminata",
+"Tiago Miguel"
+],
+"suplentes": [
+"Alessio Omrani",
+"Omar Alani",
+"André Caeiro",
+"Gui Oliveira",
+"Gustavo Santo"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-seixal-3-co.html"
+},
+{
+"j": 2,
+"data": "2026-10-11",
+"casa": "USA",
+"fora": "LAG",
+"golos": [
+3,
+0
+],
+"campo": "Campo Miróbriga, Santiago do Cacém",
+"arbitro": "Lucas Feijão (Barreiro)",
+"treinadores": [
+"Carlos Ferreira",
+"Hugo Mira"
+],
+"marcadores": [
+{
+"eq": "USA",
+"nome": "Manuel Godinho",
+"min": "35"
+},
+{
+"eq": "USA",
+"nome": "Renildo Fonseca",
+"min": "38"
+},
+{
+"eq": "USA",
+"nome": "Vavá",
+"min": "53"
+}
+],
+"vermelhos": [],
+"onzes": {
+"USA": {
+"titulares": [
+"João Correia",
+"Vavá",
+"Rúben Cabral",
+"Rhuan Terra",
+"Luís Andrade",
+"Manuel Godinho",
+"Shélcio Balbúrdio",
+"Fábio Dieb",
+"Simão Silva",
+"Renildo Fonseca",
+"Edmilson Gomes"
+],
+"suplentes": [
+"Samba Landim",
+"Tiago Brito",
+"Henrique Sequeira",
+"Tiago Farinha"
+]
+},
+"LAG": {
+"titulares": [
+"Martim Mendes",
+"Samuel Dias",
+"André Soares",
+"Hugo Pereira",
+"Rafael Pais",
+"Bruno Cipriano",
+"Diogo Nascimento",
+"Luís Kiame",
+"Juan Izzo",
+"Fabrício Izzo",
+"Rodrigo Paulino"
+],
+"suplentes": [
+"Martim Rocha",
+"Diogo Varela",
+"Henrique Clemente",
+"Júlio Santos"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-u-santiago-3.html"
+},
+{
+"j": 3,
+"data": "2026-10-18",
+"casa": "ALF",
+"fora": "SEI",
+"golos": [
+1,
+1
+],
+"campo": "Complexo Desportivo, Alfarim",
+"arbitro": "Pedro Modesto (Setúbal)",
+"treinadores": [
+"Dinis Rosa",
+"Tiago Correia"
+],
+"marcadores": [
+{
+"eq": "SEI",
+"nome": "Rui Correia",
+"min": "6"
+},
+{
+"eq": "ALF",
+"nome": "Diogo Galvão",
+"min": "50"
+}
+],
+"vermelhos": [],
+"onzes": {
+"ALF": {
+"titulares": [
+"Rafael Farinha",
+"Gabriel Henriques",
+"Alex Correia",
+"Paulo Mendes",
+"Hernâni Aguiar",
+"Henrique Ezequiel",
+"Iuri Gonçalves",
+"Micael Pereira",
+"Henrique Rosa",
+"Manuel Ezequiel",
+"Tiago Duarte"
+],
+"suplentes": [
+"Tiago Silva",
+"Miguel Gatinho",
+"Edson Vicente",
+"Gabriel Oliveira",
+"Diogo Galvão"
+]
+},
+"SEI": {
+"titulares": [
+"Tiago Jota",
+"Tomás Constantino",
+"Rui Correia",
+"Ronivaldo Ferreira",
+"Fábio Freitas",
+"Francisco Regala",
+"Bambo",
+"Lucas Augusto",
+"Alex Graça",
+"Cristiano Quaresma",
+"Ivan Reis"
+],
+"suplentes": [
+"Rodrigo Vicente",
+"Marcin Adamik",
+"Nilson Martins",
+"Pedro Pereira",
+"Leonildo Ceita"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-alfarim-1-seixal-1.html"
+},
+{
+"j": 3,
+"data": "2026-10-18",
+"casa": "CHA",
+"fora": "USA",
+"golos": [
+2,
+0
+],
+"campo": "Campo do Cassapo, Charneca de Caparica",
+"arbitro": "Tiago Bolegas (Setúbal)",
+"treinadores": [
+"Ricardo Aires",
+"Carlos Ferreira"
+],
+"marcadores": [
+{
+"eq": "CHA",
+"nome": "Pedro Lopes",
+"min": "5"
+},
+{
+"eq": "CHA",
+"nome": "Bruno Pinheiro",
+"min": "45"
+}
+],
+"vermelhos": [
+{
+"eq": "USA",
+"nome": "Renildo Fonseca",
+"min": "84"
+}
+],
+"onzes": {
+"CHA": {
+"titulares": [
+"Afonso Teixeira",
+"Diogo Camões",
+"Pedro Lopes",
+"Afonso Longa",
+"Gustavo Naia",
+"Duarte Raposo",
+"David Fortuna",
+"Duarte Algarvio",
+"Bruno Pinheiro",
+"Diogo Ferreira",
+"David Barroso"
+],
+"suplentes": [
+"Guilherme Sampaio",
+"Mário Escruleasa",
+"Rodrigo António",
+"Tiago Mendes",
+"Diogo Oliveira"
+]
+},
+"USA": {
+"titulares": [
+"João Correia",
+"Vavá",
+"Rúben Cabral",
+"Tiago Farinha",
+"Edmilson Gomes",
+"Shélcio Balbúrdio",
+"Luís Andrade",
+"Simão Silva",
+"Manuel Godinho",
+"Fábio Dieb",
+"David Cabral"
+],
+"suplentes": [
+"Samba Landim",
+"Renildo Fonseca",
+"Henrique Sequeira",
+"Epifânio Cá",
+"Tiago Brito"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-charneca-2-u.html"
+},
+{
+"j": 3,
+"data": "2026-10-18",
+"casa": "CMO",
+"fora": "PAL",
+"golos": [
+2,
+2
+],
+"campo": "Campo da Liberdade, Montijo",
+"arbitro": "Gonçalo Veríssimo (Setúbal)",
+"treinadores": [
+"Fábio Rego",
+"Luís Conceição"
+],
+"marcadores": [
+{
+"eq": "CMO",
+"nome": "João Moura",
+"min": "3"
+},
+{
+"eq": "PAL",
+"nome": "Rafael Alfredo",
+"min": "48"
+},
+{
+"eq": "CMO",
+"nome": "João Moura",
+"min": "75",
+"tipo": "gp"
+},
+{
+"eq": "PAL",
+"nome": "Diogo Mendes",
+"min": "83",
+"tipo": "gp"
+}
+],
+"vermelhos": [],
+"onzes": {
+"CMO": {
+"titulares": [
+"Simão Cavaco",
+"Miguel Pinéu",
+"Fábio Marinheiro",
+"Gabriel Piçarra",
+"Santiago Furtado",
+"Miguel Loureiro",
+"Gui Oliveira",
+"João Moura",
+"Luís Elói",
+"João Caminata",
+"Tiago Miguel"
+],
+"suplentes": [
+"André Caeiro",
+"Alessio Omrani",
+"Jorge Ramos",
+"André Araújo",
+"Duarte Ferreira"
+]
+},
+"PAL": {
+"titulares": [
+"José Marinheiro",
+"Rodrigo Vinagre",
+"Rafael Pascoal",
+"Gonçalo Teixeira",
+"Afonso Machado",
+"Duarte Rolo",
+"Rafael Alfredo",
+"William Fambé",
+"António Pereira",
+"Helmut Ari",
+"Beymer Candoque"
+],
+"suplentes": [
+"Leonardo Pais",
+"Diogo Mendes",
+"Rui Carreira",
+"Francisco Almeida",
+"Martim Osório"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-co-montijo-2.html"
+},
+{
+"j": 3,
+"data": "2026-10-18",
+"casa": "CPI",
+"fora": "CIN",
+"golos": [
+3,
+2
+],
+"campo": "Estádio Municipal José Martins Vieira, Cova da Piedade",
+"arbitro": "Vasco Mira (Barreiro)",
+"treinadores": [
+"Henrique Silva",
+"Alfredo Lopes"
+],
+"marcadores": [
+{
+"eq": "CPI",
+"nome": "Vasco Ramalho",
+"min": "28"
+},
+{
+"eq": "CPI",
+"nome": "João Marouca",
+"min": "30"
+},
+{
+"eq": "CPI",
+"nome": "Luís Leal",
+"min": "64"
+},
+{
+"eq": "CIN",
+"nome": "Arthur Medeiros",
+"min": "71"
+},
+{
+"eq": "CIN",
+"nome": "Arthur Medeiros",
+"min": "80"
+}
+],
+"vermelhos": [],
+"onzes": {
+"CPI": {
+"titulares": [
+"João Cardoso",
+"França",
+"Tiago Feiteira",
+"Vasco Ramalho",
+"Hugo Sousa",
+"João Marouca",
+"Luís Leal",
+"Afonso Correia",
+"Simão Nunes",
+"Pedro Francisco",
+"Ricardo Fernandes"
+],
+"suplentes": [
+"Xavier Duarte",
+"Duarte Ramos",
+"Luís Oliveira",
+"Flávio Moniz",
+"Lourenço Sousa"
+]
+},
+"CIN": {
+"titulares": [
+"Thierry Costa",
+"Guilherme Santos",
+"Pedro Rodrigues",
+"André Nunes",
+"Rúben Santos",
+"Guilherme Nobre",
+"Tiago Mascarenhas",
+"Tomás Massacote",
+"Leonardo Paulino",
+"Bernardo Evaristo",
+"Martim Seca"
+],
+"suplentes": [
+"Joel Gomes",
+"João Alves",
+"Arthur Medeiros",
+"Bruno Costa"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-c-piedade-3-com.html"
+},
+{
+"j": 3,
+"data": "2026-10-18",
+"casa": "LAG",
+"fora": "AMO",
+"golos": [
+0,
+5
+],
+"campo": "Campo do Olival, Águas de Moura",
+"arbitro": "Diogo Rufo (Évora)",
+"treinadores": [
+"Hugo Mira",
+"Jason Fortes"
+],
+"marcadores": [
+{
+"eq": "AMO",
+"nome": "Afonso Alves",
+"min": "15"
+},
+{
+"eq": "AMO",
+"nome": "Diogo Baldé",
+"min": "19"
+},
+{
+"eq": "AMO",
+"nome": "Afonso Alves",
+"min": "29"
+},
+{
+"eq": "AMO",
+"nome": "Martim Horta",
+"min": "51"
+},
+{
+"eq": "AMO",
+"nome": "Riaan Araújo",
+"min": "82"
+}
+],
+"vermelhos": [],
+"onzes": {
+"LAG": {
+"titulares": [
+"Diogo Batista",
+"Samuel Dias",
+"Francisco Nunes",
+"André Soares",
+"Rafael Pais",
+"Bruno Cipriano",
+"Diogo Nascimento",
+"Luís Kiame",
+"Fabrício Izzo",
+"Rodrigo Paulino",
+"Martim Rocha"
+],
+"suplentes": [
+"Henrique Clemente",
+"Rodrigo Fero",
+"Teotónio Costa",
+"Diogo Varela",
+"Diogo Nunes"
+]
+},
+"AMO": {
+"titulares": [
+"Rodrigo Salvador",
+"Rafael Coelho",
+"André Canteiro",
+"Vicente Bronze",
+"Nelson Fernandes",
+"Enzo Gomes",
+"Rui Cruz",
+"Diogo Baldé",
+"Martim Horta",
+"Afonso Alves",
+"Tiago Hub"
+],
+"suplentes": [
+"Riaan Araújo",
+"Júlio Lopes",
+"Afonso Henriques",
+"Jailson Sané",
+"Elton Bessunha"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-lagamecas-0-amora.html"
+},
+{
+"j": 3,
+"data": "2026-10-18",
+"casa": "MOI",
+"fora": "BAR",
+"golos": [
+1,
+3
+],
+"campo": "Juncal Desportos, Moita",
+"arbitro": "Gonçalo Veríssimo (Setúbal)",
+"treinadores": [
+"Hugo Ferreira",
+"Jorge Prazeres"
+],
+"marcadores": [
+{
+"eq": "BAR",
+"nome": "João Bandeira",
+"min": "21",
+"tipo": "gp"
+},
+{
+"eq": "BAR",
+"nome": "Pedro José",
+"min": "26"
+},
+{
+"eq": "MOI",
+"nome": "Martim Cardoso",
+"min": "53",
+"tipo": "gp"
+},
+{
+"eq": "BAR",
+"nome": "João Bandeira",
+"min": "69",
+"tipo": "gp"
+}
+],
+"vermelhos": [],
+"onzes": {
+"MOI": {
+"titulares": [
+"Tomás Lopes",
+"Paulo Arsénio",
+"Ruan Souza",
+"José Custódio",
+"João Custódio",
+"Leonardo Leiro",
+"Pedro Oliveira",
+"Miguel Matoso",
+"Pedro Cruz",
+"Cajó",
+"Martim Cardoso"
+],
+"suplentes": [
+"Felipe Amaral",
+"Rafael Delgado",
+"João Gomes",
+"David Silva",
+"Rodrigo Nascimento"
+]
+},
+"BAR": {
+"titulares": [
+"Diogo Almeida",
+"Iero Seidi",
+"Matheus Prado",
+"Pedro José",
+"Ezio Pinto",
+"Tiago Nunes",
+"Ricardo Canário",
+"Tomás Gutierres",
+"João Bandeira",
+"Danilson Veiga",
+"João Ratinho"
+],
+"suplentes": [
+"Calilo Cissé",
+"Wender Mafra",
+"Marcelino Sá",
+"Miguel Hernandez",
+"Ayrton Lima"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-moitense1.html"
+},
+{
+"j": 3,
+"data": "2026-10-18",
+"casa": "PES",
+"fora": "SES",
+"golos": [
+1,
+0
+],
+"campo": "Campo dos Pescadores, Costa de Caparica",
+"arbitro": "André Dias (Setúbal)",
+"treinadores": [
+"Nuno Ferreira",
+"Duarte Jorge"
+],
+"marcadores": [
+{
+"eq": "PES",
+"nome": "Afonso Récio",
+"min": "10"
+}
+],
+"vermelhos": [
+{
+"eq": "PES",
+"nome": "João Picoto",
+"min": "81"
+},
+{
+"eq": "PES",
+"nome": "Heta",
+"min": "90+4"
+}
+],
+"onzes": {
+"PES": {
+"titulares": [
+"Rúben Cruz",
+"Gonçalo Jorge",
+"João Picoto",
+"Miguel Barbosa",
+"Heta",
+"Afonso Récio",
+"Leo Chão",
+"Gonçalo Monteiro",
+"Jorge Matias",
+"Gonçalo Dias",
+"Bruninho"
+],
+"suplentes": [
+"Guilherme Soças",
+"Gildo Sambú",
+"Gonçalo Cardoso",
+"João Santos",
+"Tomás Silva"
+]
+},
+"SES": {
+"titulares": [
+"Gonçalo Costa",
+"David Dias",
+"Nelson Cruz",
+"João Carmo",
+"João Pereira",
+"João Louro",
+"Bernardo Soares",
+"André Gomes",
+"Francisco Sénica",
+"Marco Lopes",
+"Pedro Teixeira"
+],
+"suplentes": [
+"Lourenço Aires",
+"Eric Silva",
+"Rodrigo Pronto",
+"Hugo Caeiro",
+"Diogo Antunes"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-pescadores-1_0961170482.html"
+},
+{
+"j": 3,
+"data": "2026-10-17",
+"casa": "VGA",
+"fora": "GRA",
+"golos": [
+1,
+2
+],
+"campo": "Estádio Municipal, Sines",
+"arbitro": "Tomás Pissarra (Barreiro)",
+"treinadores": [
+"Paulo Silva",
+"Nuno Pinto"
+],
+"marcadores": [
+{
+"eq": "VGA",
+"nome": "António Ribeiro",
+"min": "52"
+},
+{
+"eq": "GRA",
+"nome": "Fernando Pira",
+"min": "66"
+},
+{
+"eq": "GRA",
+"nome": "Fernando Pira",
+"min": "82"
+}
+],
+"vermelhos": [],
+"onzes": {
+"VGA": {
+"titulares": [
+"Cedric Lopes",
+"Daniel Santos",
+"Afonso Raposo",
+"João Oliveira",
+"Filipe Ribeiro",
+"Sandro Conceição",
+"Valdir Silva",
+"Edi Silva",
+"António Ribeiro",
+"Modou Samb",
+"André Trindade"
+],
+"suplentes": [
+"Alexandro Gomes",
+"Jefri Soares",
+"João Viegas"
+]
+},
+"GRA": {
+"titulares": [
+"Alisson Silva",
+"Tomás Jesus",
+"Alexandre Gonçalves",
+"Fernando Pira",
+"Júnior",
+"Afonso Costa",
+"Miguel Kiame",
+"Martim Casimiro",
+"Alexandre Batista",
+"Gonçalo Batista",
+"Ricky"
+],
+"suplentes": [
+"Simão Sardinha",
+"Flávio Amaro",
+"Rodrigo Mira",
+"Bernardo Duarte"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-v-gama-1.html"
+},
+{
+"j": 4,
+"data": "2026-10-25",
+"casa": "AMO",
+"fora": "CHA",
+"golos": [
+2,
+2
+],
+"campo": "Parque do Serrado, Amora",
+"arbitro": "Lucas Feijão (Barreiro)",
+"treinadores": [
+"Jason Fortes",
+"Ricardo Aires"
+],
+"marcadores": [
+{
+"eq": "CHA",
+"nome": "Mário Escruleasa",
+"min": "80"
+},
+{
+"eq": "AMO",
+"nome": "Riaan Araújo",
+"min": "82"
+},
+{
+"eq": "CHA",
+"nome": "Guilherme Sampaio",
+"min": "90+1"
+},
+{
+"eq": "AMO",
+"nome": "Elton Bessunha",
+"min": "90+3"
+}
+],
+"vermelhos": [
+{
+"eq": "CHA",
+"nome": "Tiago Mendes",
+"min": "73"
+}
+],
+"onzes": {
+"AMO": {
+"titulares": [
+"João Gonçalves",
+"Guilherme Pinheiro",
+"Vicente Bronze",
+"Tiago Hub",
+"André Canteiro",
+"Nelson Fernandes",
+"Enzo Gomes",
+"Rui Cruz",
+"Diogo Baldé",
+"Martim Horta",
+"Júlio Lopes"
+],
+"suplentes": [
+"Rafael Coelho",
+"Fábio Pina",
+"Afonso Henriques",
+"Elton Bessunha",
+"Riaan Araújo"
+]
+},
+"CHA": {
+"titulares": [
+"Afonso Teixeira",
+"Tiago Mendes",
+"Gustavo Naia",
+"Diogo Oliveira",
+"Duarte Raposo",
+"Rodrigo António",
+"David Fortuna",
+"Bruno Pinheiro",
+"Diogo Ferreira",
+"David Barroso",
+"Hugo Letras"
+],
+"suplentes": [
+"Afonso Longa",
+"Diogo Lopes",
+"Guilherme Sampaio",
+"Pedro Lopes",
+"Mário Escruleasa"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-amora-b-2-charneca.html"
+},
+{
+"j": 4,
+"data": "2026-10-25",
+"casa": "BAR",
+"fora": "CPI",
+"golos": [
+2,
+0
+],
+"campo": "Campo da Verderena, Barreiro",
+"arbitro": "Leandro Ribeiro (Almada / Seixal)",
+"treinadores": [
+"Jorge Prazeres",
+"Henrique Silva"
+],
+"marcadores": [
+{
+"eq": "BAR",
+"nome": "João Bandeira",
+"min": "86"
+},
+{
+"eq": "BAR",
+"nome": "Ayrton Lima",
+"min": "90+7"
+}
+],
+"vermelhos": [
+{
+"eq": "CPI",
+"nome": "Simão Nunes",
+"min": "68"
+}
+],
+"onzes": {
+"BAR": {
+"titulares": [
+"Diogo Almeida",
+"Calilo Cissé",
+"Matheus Prado",
+"Guilherme Candeias",
+"Ezio Pinto",
+"Marcelino Sá",
+"Pedro José",
+"Danilson Veiga",
+"Wender Mafra",
+"Ricardo Canário",
+"João Ratinho"
+],
+"suplentes": [
+"João Bandeira",
+"Iero Seidi",
+"Ayrton Lima",
+"Alexandre Barros"
+]
+},
+"CPI": {
+"titulares": [
+"João Cardoso",
+"França",
+"Tiago Feiteira",
+"Vasco Ramalho",
+"Hugo Sousa",
+"João Marouca",
+"Luís Leal",
+"Afonso Correia",
+"Simão Nunes",
+"Pedro Francisco",
+"Ricardo Fernandes"
+],
+"suplentes": [
+"Guilherme Correia",
+"Gonçalo Castela",
+"Luís Oliveira",
+"Gonçalo Pinto",
+"Daniel Carvalha"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-barreirense-2-c.html"
+},
+{
+"j": 4,
+"data": "2026-10-25",
+"casa": "CIN",
+"fora": "LAG",
+"golos": [
+3,
+1
+],
+"campo": "Campo da Bela Vista, Setúbal",
+"arbitro": "André Dias (Setúbal)",
+"treinadores": [
+"Alfredo Lopes",
+"Hugo Mira"
+],
+"marcadores": [
+{
+"eq": "CIN",
+"nome": "Tomás Massacote",
+"min": "27"
+},
+{
+"eq": "CIN",
+"nome": "Tomás Massacote",
+"min": "31"
+},
+{
+"eq": "LAG",
+"nome": "André Soares",
+"min": "58"
+},
+{
+"eq": "CIN",
+"nome": "Tomás Massacote",
+"min": "62"
+}
+],
+"vermelhos": [
+{
+"eq": "LAG",
+"nome": "Juan Izzo",
+"min": "85"
+}
+],
+"onzes": {
+"CIN": {
+"titulares": [
+"Thierry Costa",
+"Guilherme Santos",
+"Pedro Rodrigues",
+"Bernardo Evaristo",
+"Guilherme Nobre",
+"André Nunes",
+"Rúben Santos",
+"Joel Gomes",
+"Leonardo Paulino",
+"Martim Seca",
+"Tomás Massacote"
+],
+"suplentes": [
+"João Alves",
+"Arthur Medeiros",
+"Bruno Costa",
+"Afonso Mendes"
+]
+},
+"LAG": {
+"titulares": [
+"Diogo Batista",
+"Samuel Dias",
+"Rodrigo Fero",
+"Francisco Nunes",
+"Santiago Dias",
+"André Soares",
+"Bruno Cipriano",
+"Diogo Nascimento",
+"Juan Izzo",
+"Fabrício Izzo",
+"Rodrigo Paulino"
+],
+"suplentes": [
+"Teotónio Costa",
+"Júlio Santos",
+"Rafael Pais",
+"Diogo Varela",
+"Luís Kiame"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-comercio-industria.html"
+},
+{
+"j": 4,
+"data": "2026-10-25",
+"casa": "GRA",
+"fora": "CMO",
+"golos": [
+1,
+2
+],
+"campo": "Estádio Municipal, Grândola",
+"arbitro": "Pedro Contumélias (Setúbal)",
+"treinadores": [
+"Nuno Pinto",
+"Fábio Rego"
+],
+"marcadores": [
+{
+"eq": "GRA",
+"nome": "Afonso Costa",
+"min": "16"
+},
+{
+"eq": "CMO",
+"nome": "Miguel Loureiro",
+"min": "19"
+},
+{
+"eq": "CMO",
+"nome": "Santiago Furtado",
+"min": "33"
+}
+],
+"vermelhos": [
+{
+"eq": "GRA",
+"nome": "Alexandre Gonçalves",
+"min": "33"
+}
+],
+"onzes": {
+"GRA": {
+"titulares": [
+"Alisson Silva",
+"Tomás Jesus",
+"Alexandre Gonçalves",
+"Fernando Pira",
+"Júnior",
+"Afonso Costa",
+"Miguel Kiame",
+"Simão Sardinha",
+"Martim Casimiro",
+"Alexandre Batista",
+"Ricky"
+],
+"suplentes": [
+"Telmo Tavares",
+"Rafael Cândido",
+"Flávio Amaro",
+"André Moreno"
+]
+},
+"CMO": {
+"titulares": [
+"Simão Cavaco",
+"Miguel Pinéu",
+"Fábio Marinheiro",
+"Gabriel Piçarra",
+"Santiago Furtado",
+"Gui Oliveira",
+"Miguel Loureiro",
+"João Moura",
+"Luís Elói",
+"André Caeiro",
+"Tiago Miguel"
+],
+"suplentes": [
+"Alessio Omrani",
+"Duarte Ferreira",
+"Jorge Ramos",
+"Tomás Barbeiro",
+"André Araújo"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-grandolense-1-co.html"
+},
+{
+"j": 4,
+"data": "2026-10-25",
+"casa": "PAL",
+"fora": "ALF",
+"golos": [
+2,
+3
+],
+"campo": "Campo Cornélio Palma, Palmela",
+"arbitro": "André Narciso (Setúbal)",
+"treinadores": [
+"Luís Conceição",
+"Edu Machado"
+],
+"marcadores": [
+{
+"eq": "ALF",
+"nome": "Micael Pereira",
+"min": "5"
+},
+{
+"eq": "PAL",
+"nome": "William Fambé",
+"min": "17"
+},
+{
+"eq": "ALF",
+"nome": "Diogo Galvão",
+"min": "24"
+},
+{
+"eq": "ALF",
+"nome": "Henrique Ezequiel",
+"min": "57"
+},
+{
+"eq": "PAL",
+"nome": "Rodrigo Vinagre",
+"min": "84"
+}
+],
+"vermelhos": [
+{
+"eq": "ALF",
+"nome": "Micael Pereira",
+"min": "90+3"
+}
+],
+"onzes": {
+"PAL": {
+"titulares": [
+"José Marinheiro",
+"Rodrigo Vinagre",
+"Rafael Pascoal",
+"Gonçalo Teixeira",
+"Afonso Machado",
+"Duarte Rolo",
+"Rafael Alfredo",
+"William Fambé",
+"Diogo Mendes",
+"Helmut Ari",
+"Leonardo Pais"
+],
+"suplentes": [
+"Diogo Vilela",
+"Beymer Candoque",
+"Francisco Almeida",
+"Rui Carreira"
+]
+},
+"ALF": {
+"titulares": [
+"Rafael Farinha",
+"Gabriel Henriques",
+"Henrique Ezequiel",
+"Paulo Mendes",
+"Alex Correia",
+"Iuri Gonçalves",
+"Micael Pereira",
+"João Capítulo",
+"Hernâni Aguiar",
+"Diogo Galvão",
+"Manuel Ezequiel"
+],
+"suplentes": [
+"Henrique Rosa",
+"Miguel Gatinho",
+"Mário Abreu",
+"Rodrigo Duarte",
+"Tiago Duarte"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-palmelense-2.html"
+},
+{
+"j": 4,
+"data": "2026-10-25",
+"casa": "SEI",
+"fora": "PES",
+"golos": [
+1,
+4
+],
+"campo": "Estádio Municipal do Bravo, Seixal",
+"arbitro": "Rodrigo Esteves (Almada / Seixal)",
+"treinadores": [
+"Tiago Correia",
+"Nuno Ferreira"
+],
+"marcadores": [
+{
+"eq": "PES",
+"nome": "Ronivaldo Ferreira",
+"min": "22",
+"tipo": "ag"
+},
+{
+"eq": "PES",
+"nome": "Miguel Barbosa",
+"min": "30"
+},
+{
+"eq": "PES",
+"nome": "Gonçalo Dias",
+"min": "44"
+},
+{
+"eq": "SEI",
+"nome": "Rui Correia",
+"min": "57"
+},
+{
+"eq": "PES",
+"nome": "Leo Chão",
+"min": "87",
+"tipo": "gp"
+}
+],
+"vermelhos": [],
+"onzes": {
+"SEI": {
+"titulares": [
+"Tiago Jota",
+"Tomás Constantino",
+"Rui Correia",
+"Ronivaldo Ferreira",
+"Leonildo Ceita",
+"Francisco Regala",
+"Pedro Costa",
+"Lucas Augusto",
+"Bambo",
+"Cristiano Quaresma",
+"Ivan Reis"
+],
+"suplentes": [
+"Gonçalo Martins",
+"Marcin Adamik",
+"Fábio Freitas",
+"Nilson Martins"
+]
+},
+"PES": {
+"titulares": [
+"Rúben Cruz",
+"Gonçalo Jorge",
+"Guilherme Soças",
+"Miguel Barbosa",
+"João Santos",
+"Afonso Récio",
+"Gonçalo Monteiro",
+"Leo Chão",
+"Gonçalo Esteves",
+"Gonçalo Dias",
+"Bruninho"
+],
+"suplentes": [
+"Gonçalo Cardoso",
+"Gildo Sambú",
+"Jorge Matias",
+"Edmilson Baldé",
+"André Leça"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-seixal-1.html"
+},
+{
+"j": 4,
+"data": "2026-10-25",
+"casa": "SES",
+"fora": "MOI",
+"golos": [
+4,
+0
+],
+"campo": "Estádio Vila Amália, Sesimbra",
+"arbitro": "André Pessoa (Setúbal)",
+"treinadores": [
+"Duarte Jorge",
+"Hugo Ferreira"
+],
+"marcadores": [
+{
+"eq": "SES",
+"nome": "João Carmo",
+"min": "27"
+},
+{
+"eq": "SES",
+"nome": "Pedro Teixeira",
+"min": "31"
+},
+{
+"eq": "SES",
+"nome": "Pedro Teixeira",
+"min": "68"
+},
+{
+"eq": "SES",
+"nome": "Miguel Junqueira",
+"min": "90+3"
+}
+],
+"vermelhos": [
+{
+"eq": "MOI",
+"nome": "Ruan Ribeiro",
+"min": "51"
+}
+],
+"onzes": {
+"SES": {
+"titulares": [
+"Gonçalo Costa",
+"David Dias",
+"Lourenço Aires",
+"Diogo Antunes",
+"Eric Silva",
+"João Carmo",
+"Marco Lopes",
+"João Louro",
+"Francisco Sénica",
+"Rodrigo Pronto",
+"Miguel Junqueira"
+],
+"suplentes": [
+"Bernardo Soares",
+"Hugo Caeiro",
+"João Pereira",
+"Nelson Cruz",
+"Pedro Teixeira"
+]
+},
+"MOI": {
+"titulares": [
+"João Crespo",
+"Paulo Arsénio",
+"João Gomes",
+"Ruan Ribeiro",
+"Leonardo Leiro",
+"Heleno Augusto",
+"Pedro Oliveira",
+"João Custódio",
+"Felipe Amaral",
+"José Custódio",
+"Cajó"
+],
+"suplentes": [
+"Rodrigo Nascimento",
+"David Silva",
+"Miguel Matoso",
+"Rafael Delgado",
+"Diogo Maria"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-sesimbra-4.html"
+},
+{
+"j": 4,
+"data": "2026-10-25",
+"casa": "USA",
+"fora": "VGA",
+"golos": [
+1,
+2
+],
+"campo": "Campo Miróbriga, Santiago do Cacém",
+"arbitro": "Vasco Mira (Barreiro)",
+"treinadores": [
+"Carlos Ferreira",
+"Paulo Silva"
+],
+"marcadores": [
+{
+"eq": "VGA",
+"nome": "Daniel Santos",
+"min": "62"
+},
+{
+"eq": "VGA",
+"nome": "Modou Samb",
+"min": "90+2"
+},
+{
+"eq": "USA",
+"nome": "Luís Andrade",
+"min": "90+7"
+}
+],
+"vermelhos": [],
+"onzes": {
+"USA": {
+"titulares": [
+"João Correia",
+"Vavá",
+"Rúben Cabral",
+"Rhuan Terra",
+"Tiago Farinha",
+"Luís Andrade",
+"Shélcio Balbúrdio",
+"Fábio Dieb",
+"Simão Silva",
+"Edmilson Gomes",
+"Epifânio Cá"
+],
+"suplentes": [
+"Samba Landim",
+"Manuel Godinho"
+]
+},
+"VGA": {
+"titulares": [
+"Cedric Lopes",
+"Daniel Santos",
+"Afonso Raposo",
+"João Oliveira",
+"Filipe Ribeiro",
+"Sandro Conceição",
+"Modou Samb",
+"Edi Silva",
+"André Trindade",
+"Valdir Silva",
+"António Ribeiro"
+],
+"suplentes": [
+"Alexandro Gomes",
+"Jefri Soares",
+"João Viegas",
+"Marcelo Ressurreição"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/10/1-divisao-af-setubal-u-santiago-1-v.html"
+},
+{
+"j": 5,
+"data": "2026-11-01",
+"casa": "ALF",
+"fora": "GRA",
+"golos": [
+0,
+1
+],
+"campo": "Complexo Desportivo, Alfarim",
+"arbitro": "Pedro Cardador (Pinhal Novo)",
+"treinadores": [
+"Edu Machado",
+"Nuno Pinto"
+],
+"marcadores": [
+{
+"eq": "GRA",
+"nome": "Martim Casimiro",
+"min": "10"
+}
+],
+"vermelhos": [],
+"onzes": {
+"ALF": {
+"titulares": [
+"Rafael Farinha",
+"Gabriel Henriques",
+"Hernâni Aguiar",
+"Paulo Mendes",
+"Henrique Ezequiel",
+"Diogo Galvão",
+"Iuri Gonçalves",
+"Henrique Rosa",
+"Alex Correia",
+"Miguel Gatinho",
+"Manuel Ezequiel"
+],
+"suplentes": [
+"Tiago Duarte",
+"Rodrigo Duarte",
+"Tiago Silva",
+"Alexandre Parada"
+]
+},
+"GRA": {
+"titulares": [
+"Ricardo Gonçalves",
+"Tomás Jesus",
+"Fernando Pira",
+"Júnior",
+"Afonso Costa",
+"Telmo Tavares",
+"Simão Sardinha",
+"Martim Casimiro",
+"Alexandre Batista",
+"Gonçalo Batista",
+"Ricky"
+],
+"suplentes": [
+"Miguel Kiame",
+"Rodrigo Mira",
+"Rafael Cândido",
+"Flávio Amaro"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-alfarim-0.html"
+},
+{
+"j": 5,
+"data": "2026-11-01",
+"casa": "CHA",
+"fora": "CIN",
+"golos": [
+3,
+1
+],
+"campo": "Campo do Cassapo, Charneca de Caparica",
+"arbitro": "Tiago Baptista (Almada / Seixal)",
+"treinadores": [
+"Ricardo Aires",
+"Alfredo Lopes"
+],
+"marcadores": [
+{
+"eq": "CHA",
+"nome": "Hugo Letras",
+"min": "38"
+},
+{
+"eq": "CHA",
+"nome": "Afonso Longa",
+"min": "51"
+},
+{
+"eq": "CHA",
+"nome": "Hugo Letras",
+"min": "57"
+},
+{
+"eq": "CIN",
+"nome": "Tomás Massacote",
+"min": "76",
+"tipo": "gp"
+}
+],
+"vermelhos": [],
+"onzes": {
+"CHA": {
+"titulares": [
+"Afonso Teixeira",
+"Diogo Camões",
+"Alexandre Silva",
+"Afonso Longa",
+"Guilherme Sampaio",
+"Gustavo Naia",
+"Duarte Raposo",
+"Rodrigo António",
+"Bruno Pinheiro",
+"David Barroso",
+"Diogo Oliveira"
+],
+"suplentes": [
+"Izaque Ruas",
+"Diogo Ferreira",
+"David Fortuna",
+"Leandro Lopes",
+"Hugo Letras"
+]
+},
+"CIN": {
+"titulares": [
+"Thierry Costa",
+"Guilherme Santos",
+"Pedro Rodrigues",
+"Bernardo Evaristo",
+"Guilherme Nobre",
+"André Nunes",
+"Bruno Costa",
+"Joel Gomes",
+"Leonardo Paulino",
+"Martim Seca",
+"Tomás Massacote"
+],
+"suplentes": [
+"Arthur Medeiros",
+"João Alves",
+"Tiago Silva",
+"Afonso Mendes",
+"Eric António"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-charneca-3-com.html"
+},
+{
+"j": 5,
+"data": "2026-11-01",
+"casa": "CMO",
+"fora": "USA",
+"golos": [
+3,
+0
+],
+"campo": "Campo da Liberdade, Montijo",
+"arbitro": "João Marques (Almada / Seixal)",
+"treinadores": [
+"Fábio Rego",
+null
+],
+"marcadores": [
+{
+"eq": "CMO",
+"nome": "João Moura",
+"min": "6"
+},
+{
+"eq": "CMO",
+"nome": "João Moura",
+"min": "35"
+},
+{
+"eq": "CMO",
+"nome": "Omar Alani",
+"min": "90+4"
+}
+],
+"vermelhos": [],
+"onzes": {
+"CMO": {
+"titulares": [
+"Simão Cavaco",
+"Miguel Pinéu",
+"Fábio Marinheiro",
+"Gabriel Piçarra",
+"Santiago Furtado",
+"Gui Oliveira",
+"Miguel Loureiro",
+"João Moura",
+"Luís Elói",
+"André Caeiro",
+"Tiago Miguel"
+],
+"suplentes": [
+"Omar Alani",
+"Pedro Rodrigues",
+"Jorge Ramos",
+"Duarte Ferreira"
+]
+},
+"USA": {
+"titulares": [
+"Afonso Sérgio",
+"Tiago Brito",
+"Simão Silva",
+"Fábio Dieb",
+"Henrique Sequeira",
+"Rhuan Terra",
+"Tiago Farinha",
+"Samba Landim",
+"Diogo Rodrigues",
+"Rúben Cabral",
+"Luís Andrade"
+],
+"suplentes": [
+"Vavá",
+"Shélcio Balbúrdio",
+"Manuel Godinho",
+"Epifânio Cá",
+"David Cabral"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-co-montijo-3-u.html"
+},
+{
+"j": 5,
+"data": "2026-11-01",
+"casa": "CPI",
+"fora": "SES",
+"golos": [
+2,
+1
+],
+"campo": "Estádio Municipal José Martins Vieira, Cova da Piedade",
+"arbitro": "Henrique Carvalho (Almada / Seixal)",
+"treinadores": [
+"Henrique Silva",
+"Duarte Jorge"
+],
+"marcadores": [
+{
+"eq": "CPI",
+"nome": "Lourenço Sousa",
+"min": "26"
+},
+{
+"eq": "SES",
+"nome": "Francisco Sénica",
+"min": "69"
+},
+{
+"eq": "CPI",
+"nome": "Ricardo Fernandes",
+"min": "84"
+}
+],
+"vermelhos": [
+{
+"eq": "SES",
+"nome": "Francisco Sénica",
+"min": "69"
+}
+],
+"onzes": {
+"CPI": {
+"titulares": [
+"João Cardoso",
+"Gonçalo Castela",
+"França",
+"Tiago Feiteira",
+"Hugo Sousa",
+"João Marouca",
+"Daniel Carvalha",
+"Lourenço Sousa",
+"Guilherme Correia",
+"Pedro Francisco",
+"Ricardo Fernandes"
+],
+"suplentes": [
+"Gui Tavares",
+"Luís Oliveira",
+"Luís Leal",
+"Afonso Correia",
+"Vasco Ramalho"
+]
+},
+"SES": {
+"titulares": [
+"Gonçalo Costa",
+"David Dias",
+"Lourenço Aires",
+"Diogo Antunes",
+"Rodrigo Pronto",
+"Pedro Teixeira",
+"João Carmo",
+"Eric Silva",
+"João Louro",
+"Marco Lopes",
+"Francisco Sénica"
+],
+"suplentes": [
+"André Gomes",
+"Miguel Junqueira",
+"Bernardo Soares",
+"João Pereira"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-c-piedade-2.html"
+},
+{
+"j": 5,
+"data": "2026-11-01",
+"casa": "LAG",
+"fora": "BAR",
+"golos": [
+0,
+2
+],
+"campo": "Campo Adelino Cais Esteves, Lagameças",
+"arbitro": "Guilherme Pinto (Almada / Seixal)",
+"treinadores": [
+"Hugo Mira",
+"Jorge Prazeres"
+],
+"marcadores": [
+{
+"eq": "BAR",
+"nome": "João Bandeira",
+"min": "47"
+},
+{
+"eq": "BAR",
+"nome": "Wender Mafra",
+"min": "70"
+}
+],
+"vermelhos": [],
+"onzes": {
+"LAG": {
+"titulares": [
+"Diogo Batista",
+"Samuel Dias",
+"Rodrigo Fero",
+"Júlio Santos",
+"Hugo Pereira",
+"Henrique Clemente",
+"Bruno Cipriano",
+"Diogo Nascimento",
+"Luís Kiame",
+"Fabrício Izzo",
+"Rodrigo Paulino"
+],
+"suplentes": [
+"André Soares",
+"Teotónio Costa",
+"Diogo Varela"
+]
+},
+"BAR": {
+"titulares": [
+"Diogo Almeida",
+"Calilo Cissé",
+"Matheus Carvalho",
+"Marcelino Sá",
+"Miguel Hernandez",
+"Danilson Veiga",
+"Wender Mafra",
+"Ezio Pinto",
+"João Ratinho",
+"Pedro José",
+"Ricardo Canário"
+],
+"suplentes": [
+"João Bandeira",
+"Tomás Gutierres",
+"Alexandre Barros",
+"Salvador Martins"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-lagamecas-0.html"
+},
+{
+"j": 5,
+"data": "2026-11-01",
+"casa": "PES",
+"fora": "MOI",
+"golos": [
+2,
+1
+],
+"campo": "Campo dos Pescadores, Costa de Caparica",
+"arbitro": "Tomás Pissarra (Barreiro)",
+"treinadores": [
+"Nuno Ferreira",
+"Hugo Ferreira"
+],
+"marcadores": [
+{
+"eq": "PES",
+"nome": "Bruninho",
+"min": "8",
+"tipo": "gp"
+},
+{
+"eq": "PES",
+"nome": "Leo Chão",
+"min": "32"
+},
+{
+"eq": "MOI",
+"nome": "Rodrigo Nascimento",
+"min": "43"
+}
+],
+"vermelhos": [
+{
+"eq": "MOI",
+"nome": "Paulo Arsénio",
+"min": "62"
+}
+],
+"onzes": {
+"PES": {
+"titulares": [
+"Rúben Cruz",
+"Gonçalo Jorge",
+"Guilherme Soças",
+"Miguel Barbosa",
+"Afonso Récio",
+"João Santos",
+"Leo Chão",
+"Gonçalo Dias",
+"Gonçalo Esteves",
+"Gonçalo Monteiro",
+"Gildo Sambú"
+],
+"suplentes": [
+"Heta",
+"Jorge Matias",
+"Gonçalo Cardoso",
+"Ricardo Marques",
+"Bruninho"
+]
+},
+"MOI": {
+"titulares": [
+"João Crespo",
+"Paulo Arsénio",
+"João Gomes",
+"Leonardo Leiro",
+"Pedro Oliveira",
+"João Custódio",
+"Felipe Amaral",
+"José Custódio",
+"Rodrigo Nascimento",
+"Cajó",
+"Rafael Bastos"
+],
+"suplentes": [
+"Guilherme Silva",
+"Miguel Ferreira",
+"Miguel Matoso",
+"Heleno Augusto",
+"Rafael Delgado"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-pescadores-2.html"
+},
+{
+"j": 5,
+"data": "2026-11-01",
+"casa": "SEI",
+"fora": "PAL",
+"golos": [
+2,
+5
+],
+"campo": "Estádio Municipal do Bravo, Seixal",
+"arbitro": "Pedro Contumélias (Setúbal)",
+"treinadores": [
+"Tiago Correia",
+"Luís Conceição"
+],
+"marcadores": [
+{
+"eq": "SEI",
+"nome": "Lucas Augusto",
+"min": "21"
+},
+{
+"eq": "SEI",
+"nome": "Cristiano Quaresma",
+"min": "29"
+},
+{
+"eq": "PAL",
+"nome": "William Fambé",
+"min": "37"
+},
+{
+"eq": "PAL",
+"nome": "Diogo Mendes",
+"min": "59"
+},
+{
+"eq": "PAL",
+"nome": "William Fambé",
+"min": "61"
+},
+{
+"eq": "PAL",
+"nome": "William Fambé",
+"min": "65"
+},
+{
+"eq": "PAL",
+"nome": "Martim Osório",
+"min": "87"
+}
+],
+"vermelhos": [],
+"onzes": {
+"SEI": {
+"titulares": [
+"Tiago Jota",
+"Leonildo Ceita",
+"Rui Correia",
+"Ronivaldo Ferreira",
+"Tomás Constantino",
+"Nilson Martins",
+"Cristiano Quaresma",
+"Lucas Augusto",
+"Gonçalo Martins",
+"Zack Lejeune",
+"Francisco Regala"
+],
+"suplentes": [
+"Ivan Reis",
+"Pedro Costa",
+"Rui Silva",
+"Rodrigo Vicente"
+]
+},
+"PAL": {
+"titulares": [
+"José Marinheiro",
+"Rodrigo Vinagre",
+"Rafael Pascoal",
+"Miguel Manhita",
+"Afonso Machado",
+"Duarte Rolo",
+"Rafael Alfredo",
+"Diogo Mendes",
+"William Fambé",
+"António Pereira",
+"Leonardo Pais"
+],
+"suplentes": [
+"Martim Osório",
+"Beymer Candoque",
+"Helmut Ari",
+"João Jerónimo",
+"Diogo Vilela"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-seixal-2.html"
+},
+{
+"j": 5,
+"data": "2026-11-01",
+"casa": "VGA",
+"fora": "AMO",
+"golos": [
+2,
+0
+],
+"campo": "Estádio Municipal, Sines",
+"arbitro": "Tiago Bolegas (Setúbal)",
+"treinadores": [
+"Paulo Silva",
+"Jason Fortes"
+],
+"marcadores": [
+{
+"eq": "VGA",
+"nome": "Jefri Soares",
+"min": "9"
+},
+{
+"eq": "VGA",
+"nome": "António Ribeiro",
+"min": "67"
+}
+],
+"vermelhos": [
+{
+"eq": "AMO",
+"nome": "Enzo Gomes",
+"min": "43"
+}
+],
+"onzes": {
+"VGA": {
+"titulares": [
+"Cedric Lopes",
+"Daniel Santos",
+"Filipe Ribeiro",
+"Sandro Conceição",
+"Modou Samb",
+"Edi Silva",
+"André Trindade",
+"Valdir Silva",
+"Alexandro Gomes",
+"Jefri Soares",
+"António Ribeiro"
+],
+"suplentes": [
+"João Oliveira",
+"Vasco Fernandes",
+"Afonso Raposo",
+"Marcelo Ressurreição",
+"Ali Echhabi"
+]
+},
+"AMO": {
+"titulares": [
+"João Gonçalves",
+"Rafael Coelho",
+"Vicente Bronze",
+"Tiago Hub",
+"Afonso Mouta",
+"Nelson Fernandes",
+"Rui Cruz",
+"Riaan Araújo",
+"Martim Horta",
+"Afonso Henriques",
+"Enzo Gomes"
+],
+"suplentes": [
+"Maximo Ryskal",
+"Elton Bessunha",
+"Júlio Lopes",
+"Jailson Sané",
+"Fábio Pina"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-v-gama-2-amora-b-0.html"
+},
+{
+"j": 6,
+"data": "2026-11-08",
+"casa": "AMO",
+"fora": "CMO",
+"golos": [
+2,
+0
+],
+"campo": "Parque do Serrado, Amora",
+"arbitro": "Guilherme Pinto (Almada / Seixal)",
+"treinadores": [
+"Jason Fortes",
+"Fábio Rego"
+],
+"marcadores": [
+{
+"eq": "AMO",
+"nome": "Martim Horta",
+"min": "14"
+},
+{
+"eq": "AMO",
+"nome": "Júlio Lopes",
+"min": "64"
+}
+],
+"vermelhos": [],
+"onzes": {
+"AMO": {
+"titulares": [
+"João Gonçalves",
+"Rafael Coelho",
+"Afonso Mouta",
+"Tiago Hub",
+"André Canteiro",
+"Nelson Fernandes",
+"Elton Bessunha",
+"Rui Cruz",
+"Riaan Araújo",
+"Martim Horta",
+"Júlio Lopes"
+],
+"suplentes": [
+"Maximo Ryskal",
+"Jailson Sané",
+"Tomás Gonçalves",
+"Fábio Pina",
+"Afonso Henriques"
+]
+},
+"CMO": {
+"titulares": [
+"Diogo Arreigota",
+"Miguel Pinéu",
+"Fábio Marinheiro",
+"Gabriel Piçarra",
+"Santiago Furtado",
+"Gui Oliveira",
+"Miguel Loureiro",
+"Luís Elói",
+"João Moura",
+"André Caeiro",
+"Omar Alani"
+],
+"suplentes": [
+"Jorge Ramos",
+"Duarte Ferreira",
+"Alessio Omrani",
+"Rafael Borges",
+"Pedro Rodrigues"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-amora-b-2-co.html"
+},
+{
+"j": 6,
+"data": "2026-11-08",
+"casa": "BAR",
+"fora": "CHA",
+"golos": [
+3,
+0
+],
+"campo": "Campo da Verderena, Barreiro",
+"arbitro": "Tiago Costa (Almada / Seixal)",
+"treinadores": [
+"Jorge Prazeres",
+"Ricardo Aires"
+],
+"marcadores": [
+{
+"eq": "BAR",
+"nome": "Calilo Cissé",
+"min": "65"
+},
+{
+"eq": "BAR",
+"nome": "Tomás Gutierres",
+"min": "73"
+},
+{
+"eq": "BAR",
+"nome": "Ayrton Lima",
+"min": "89"
+}
+],
+"vermelhos": [],
+"onzes": {
+"BAR": {
+"titulares": [
+"Diogo Almeida",
+"Calilo Cissé",
+"Pedro José",
+"Guilherme Candeias",
+"Ezio Pinto",
+"Matheus Carvalho",
+"Marcelino Sá",
+"Ricardo Canário",
+"Danilson Veiga",
+"João Bandeira",
+"Wender Mafra"
+],
+"suplentes": [
+"Dionatan Santos",
+"Tomás Gutierres",
+"João Ratinho",
+"Miguel Hernandez",
+"Ayrton Lima"
+]
+},
+"CHA": {
+"titulares": [
+"Afonso Teixeira",
+"Diogo Camões",
+"Alexandre Silva",
+"Afonso Longa",
+"Guilherme Sampaio",
+"Gustavo Naia",
+"Duarte Raposo",
+"Rodrigo António",
+"Bruno Pinheiro",
+"David Barroso",
+"Hugo Letras"
+],
+"suplentes": [
+"Diogo Oliveira",
+"Izaque Ruas",
+"Pedro Lopes",
+"Diogo Lopes",
+"Tiago Mendes"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-barreirense-3.html"
+},
+{
+"j": 6,
+"data": "2026-11-08",
+"casa": "CIN",
+"fora": "VGA",
+"golos": [
+4,
+3
+],
+"campo": "Campo da Bela Vista, Setúbal",
+"arbitro": "Miguel Bento (Pinhal Novo)",
+"treinadores": [
+"Alfredo Lopes",
+"Paulo Silva"
+],
+"marcadores": [
+{
+"eq": "CIN",
+"nome": "André Nunes",
+"min": "13"
+},
+{
+"eq": "CIN",
+"nome": "Martim Seca",
+"min": "18"
+},
+{
+"eq": "CIN",
+"nome": "Guilherme Santos",
+"min": "53"
+},
+{
+"eq": "VGA",
+"nome": "Filipe Ribeiro",
+"min": "68"
+},
+{
+"eq": "CIN",
+"nome": "Rúben Santos",
+"min": "70"
+},
+{
+"eq": "VGA",
+"nome": "Modou Samb",
+"min": "75"
+},
+{
+"eq": "VGA",
+"nome": "Filipe Ribeiro",
+"min": "90+2"
+}
+],
+"vermelhos": [],
+"onzes": {
+"CIN": {
+"titulares": [
+"Thierry Costa",
+"Guilherme Santos",
+"Pedro Rodrigues",
+"André Nunes",
+"Rúben Santos",
+"Arthur Medeiros",
+"Guilherme Nobre",
+"João Alves",
+"Tomás Massacote",
+"Martim Seca",
+"João Rodrigues"
+],
+"suplentes": [
+"Joel Gomes",
+"Leonardo Paulino",
+"Bruno Costa",
+"Afonso Mendes",
+"Tiago Silva"
+]
+},
+"VGA": {
+"titulares": [
+"Ricardo Cruz",
+"Daniel Santos",
+"João Oliveira",
+"Filipe Ribeiro",
+"Sandro Conceição",
+"Modou Samb",
+"Edi Silva",
+"André Trindade",
+"Valdir Silva",
+"Alexandro Gomes",
+"António Ribeiro"
+],
+"suplentes": [
+"João Gonçalves",
+"Manuel Guerreiro",
+"Pedro Sousa",
+"Marcelo Ressurreição",
+"Jairo Souza"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-comercio-industria.html"
+},
+{
+"j": 6,
+"data": "2026-11-08",
+"casa": "GRA",
+"fora": "SEI",
+"golos": [
+1,
+0
+],
+"campo": "Estádio Municipal, Grândola",
+"arbitro": "André Pessoa (Setúbal)",
+"treinadores": [
+"Nuno Pinto",
+"Tiago Correia"
+],
+"marcadores": [
+{
+"eq": "GRA",
+"nome": "Fernando Pira",
+"min": "89"
+}
+],
+"vermelhos": [],
+"onzes": {
+"GRA": {
+"titulares": [
+"Ricardo Gonçalves",
+"Tomás Jesus",
+"Fernando Pira",
+"Alexandre Gonçalves",
+"Júnior",
+"Afonso Costa",
+"Telmo Tavares",
+"Simão Sardinha",
+"Alexandre Batista",
+"Ricky",
+"Gonçalo Batista"
+],
+"suplentes": [
+"Miguel Kiame",
+"Rafael Cândido",
+"Flávio Amaro"
+]
+},
+"SEI": {
+"titulares": [
+"Tiago Jota",
+"Fábio Freitas",
+"Rui Correia",
+"Ronivaldo Ferreira",
+"Rodrigo Vicente",
+"Francisco Regala",
+"Pedro Costa",
+"Lucas Augusto",
+"Leonildo Ceita",
+"Cristiano Quaresma",
+"Gonçalo Martins"
+],
+"suplentes": [
+"Sílvio Pinto",
+"Zack Lejeune",
+"Fábio Delgado",
+"Tomás Constantino"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-grandolense-1.html"
+},
+{
+"j": 6,
+"data": "2026-11-08",
+"casa": "MOI",
+"fora": "CPI",
+"golos": [
+1,
+2
+],
+"campo": "Juncal Desportos, Moita",
+"arbitro": "Pedro Ferreira (Setúbal)",
+"treinadores": [
+"Hugo Ferreira",
+"Henrique Silva"
+],
+"marcadores": [
+{
+"eq": "CPI",
+"nome": "Hugo Sousa",
+"min": "14"
+},
+{
+"eq": "MOI",
+"nome": "Leonardo Leiro",
+"min": "88"
+},
+{
+"eq": "CPI",
+"nome": "Luís Leal",
+"min": "90+3"
+}
+],
+"vermelhos": [
+{
+"eq": "MOI",
+"nome": "Pedro Cruz",
+"min": "90+1"
+}
+],
+"onzes": {
+"MOI": {
+"titulares": [
+"João Crespo",
+"João Gomes",
+"Leonardo Leiro",
+"Heleno Augusto",
+"Pedro Oliveira",
+"João Custódio",
+"Felipe Amaral",
+"José Custódio",
+"Guilherme Silva",
+"Rodrigo Nascimento",
+"Rafael Bastos"
+],
+"suplentes": [
+"Pedro Cruz",
+"Martim Cardoso",
+"Miguel Ferreira",
+"Rafael Delgado",
+"Miguel Matoso"
+]
+},
+"CPI": {
+"titulares": [
+"João Cardoso",
+"Gonçalo Castela",
+"França",
+"Tiago Feiteira",
+"Hugo Sousa",
+"Daniel Carvalha",
+"Lourenço Sousa",
+"Luís Oliveira",
+"Xavier Duarte",
+"Pedro Francisco",
+"Ricardo Fernandes"
+],
+"suplentes": [
+"Guilherme Correia",
+"Luís Leal",
+"Gonçalo Pinto",
+"Duarte Ramos"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-moitense-1-c.html"
+},
+{
+"j": 6,
+"data": "2026-11-08",
+"casa": "PAL",
+"fora": "PES",
+"golos": [
+0,
+1
+],
+"campo": "Campo Cornélio Palma, Palmela",
+"arbitro": "Leandro Ribeiro (Almada / Seixal)",
+"treinadores": [
+"Luís Conceição",
+"Nuno Ferreira"
+],
+"marcadores": [
+{
+"eq": "PES",
+"nome": "Gildo Sambú",
+"min": "84"
+}
+],
+"vermelhos": [
+{
+"eq": "PAL",
+"nome": "Gonçalo Teixeira",
+"min": "90+7"
+}
+],
+"onzes": {
+"PAL": {
+"titulares": [
+"José Marinheiro",
+"Rodrigo Vinagre",
+"Rafael Pascoal",
+"Miguel Manhita",
+"Afonso Machado",
+"António Pereira",
+"Rafael Alfredo",
+"Diogo Mendes",
+"William Fambé",
+"Helmut Ari",
+"Leonardo Pais"
+],
+"suplentes": [
+"Beymer Candoque",
+"Martim Osório",
+"Rui Carreira",
+"Gonçalo Teixeira"
+]
+},
+"PES": {
+"titulares": [
+"Rúben Cruz",
+"Gonçalo Jorge",
+"Guilherme Soças",
+"Miguel Barbosa",
+"Heta",
+"João Santos",
+"Leo Chão",
+"Gonçalo Dias",
+"Bruninho",
+"Jorge Matias",
+"Gonçalo Monteiro"
+],
+"suplentes": [
+"Ricardo Marques",
+"Gildo Sambú",
+"João Picoto",
+"Gonçalo Esteves"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-palmelense-0.html"
+},
+{
+"j": 6,
+"data": "2026-11-08",
+"casa": "SES",
+"fora": "LAG",
+"golos": [
+7,
+0
+],
+"campo": "Estádio Vila Amália, Sesimbra",
+"arbitro": "Lucas Feijão (Barreiro)",
+"treinadores": [
+"Duarte Jorge",
+"Hugo Mira"
+],
+"marcadores": [
+{
+"eq": "SES",
+"nome": "João Louro",
+"min": "3"
+},
+{
+"eq": "SES",
+"nome": "David Dias",
+"min": "14"
+},
+{
+"eq": "SES",
+"nome": "João Carmo",
+"min": "18"
+},
+{
+"eq": "SES",
+"nome": "David Dias",
+"min": "21"
+},
+{
+"eq": "SES",
+"nome": "Hugo Caeiro",
+"min": "45"
+},
+{
+"eq": "SES",
+"nome": "Hugo Caeiro",
+"min": "48"
+},
+{
+"eq": "SES",
+"nome": "André Gomes",
+"min": "51"
+}
+],
+"vermelhos": [],
+"onzes": {
+"SES": {
+"titulares": [
+"Gonçalo Costa",
+"David Dias",
+"Nelson Cruz",
+"André Gomes",
+"Diogo Antunes",
+"João Pereira",
+"João Carmo",
+"Eric Silva",
+"João Louro",
+"Marco Lopes",
+"Hugo Caeiro"
+],
+"suplentes": [
+"Emanuel Cá",
+"Bernardo Ahumada",
+"Pedro Teixeira",
+"Castelino Carapinha"
+]
+},
+"LAG": {
+"titulares": [
+"Diogo Silva",
+"Samuel Dias",
+"Rodrigo Fero",
+"Júlio Santos",
+"Hugo Pereira",
+"Rafael Pais",
+"Bruno Cipriano",
+"Diogo Nascimento",
+"Luís Kiame",
+"Fabrício Izzo",
+"Rodrigo Paulino"
+],
+"suplentes": [
+"Diogo Varela",
+"Miguel Fialho",
+"Juan Izzo",
+"Teotónio Costa"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-sesimbra-7.html"
+},
+{
+"j": 6,
+"data": "2026-11-08",
+"casa": "USA",
+"fora": "ALF",
+"golos": [
+1,
+1
+],
+"campo": "Campo Miróbriga, Santiago do Cacém",
+"arbitro": "Pedro Contumélias (Setúbal)",
+"treinadores": [
+"Cadú",
+"Edu Machado"
+],
+"marcadores": [
+{
+"eq": "ALF",
+"nome": "Diogo Galvão",
+"min": "30"
+},
+{
+"eq": "USA",
+"nome": "Rhuan Terra",
+"min": "40"
+}
+],
+"vermelhos": [],
+"onzes": {
+"USA": {
+"titulares": [
+"Afonso Sérgio",
+"Henrique Sequeira",
+"Fábio Dieb",
+"Rhuan Terra",
+"Tiago Farinha",
+"Vavá",
+"Samba Landim",
+"Diogo Rodrigues",
+"Renildo Fonseca",
+"Luís Andrade",
+"Shélcio Balbúrdio"
+],
+"suplentes": [
+"Tiago Brito",
+"Epifânio Cá",
+"Manuel Godinho"
+]
+},
+"ALF": {
+"titulares": [
+"Rafael Farinha",
+"Gabriel Henriques",
+"Hernâni Aguiar",
+"Paulo Mendes",
+"Henrique Ezequiel",
+"Diogo Galvão",
+"Micael Pereira",
+"Alex Correia",
+"Miguel Gatinho",
+"Dan Costa",
+"Manuel Ezequiel"
+],
+"suplentes": [
+"Tiago Duarte",
+"Iuri Gonçalves",
+"Leandro Tavares",
+"Jorge Polido",
+"Henrique Rosa"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-u-santiago-1.html"
+},
+{
+"j": 7,
+"data": "2026-11-15",
+"casa": "ALF",
+"fora": "AMO",
+"golos": [
+1,
+2
+],
+"campo": "Complexo Desportivo, Alfarim",
+"arbitro": "João Soares (Barreiro)",
+"treinadores": [
+"Edu Machado",
+"Jason Fortes"
+],
+"marcadores": [
+{
+"eq": "AMO",
+"nome": "Afonso Alves",
+"min": "32"
+},
+{
+"eq": "ALF",
+"nome": "Tiago Duarte",
+"min": "66"
+},
+{
+"eq": "AMO",
+"nome": "Maximo Ryskal",
+"min": "78"
+}
+],
+"vermelhos": [
+{
+"eq": "ALF",
+"nome": "Henrique Ezequiel",
+"min": "56"
+},
+{
+"eq": "AMO",
+"nome": "André Canteiro",
+"min": "56"
+}
+],
+"onzes": {
+"ALF": {
+"titulares": [
+"Carlos Faria",
+"Hernâni Aguiar",
+"Paulo Mendes",
+"Henrique Ezequiel",
+"Diogo Galvão",
+"Micael Pereira",
+"Tiago Duarte",
+"Alex Correia",
+"Miguel Gatinho",
+"Dan Costa",
+"Manuel Ezequiel"
+],
+"suplentes": [
+"Alexandre Parada",
+"Leandro Tavares",
+"João Capítulo",
+"Henrique Rosa",
+"Iuri Gonçalves"
+]
+},
+"AMO": {
+"titulares": [
+"Rodrigo Salvador",
+"Guilherme Pinheiro",
+"André Canteiro",
+"Nelson Fernandes",
+"Afonso Alves",
+"Rui Cruz",
+"Riaan Araújo",
+"Martim Horta",
+"Júlio Lopes",
+"Tiago Hub",
+"Afonso Mouta"
+],
+"suplentes": [
+"Vicente Bronze",
+"Jailson Sané",
+"Maximo Ryskal",
+"Elton Bessunha",
+"Rafael Coelho"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-alfarim-1-amora-b-2.html"
+},
+{
+"j": 7,
+"data": "2026-11-15",
+"casa": "CHA",
+"fora": "SES",
+"golos": [
+0,
+1
+],
+"campo": "Campo do Cassapo, Charneca de Caparica",
+"arbitro": "Duarte Arroja (Barreiro)",
+"treinadores": [
+"Ricardo Aires",
+"Duarte Jorge"
+],
+"marcadores": [
+{
+"eq": "SES",
+"nome": "João Louro",
+"min": "9",
+"tipo": "gp"
+}
+],
+"vermelhos": [
+{
+"eq": "CHA",
+"nome": "Rodrigo António",
+"min": "78"
+}
+],
+"onzes": {
+"CHA": {
+"titulares": [
+"Afonso Teixeira",
+"Tiago Mendes",
+"Diogo Camões",
+"Pedro Lopes",
+"Afonso Longa",
+"Guilherme Sampaio",
+"Duarte Raposo",
+"Rodrigo António",
+"David Fortuna",
+"David Barroso",
+"Hugo Letras"
+],
+"suplentes": [
+"Gustavo Naia",
+"Izaque Ruas",
+"Mário Gomes",
+"Alexandre Silva",
+"Diogo Lopes"
+]
+},
+"SES": {
+"titulares": [
+"Gonçalo Costa",
+"David Dias",
+"Nelson Cruz",
+"André Gomes",
+"Diogo Antunes",
+"João Pereira",
+"João Carmo",
+"Eric Silva",
+"João Louro",
+"Marco Lopes",
+"Hugo Caeiro"
+],
+"suplentes": [
+"Francisco Sénica",
+"Miguel Junqueira",
+"Bernardo Soares",
+"Pedro Teixeira"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-charneca-0.html"
+},
+{
+"j": 7,
+"data": "2026-11-15",
+"casa": "CMO",
+"fora": "CIN",
+"golos": [
+3,
+1
+],
+"campo": "Campo da Liberdade, Montijo",
+"arbitro": "Tiago Bolegas (Setúbal)",
+"treinadores": [
+"Fábio Rego",
+"Alfredo Lopes"
+],
+"marcadores": [
+{
+"eq": "CIN",
+"nome": "Arthur Medeiros",
+"min": "2"
+},
+{
+"eq": "CMO",
+"nome": "Jorge Ramos",
+"min": "10"
+},
+{
+"eq": "CMO",
+"nome": "João Moura",
+"min": "39"
+},
+{
+"eq": "CMO",
+"nome": "João Moura",
+"min": "74",
+"tipo": "gp"
+}
+],
+"vermelhos": [],
+"onzes": {
+"CMO": {
+"titulares": [
+"Diogo Arreigota",
+"Miguel Pinéu",
+"Fábio Marinheiro",
+"Gabriel Piçarra",
+"Rafael Borges",
+"Duarte Ferreira",
+"Jorge Ramos",
+"João Moura",
+"Miguel Loureiro",
+"Luís Elói",
+"Omar Alani"
+],
+"suplentes": [
+"Tiago Miguel",
+"Alessio Omrani",
+"André Caeiro",
+"Pedro Rodrigues"
+]
+},
+"CIN": {
+"titulares": [
+"Thierry Costa",
+"Guilherme Santos",
+"Pedro Rodrigues",
+"André Nunes",
+"Rúben Santos",
+"Arthur Medeiros",
+"Guilherme Nobre",
+"João Alves",
+"Tomás Massacote",
+"Martim Seca",
+"Rodrigo Cunha"
+],
+"suplentes": [
+"Bruno Costa",
+"Joel Gomes",
+"Afonso Mendes"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-co-montijo-3-com.html"
+},
+{
+"j": 7,
+"data": "2026-11-15",
+"casa": "LAG",
+"fora": "MOI",
+"golos": [
+1,
+3
+],
+"campo": "Campo Adelino Cais Esteves, Lagameças",
+"arbitro": "Tomás Silva (Pinhal Novo)",
+"treinadores": [
+"Hugo Mira",
+"Hugo Ferreira"
+],
+"marcadores": [
+{
+"eq": "MOI",
+"nome": "David Silva",
+"min": "53"
+},
+{
+"eq": "LAG",
+"nome": "Bruno Cipriano",
+"min": "67"
+},
+{
+"eq": "MOI",
+"nome": "Cajó",
+"min": "81"
+},
+{
+"eq": "MOI",
+"nome": "Miguel Matoso",
+"min": "85"
+}
+],
+"vermelhos": [],
+"onzes": {
+"LAG": {
+"titulares": [
+"Martim Mendes",
+"Samuel Dias",
+"Miguel Fialho",
+"Rodrigo Fero",
+"Fabrício Izzo",
+"Rodrigo Paulino",
+"Francisco Nunes",
+"Diogo Nascimento",
+"Hugo Pereira",
+"Bruno Cipriano",
+"Diogo Varela"
+],
+"suplentes": [
+"Henrique Clemente",
+"Santiago Dias",
+"Rafael Pais",
+"Teotónio Costa",
+"Juan Izzo"
+]
+},
+"MOI": {
+"titulares": [
+"João Crespo",
+"Paulo Arsénio",
+"Leonardo Leiro",
+"Rafael Delgado",
+"David Silva",
+"Pedro Oliveira",
+"João Custódio",
+"Felipe Amaral",
+"José Custódio",
+"Miguel Matoso",
+"Rodrigo Nascimento"
+],
+"suplentes": [
+"Guilherme Silva",
+"Diogo Maria",
+"Martim Cardoso",
+"Cajó",
+"Heleno Augusto"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-lagamecas-1.html"
+},
+{
+"j": 7,
+"data": "2026-11-15",
+"casa": "PAL",
+"fora": "GRA",
+"golos": [
+3,
+4
+],
+"campo": "Campo Cornélio Palma, Palmela",
+"arbitro": "Sérgio Jesus (Barreiro)",
+"treinadores": [
+"Luís Conceição",
+"Nuno Pinto"
+],
+"marcadores": [
+{
+"eq": "PAL",
+"nome": "Afonso Machado",
+"min": "16"
+},
+{
+"eq": "GRA",
+"nome": "Tomás Jesus",
+"min": "19"
+},
+{
+"eq": "GRA",
+"nome": "Simão Sardinha",
+"min": "27"
+},
+{
+"eq": "GRA",
+"nome": "Ricky",
+"min": "37"
+},
+{
+"eq": "PAL",
+"nome": "William Fambé",
+"min": "63"
+},
+{
+"eq": "GRA",
+"nome": "Afonso Costa",
+"min": "68"
+},
+{
+"eq": "PAL",
+"nome": "William Fambé",
+"min": "72"
+}
+],
+"vermelhos": [],
+"onzes": {
+"PAL": {
+"titulares": [
+"José Marinheiro",
+"Rodrigo Vinagre",
+"Rafael Pascoal",
+"Miguel Manhita",
+"Afonso Machado",
+"António Pereira",
+"Rafael Alfredo",
+"Diogo Mendes",
+"William Fambé",
+"Duarte Rolo",
+"Leonardo Pais"
+],
+"suplentes": [
+"Diogo Vilela",
+"Beymer Candoque",
+"Rui Carreira",
+"Evandro Figueiredo",
+"Martim Osório"
+]
+},
+"GRA": {
+"titulares": [
+"Alisson Silva",
+"Alexandre Gonçalves",
+"Fernando Pira",
+"Júnior",
+"Tomás Jesus",
+"Afonso Costa",
+"Simão Sardinha",
+"Telmo Tavares",
+"Alexandre Batista",
+"Ricky",
+"Gonçalo Batista"
+],
+"suplentes": [
+"Miguel Kiame",
+"Flávio Amaro",
+"Rafael Cândido"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-palmelense-3.html"
+},
+{
+"j": 7,
+"data": "2026-11-15",
+"casa": "PES",
+"fora": "CPI",
+"golos": [
+3,
+0
+],
+"campo": "Campo dos Pescadores, Costa de Caparica",
+"arbitro": "Rodrigo Esteves (Almada / Seixal)",
+"treinadores": [
+"Nuno Ferreira",
+"Henrique Silva"
+],
+"marcadores": [
+{
+"eq": "PES",
+"nome": "Bruninho",
+"min": "3"
+},
+{
+"eq": "PES",
+"nome": "Gonçalo Dias",
+"min": "28"
+},
+{
+"eq": "PES",
+"nome": "Gonçalo Jorge",
+"min": "75"
+}
+],
+"vermelhos": [
+{
+"eq": "PES",
+"nome": "Miguel Barbosa",
+"min": "90+4"
+},
+{
+"eq": "CPI",
+"nome": "Gonçalo Pinto",
+"min": "90+4"
+}
+],
+"onzes": {
+"PES": {
+"titulares": [
+"Rúben Cruz",
+"Gonçalo Jorge",
+"Guilherme Soças",
+"Miguel Barbosa",
+"Heta",
+"João Santos",
+"Leo Chão",
+"Bruninho",
+"Jorge Matias",
+"Gonçalo Dias",
+"Gonçalo Monteiro"
+],
+"suplentes": [
+"João Picoto",
+"Gustavo Rodrigues",
+"Gonçalo Cardoso",
+"Gildo Sambú",
+"Ricardo Nóbrega"
+]
+},
+"CPI": {
+"titulares": [
+"João Cardoso",
+"Gonçalo Castela",
+"França",
+"Tiago Feiteira",
+"Vasco Ramalho",
+"Hugo Sousa",
+"Daniel Carvalha",
+"Lourenço Sousa",
+"Pedro Francisco",
+"Gonçalo Pinto",
+"Ricardo Fernandes"
+],
+"suplentes": [
+"Luís Oliveira",
+"Xavier Duarte",
+"Luís Leal",
+"Guilherme Correia",
+"Simão Nunes"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-pescadores-3-c.html"
+},
+{
+"j": 7,
+"data": "2026-11-15",
+"casa": "SEI",
+"fora": "USA",
+"golos": [
+4,
+2
+],
+"campo": "Estádio Municipal do Bravo, Seixal",
+"arbitro": "Vasco Mira (Barreiro)",
+"treinadores": [
+"Tiago Correia",
+"Cadú"
+],
+"marcadores": [
+{
+"eq": "SEI",
+"nome": "Cristiano Quaresma",
+"min": "10"
+},
+{
+"eq": "USA",
+"nome": "David Cabral",
+"min": "15"
+},
+{
+"eq": "SEI",
+"nome": "Leonildo Ceita",
+"min": "30"
+},
+{
+"eq": "USA",
+"nome": "Shélcio Balbúrdio",
+"min": "34"
+},
+{
+"eq": "SEI",
+"nome": "Leonildo Ceita",
+"min": "51"
+},
+{
+"eq": "SEI",
+"nome": "Cristiano Quaresma",
+"min": "82"
+}
+],
+"vermelhos": [],
+"onzes": {
+"SEI": {
+"titulares": [
+"Tiago Jota",
+"Fábio Freitas",
+"Rui Correia",
+"Fábio Delgado",
+"Leonildo Ceita",
+"Francisco Regala",
+"Lucas Augusto",
+"Pedro Costa",
+"Gonçalo Martins",
+"Rodrigo Vicente",
+"Cristiano Quaresma"
+],
+"suplentes": [
+"Rui Társio",
+"Sílvio Pinto",
+"Bambo",
+"Zack Lejeune"
+]
+},
+"USA": {
+"titulares": [
+"Afonso Sérgio",
+"Vavá",
+"Rhuan Terra",
+"Tiago Farinha",
+"Henrique Sequeira",
+"Diogo Rodrigues",
+"Shélcio Balbúrdio",
+"Luís Andrade",
+"Omar Lopes",
+"Samba Landim",
+"David Cabral"
+],
+"suplentes": [
+"Epifânio Cá",
+"Manuel Godinho",
+"Jean Dasylva"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-seixal-4-u.html"
+},
+{
+"j": 7,
+"data": "2026-11-15",
+"casa": "VGA",
+"fora": "BAR",
+"golos": [
+3,
+1
+],
+"campo": "Estádio Municipal, Sines",
+"arbitro": "Leandro Ribeiro (Almada / Seixal)",
+"treinadores": [
+"Paulo Silva",
+"Jorge Prazeres"
+],
+"marcadores": [
+{
+"eq": "BAR",
+"nome": "João Bandeira",
+"min": "40"
+},
+{
+"eq": "VGA",
+"nome": "Filipe Ribeiro",
+"min": "46"
+},
+{
+"eq": "VGA",
+"nome": null,
+"min": "52",
+"tipo": "ag"
+},
+{
+"eq": "VGA",
+"nome": "João Oliveira",
+"min": "84"
+}
+],
+"vermelhos": [],
+"onzes": {
+"VGA": {
+"titulares": [
+"Cedric Lopes",
+"Manuel Guerreiro",
+"Daniel Santos",
+"Filipe Ribeiro",
+"Sandro Conceição",
+"Modou Samb",
+"Edi Silva",
+"André Trindade",
+"Valdir Silva",
+"António Ribeiro",
+"Marcelo Ressurreição"
+],
+"suplentes": [
+"Afonso Raposo",
+"João Oliveira",
+"João Viegas",
+"João Gonçalves"
+]
+},
+"BAR": {
+"titulares": [
+"Diogo Almeida",
+"Calilo Cissé",
+"Guilherme Candeias",
+"Matheus Carvalho",
+"Ezio Pinto",
+"Dionatan Santos",
+"Marcelino Sá",
+"Tomás Gutierres",
+"Ricardo Canário",
+"João Bandeira",
+"Danilson Veiga"
+],
+"suplentes": [
+"Wender Mafra",
+"Ayrton Lima",
+"Pedro José",
+"Miguel Hernandez",
+"João Ratinho"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-v-gama-3.html"
+},
+{
+"j": 8,
+"data": "2026-11-22",
+"casa": "AMO",
+"fora": "SEI",
+"golos": null,
+"campo": "Parque do Serrado, Amora",
+"arbitro": null,
+"treinadores": [
+"Jason Fortes",
+"Tiago Correia"
+],
+"marcadores": [],
+"vermelhos": [],
+"onzes": {},
+"fonte": null,
+"decisao": "derrota_ambas",
+"nota": "O Conselho de Disciplina deu derrota às duas equipas. Ficha e motivo por confirmar."
+},
+{
+"j": 8,
+"data": "2026-11-22",
+"casa": "BAR",
+"fora": "CMO",
+"golos": [
+4,
+0
+],
+"campo": "Campo da Verderena, Barreiro",
+"arbitro": "Vasco Mira (Barreiro)",
+"treinadores": [
+"Jorge Prazeres",
+"Fábio Rego"
+],
+"marcadores": [
+{
+"eq": "BAR",
+"nome": "Wender Mafra",
+"min": "26"
+},
+{
+"eq": "BAR",
+"nome": "Ricardo Canário",
+"min": "39"
+},
+{
+"eq": "BAR",
+"nome": "Ezio Pinto",
+"min": "43"
+},
+{
+"eq": "BAR",
+"nome": "Guilherme Candeias",
+"min": "55"
+}
+],
+"vermelhos": [],
+"onzes": {
+"BAR": {
+"titulares": [
+"Diogo Almeida",
+"Calilo Cissé",
+"Matheus Carvalho",
+"Guilherme Candeias",
+"Marcelino Sá",
+"Ezio Pinto",
+"Pedro José",
+"João Bandeira",
+"Wender Mafra",
+"Ricardo Canário",
+"Danilson Veiga"
+],
+"suplentes": [
+"Tomás Gutierres",
+"Dionatan Santos",
+"João Ratinho",
+"Miguel Hernandez"
+]
+},
+"CMO": {
+"titulares": [
+"Diogo Arreigota",
+"Miguel Pinéu",
+"Fábio Marinheiro",
+"Gabriel Piçarra",
+"Rafael Borges",
+"Duarte Ferreira",
+"Miguel Loureiro",
+"Jorge Ramos",
+"João Moura",
+"Luís Elói",
+"Tiago Miguel"
+],
+"suplentes": [
+"Santiago Furtado",
+"Ivan Reis",
+"Gustavo Santo",
+"André Caeiro",
+"Gui Oliveira"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-barreirense-4-co.html",
+"decisao": "derrota_ambas",
+"nota": "Interrompido aos 84 minutos com 4-0. O Conselho de Disciplina deu derrota às duas equipas; o Barreirense recorreu."
+},
+{
+"j": 8,
+"data": "2026-11-22",
+"casa": "CIN",
+"fora": "ALF",
+"golos": [
+3,
+0
+],
+"campo": "Campo da Bela Vista, Setúbal",
+"arbitro": "Lucas Feijão (Barreiro)",
+"treinadores": [
+"Alfredo Lopes",
+"Edu Machado"
+],
+"marcadores": [
+{
+"eq": "CIN",
+"nome": "Rúben Santos",
+"min": "22"
+},
+{
+"eq": "CIN",
+"nome": "Arthur Medeiros",
+"min": "39"
+},
+{
+"eq": "CIN",
+"nome": "Bruno Costa",
+"min": "73"
+}
+],
+"vermelhos": [
+{
+"eq": "CIN",
+"nome": "João Rodrigues",
+"min": "51"
+}
+],
+"onzes": {
+"CIN": {
+"titulares": [
+"Thierry Costa",
+"Guilherme Santos",
+"Pedro Rodrigues",
+"André Nunes",
+"Rúben Santos",
+"Arthur Medeiros",
+"Guilherme Nobre",
+"João Alves",
+"Tomás Massacote",
+"Martim Seca",
+"João Rodrigues"
+],
+"suplentes": [
+"Leonardo Paulino",
+"Tiago Silva",
+"Joel Gomes",
+"Bruno Costa",
+"Diogo Guerreiro"
+]
+},
+"ALF": {
+"titulares": [
+"Rafael Farinha",
+"Hernâni Aguiar",
+"Paulo Mendes",
+"Diogo Galvão",
+"Iuri Gonçalves",
+"Micael Pereira",
+"Alex Correia",
+"Alexandre Parada",
+"Miguel Gatinho",
+"Dan Costa",
+"Rodrigo Duarte"
+],
+"suplentes": [
+"Tiago Silva",
+"João Capítulo",
+"Rodrigo Costa",
+"Henrique Rosa"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-com-industria-3.html"
+},
+{
+"j": 8,
+"data": "2026-11-22",
+"casa": "CPI",
+"fora": "LAG",
+"golos": [
+5,
+1
+],
+"campo": "Estádio Municipal José Martins Vieira, Cova da Piedade",
+"arbitro": "Guilherme Pinto (Almada / Seixal)",
+"treinadores": [
+"Henrique Silva",
+"Hugo Mira"
+],
+"marcadores": [
+{
+"eq": "CPI",
+"nome": "Vasco Ramalho",
+"min": "28"
+},
+{
+"eq": "CPI",
+"nome": "Simão Nunes",
+"min": "32"
+},
+{
+"eq": "CPI",
+"nome": "Luís Leal",
+"min": "37"
+},
+{
+"eq": "LAG",
+"nome": "André Soares",
+"min": "48"
+},
+{
+"eq": "CPI",
+"nome": "Luís Leal",
+"min": "78"
+},
+{
+"eq": "CPI",
+"nome": "Lourenço Sousa",
+"min": "90+3"
+}
+],
+"vermelhos": [],
+"onzes": {
+"CPI": {
+"titulares": [
+"Petterson Santos",
+"Gonçalo Castela",
+"França",
+"Gui Tavares",
+"Vasco Ramalho",
+"Daniel Carvalha",
+"Campillo",
+"Luís Leal",
+"Luís Oliveira",
+"Simão Nunes",
+"Ricardo Fernandes"
+],
+"suplentes": [
+"João Mizalaque",
+"Duarte Ramos",
+"Tiago Feiteira",
+"Lourenço Sousa"
+]
+},
+"LAG": {
+"titulares": [
+"Martim Mendes",
+"Miguel Fialho",
+"Rodrigo Fero",
+"Francisco Nunes",
+"André Soares",
+"Rafael Pais",
+"Henrique Clemente",
+"Bruno Cipriano",
+"Diogo Nascimento",
+"Teotónio Costa",
+"Fabrício Izzo"
+],
+"suplentes": [
+"Júlio Santos",
+"Samuel Dias",
+"Martim Rocha",
+"Euler Gerónimo",
+"Rodrigo Paulino"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-c-piedade-5.html"
+},
+{
+"j": 8,
+"data": "2026-11-22",
+"casa": "GRA",
+"fora": "PES",
+"golos": [
+1,
+2
+],
+"campo": "Estádio Municipal, Grândola",
+"arbitro": "Pedro Contumélias (Setúbal)",
+"treinadores": [
+"Nuno Pinto",
+"Nuno Ferreira"
+],
+"marcadores": [
+{
+"eq": "GRA",
+"nome": "Alexandre Gonçalves",
+"min": "18"
+},
+{
+"eq": "PES",
+"nome": "Gonçalo Cardoso",
+"min": "25"
+},
+{
+"eq": "PES",
+"nome": "Gonçalo Cardoso",
+"min": "71"
+}
+],
+"vermelhos": [],
+"onzes": {
+"GRA": {
+"titulares": [
+"Alisson Silva",
+"Alexandre Gonçalves",
+"Fernando Pira",
+"Júnior",
+"Afonso Costa",
+"Telmo Tavares",
+"Tomás Jesus",
+"Simão Sardinha",
+"Rafael Cândido",
+"Alexandre Batista",
+"Ricky"
+],
+"suplentes": [
+"Flávio Amaro",
+"Rodrigo Mira"
+]
+},
+"PES": {
+"titulares": [
+"Rúben Cruz",
+"Gonçalo Jorge",
+"Guilherme Soças",
+"Gonçalo Cardoso",
+"Heta",
+"João Santos",
+"Leo Chão",
+"Gonçalo Dias",
+"Bruninho",
+"Jorge Matias",
+"Gonçalo Monteiro"
+],
+"suplentes": [
+"Gildo Sambú",
+"Gustavo Rodrigues",
+"Ricardo Nóbrega"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-grandolense-1_01571902478.html"
+},
+{
+"j": 8,
+"data": "2026-11-22",
+"casa": "MOI",
+"fora": "CHA",
+"golos": [
+2,
+0
+],
+"campo": "Juncal Desportos, Moita",
+"arbitro": "Orlando Coelho (Barreiro)",
+"treinadores": [
+"Hugo Ferreira",
+"Ricardo Aires"
+],
+"marcadores": [
+{
+"eq": "MOI",
+"nome": "Tiago Neves",
+"min": "76"
+},
+{
+"eq": "MOI",
+"nome": "Leonardo Leiro",
+"min": "89"
+}
+],
+"vermelhos": [
+{
+"eq": "CHA",
+"nome": "Pedro Lopes",
+"min": "32"
+},
+{
+"eq": "CHA",
+"nome": "Alexandre Silva",
+"min": "57"
+}
+],
+"onzes": {
+"MOI": {
+"titulares": [
+"João Crespo",
+"Paulo Arsénio",
+"Martim Cardoso",
+"Leonardo Leiro",
+"Cajó",
+"Pedro Oliveira",
+"João Custódio",
+"Felipe Amaral",
+"José Custódio",
+"Miguel Matoso",
+"Rafael Bastos"
+],
+"suplentes": [
+"Ruan Ribeiro",
+"Tiago Neves",
+"Rodrigo Nascimento",
+"Diogo Maria",
+"David Silva"
+]
+},
+"CHA": {
+"titulares": [
+"Afonso Teixeira",
+"Tiago Mendes",
+"Diogo Camões",
+"Alexandre Silva",
+"Pedro Lopes",
+"Guilherme Sampaio",
+"Diogo Oliveira",
+"Duarte Raposo",
+"Bruno Teixeira",
+"David Barroso",
+"Hugo Letras"
+],
+"suplentes": [
+"Gustavo Naia",
+"Kelson Abreu",
+"Afonso Longa",
+"Diogo Lopes",
+"Mário Gomes"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-moitense-2.html"
+},
+{
+"j": 8,
+"data": "2026-11-22",
+"casa": "SES",
+"fora": "VGA",
+"golos": [
+0,
+1
+],
+"campo": "Estádio Vila Amália, Sesimbra",
+"arbitro": "Pedro Modesto (Setúbal)",
+"treinadores": [
+"Duarte Jorge",
+"Paulo Silva"
+],
+"marcadores": [
+{
+"eq": "VGA",
+"nome": "Daniel Santos",
+"min": "14"
+}
+],
+"vermelhos": [],
+"onzes": {
+"SES": {
+"titulares": [
+"Gonçalo Costa",
+"David Dias",
+"Nelson Cruz",
+"André Gomes",
+"Bernardo Soares",
+"João Pereira",
+"João Carmo",
+"Eric Silva",
+"João Louro",
+"Francisco Sénica",
+"Hugo Caeiro"
+],
+"suplentes": [
+"Lourenço Aires",
+"Rodrigo Pronto",
+"Bernardo Ahumada",
+"Pedro Teixeira",
+"Miguel Junqueira"
+]
+},
+"VGA": {
+"titulares": [
+"Cedric Lopes",
+"Manuel Guerreiro",
+"Daniel Santos",
+"Afonso Raposo",
+"João Oliveira",
+"Filipe Ribeiro",
+"Sandro Conceição",
+"Modou Samb",
+"André Trindade",
+"Valdir Silva",
+"António Ribeiro"
+],
+"suplentes": [
+"Jairo Souza",
+"Alexandro Gomes",
+"Jefri Soares",
+"Pedro Sousa",
+"João Gonçalves"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-sesimbra-0-v-gama-1.html"
+},
+{
+"j": 8,
+"data": "2026-11-22",
+"casa": "USA",
+"fora": "PAL",
+"golos": [
+1,
+2
+],
+"campo": "Campo Miróbriga, Santiago do Cacém",
+"arbitro": "André Pessoa (Setúbal)",
+"treinadores": [
+"Cajó",
+"Luís Conceição"
+],
+"marcadores": [
+{
+"eq": "PAL",
+"nome": "Miguel Manhita",
+"min": "20"
+},
+{
+"eq": "PAL",
+"nome": "Leonardo Pais",
+"min": "52"
+},
+{
+"eq": "USA",
+"nome": "Jean Dasylva",
+"min": "89"
+}
+],
+"vermelhos": [],
+"onzes": {
+"USA": {
+"titulares": [
+"Afonso Sérgio",
+"Tiago Brito",
+"Henrique Sequeira",
+"Manuel Godinho",
+"Epifânio Cá",
+"Rhuan Terra",
+"Tiago Farinha",
+"Vavá",
+"Diogo Rodrigues",
+"Renildo Fonseca",
+"David Cabral"
+],
+"suplentes": [
+"Jean Dasylva",
+"Samba Landim",
+"Luís Andrade"
+]
+},
+"PAL": {
+"titulares": [
+"José Marinheiro",
+"Rodrigo Vinagre",
+"Rafael Pascoal",
+"Miguel Manhita",
+"Diogo Vilela",
+"Rui Carreira",
+"Rafael Alfredo",
+"William Fambé",
+"Diogo Mendes",
+"António Pereira",
+"Leonardo Pais"
+],
+"suplentes": [
+"Beymer Candoque",
+"Duarte Rolo",
+"Martim Osório",
+"João Jerónimo",
+"Evandro Figueiredo"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/11/1-divisao-af-setubal-u-santiago-1_01132352127.html"
+},
+{
+"j": 9,
+"data": "2026-12-09",
+"casa": "ALF",
+"fora": "BAR",
+"golos": [
+4,
+1
+],
+"campo": "Complexo Desportivo, Alfarim",
+"arbitro": "Rodrigo Esteves (Almada / Seixal)",
+"treinadores": [
+"Edu Machado",
+"Martins Ventura"
+],
+"marcadores": [
+{
+"eq": "ALF",
+"nome": "Micael Pereira",
+"min": "23",
+"tipo": "gp"
+},
+{
+"eq": "ALF",
+"nome": "Micael Pereira",
+"min": "45",
+"tipo": "gp"
+},
+{
+"eq": "ALF",
+"nome": "Micael Pereira",
+"min": "61"
+},
+{
+"eq": "ALF",
+"nome": "Rodrigo Duarte",
+"min": "67"
+},
+{
+"eq": "BAR",
+"nome": "João Bandeira",
+"min": "83"
+}
+],
+"vermelhos": [
+{
+"eq": "BAR",
+"nome": "Guilherme Candeias",
+"min": "45+2"
+}
+],
+"onzes": {
+"ALF": {
+"titulares": [
+"Rafael Farinha",
+"Paulo Mendes",
+"Henrique Ezequiel",
+"Diogo Galvão",
+"Micael Pereira",
+"Tiago Duarte",
+"Henrique Rosa",
+"Tiago Silva",
+"Miguel Gatinho",
+"Dan Costa",
+"Manuel Ezequiel"
+],
+"suplentes": [
+"Rodrigo Duarte",
+"Hernâni Aguiar",
+"Iuri Gonçalves",
+"Alexandre Parada",
+"Rodrigo Seminário"
+]
+},
+"BAR": {
+"titulares": [
+"Daniel Pecena",
+"Calilo Cissé",
+"Guilherme Candeias",
+"Tomás Gutierres",
+"Marcelino Sá",
+"João Bandeira",
+"Miguel Hernandez",
+"Danilson Veiga",
+"Tiago Nunes",
+"Ezio Pinto",
+"Pedro José"
+],
+"suplentes": [
+"Ricardo Moreira",
+"João Ratinho",
+"Rodrigo Loureiro"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-alfarim-4.html"
+},
+{
+"j": 9,
+"data": "2026-12-09",
+"casa": "CHA",
+"fora": "CPI",
+"golos": [
+1,
+2
+],
+"campo": "Campo do Cassapo, Charneca de Caparica",
+"arbitro": "Lucas Feijão (Barreiro)",
+"treinadores": [
+"Ricardo Aires",
+"Henrique Silva"
+],
+"marcadores": [
+{
+"eq": "CPI",
+"nome": "Lourenço Sousa",
+"min": "9"
+},
+{
+"eq": "CHA",
+"nome": "Tiago Mendes",
+"min": "29"
+},
+{
+"eq": "CPI",
+"nome": null,
+"min": "45+3",
+"tipo": "ag"
+}
+],
+"vermelhos": [
+{
+"eq": "CPI",
+"nome": "França",
+"min": "37"
+}
+],
+"onzes": {
+"CHA": {
+"titulares": [
+"Afonso Teixeira",
+"Tiago Mendes",
+"Diogo Camões",
+"Afonso Longa",
+"Guilherme Sampaio",
+"Gustavo Naia",
+"Duarte Raposo",
+"Rodrigo António",
+"Bruno Pinheiro",
+"David Barroso",
+"Hugo Letras"
+],
+"suplentes": [
+"Pedro Lopes",
+"Kelson Abreu",
+"Diogo Lopes",
+"David Fortuna",
+"Izaque Ruas"
+]
+},
+"CPI": {
+"titulares": [
+"Petterson Santos",
+"França",
+"Vasco Ramalho",
+"Hugo Sousa",
+"Daniel Carvalha",
+"Lourenço Sousa",
+"Flávio Moniz",
+"Luís Oliveira",
+"Afonso Correia",
+"Duarte Ramos",
+"Simão Nunes"
+],
+"suplentes": [
+"Pedro Francisco",
+"Gonçalo Pinto",
+"Tiago Feiteira",
+"André Pimenta",
+"Ricardo Fernandes"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-charneca-1-c.html"
+},
+{
+"j": 9,
+"data": "2026-12-09",
+"casa": "CMO",
+"fora": "SES",
+"golos": [
+0,
+2
+],
+"campo": "Campo da Liberdade, Montijo",
+"arbitro": "Joel Martins (Pinhal Novo)",
+"treinadores": [
+"Hélio Pinto",
+"Duarte Jorge"
+],
+"marcadores": [
+{
+"eq": "SES",
+"nome": "André Gomes",
+"min": "13"
+},
+{
+"eq": "SES",
+"nome": "Emanuel Cá",
+"min": "87"
+}
+],
+"vermelhos": [],
+"onzes": {
+"CMO": {
+"titulares": [
+"Diogo Arreigota",
+"Miguel Pinéu",
+"Gabriel Piçarra",
+"Duarte Ferreira",
+"Rafael Borges",
+"Miguel Loureiro",
+"Tomás Barbeiro",
+"Alessio Omrani",
+"Luís Elói",
+"João Moura",
+"Ivan Reis"
+],
+"suplentes": [
+"Gustavo Santo",
+"Pedro Rodrigues",
+"Tiago Miguel",
+"Fábio Marinheiro",
+"Gui Oliveira"
+]
+},
+"SES": {
+"titulares": [
+"Gonçalo Costa",
+"David Dias",
+"Lourenço Aires",
+"André Gomes",
+"Bernardo Soares",
+"João Carmo",
+"Eric Silva",
+"João Louro",
+"Marco Lopes",
+"Francisco Sénica",
+"Pedro Teixeira"
+],
+"suplentes": [
+"Miguel Junqueira",
+"Bernardo Ahumada",
+"João Pereira",
+"Emanuel Cá",
+"Hugo Caeiro"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-co-montijo-0.html"
+},
+{
+"j": 9,
+"data": "2026-12-09",
+"casa": "GRA",
+"fora": "USA",
+"golos": [
+1,
+1
+],
+"campo": "Estádio Municipal, Grândola",
+"arbitro": "Pedro Modesto (Setúbal)",
+"treinadores": [
+"Nuno Pinto",
+"João Nunes"
+],
+"marcadores": [
+{
+"eq": "USA",
+"nome": "Renildo Fonseca",
+"min": "6"
+},
+{
+"eq": "GRA",
+"nome": "Júnior",
+"min": "59"
+}
+],
+"vermelhos": [
+{
+"eq": "USA",
+"nome": "João Ressurreição",
+"min": "68"
+}
+],
+"onzes": {
+"GRA": {
+"titulares": [
+"Alisson Silva",
+"Tomás Jesus",
+"Alexandre Gonçalves",
+"Fernando Pira",
+"Júnior",
+"Leandro Alves",
+"Simão Sardinha",
+"Afonso Costa",
+"Martim Casimiro",
+"Alexandre Batista",
+"Rafael Cândido"
+],
+"suplentes": [
+"Ricky",
+"Miguel Kiame",
+"André Moreno"
+]
+},
+"USA": {
+"titulares": [
+"Afonso Sérgio",
+"Diogo Rodrigues",
+"Henrique Sequeira",
+"Rhuan Terra",
+"Tiago Brito",
+"Lucas Bridey",
+"João Ressurreição",
+"David Cabral",
+"Vavá",
+"Epifânio Cá",
+"Renildo Fonseca"
+],
+"suplentes": [
+"Jean Dasylva",
+"Edmilson Gomes",
+"Fábio Dieb",
+"João Raposo"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-grandolense-1-u.html"
+},
+{
+"j": 9,
+"data": "2026-12-09",
+"casa": "PAL",
+"fora": "AMO",
+"golos": [
+6,
+1
+],
+"campo": "Campo Cornélio Palma, Palmela",
+"arbitro": "Guilherme Pinto (Almada / Seixal)",
+"treinadores": [
+"Luís Conceição",
+"Jason Fortes"
+],
+"marcadores": [
+{
+"eq": "AMO",
+"nome": "Maximo Ryskal",
+"min": "13"
+},
+{
+"eq": "PAL",
+"nome": "Leonardo Pais",
+"min": "22"
+},
+{
+"eq": "PAL",
+"nome": "Rafael Alfredo",
+"min": "40"
+},
+{
+"eq": "PAL",
+"nome": "Leonardo Pais",
+"min": "62"
+},
+{
+"eq": "PAL",
+"nome": "William Fambé",
+"min": "68"
+},
+{
+"eq": "PAL",
+"nome": "Leonardo Pais",
+"min": "87"
+},
+{
+"eq": "PAL",
+"nome": "Leonardo Pais",
+"min": "90+3"
+}
+],
+"vermelhos": [],
+"onzes": {
+"PAL": {
+"titulares": [
+"José Marinheiro",
+"Rodrigo Vinagre",
+"Rafael Pascoal",
+"Miguel Manhita",
+"Diogo Vilela",
+"Rui Carreira",
+"Rafael Alfredo",
+"Duarte Rolo",
+"William Fambé",
+"Martim Osório",
+"Leonardo Pais"
+],
+"suplentes": [
+"Sérgio Pendão",
+"Francisco Almeida",
+"Helmut Ari",
+"Gonçalo Teixeira"
+]
+},
+"AMO": {
+"titulares": [
+"João Gonçalves",
+"Vicente Bronze",
+"Afonso Mouta",
+"Tiago Hub",
+"Jailson Sané",
+"Nelson Fernandes",
+"Júlio Lopes",
+"Rui Cruz",
+"Maximo Ryskal",
+"Afonso Henriques",
+"Elton Bessunha"
+],
+"suplentes": [
+"Francisco Caires",
+"Simão Tomaz",
+"Fábio Pina",
+"Leonardo Teixeira",
+"Tomás Gonçalves"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-palmelense-6-amora.html"
+},
+{
+"j": 9,
+"data": "2026-12-08",
+"casa": "PES",
+"fora": "LAG",
+"golos": [
+5,
+0
+],
+"campo": "Campo dos Pescadores, Costa de Caparica",
+"arbitro": "Orlando Coelho (Barreiro)",
+"treinadores": [
+"Nuno Ferreira",
+"Hugo Mira"
+],
+"marcadores": [
+{
+"eq": "PES",
+"nome": "João Picoto",
+"min": "20"
+},
+{
+"eq": "PES",
+"nome": "Gonçalo Cardoso",
+"min": "25"
+},
+{
+"eq": "PES",
+"nome": "Gildo Sambú",
+"min": "36"
+},
+{
+"eq": "PES",
+"nome": "Miguel Barbosa",
+"min": "46"
+},
+{
+"eq": "PES",
+"nome": "Bruninho",
+"min": "49"
+}
+],
+"vermelhos": [],
+"onzes": {
+"PES": {
+"titulares": [
+"Ilidio Santos",
+"João Picoto",
+"Gonçalo Cardoso",
+"Gildo Sambú",
+"Afonso Récio",
+"João Santos",
+"Gonçalo Dias",
+"Bruninho",
+"Jorge Matias",
+"Ricardo Nóbrega",
+"Miguel Barbosa"
+],
+"suplentes": [
+"Heta",
+"Guilherme Soças",
+"Leo Chão",
+"Gustavo Rodrigues",
+"Edmilson Baldé"
+]
+},
+"LAG": {
+"titulares": [
+"Diogo Silva",
+"Samuel Dias",
+"Miguel Fialho",
+"André Soares",
+"Rafael Pais",
+"Bruno Cipriano",
+"Diogo Nascimento",
+"Teotónio Costa",
+"Fabrício Izzo",
+"Rodrigo Paulino",
+"Martim Rocha"
+],
+"suplentes": [
+"Rodrigo Fero",
+"Diogo Varela",
+"Júlio Santos"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-pescadores-5.html"
+},
+{
+"j": 9,
+"data": "2026-12-09",
+"casa": "SEI",
+"fora": "CIN",
+"golos": [
+2,
+1
+],
+"campo": "Estádio Municipal do Bravo, Seixal",
+"arbitro": "Tiago Bolegas (Setúbal)",
+"treinadores": [
+"Tiago Correia",
+"Alfredo Lopes"
+],
+"marcadores": [
+{
+"eq": "SEI",
+"nome": "Rui Társio",
+"min": "1"
+},
+{
+"eq": "CIN",
+"nome": "Rúben Santos",
+"min": "12"
+},
+{
+"eq": "SEI",
+"nome": "Rodrigo Vicente",
+"min": null
+}
+],
+"vermelhos": [],
+"onzes": {
+"SEI": {
+"titulares": [
+"Tiago Jota",
+"Fábio Freitas",
+"Fábio Delgado",
+"Rui Correia",
+"Francisco Regala",
+"Lucas Augusto",
+"Pedro Costa",
+"Rodrigo Vicente",
+"Cristiano Quaresma",
+"Rui Társio",
+"Alex Graça"
+],
+"suplentes": [
+"Leonildo Ceita",
+"Zack Lejeune",
+"Nilson Martins",
+"Sílvio Pinto"
+]
+},
+"CIN": {
+"titulares": [
+"Afonso Pereira",
+"Guilherme Santos",
+"Pedro Rodrigues",
+"André Nunes",
+"Rúben Santos",
+"Guilherme Nobre",
+"João Alves",
+"Arthur Medeiros",
+"Leonardo Paulino",
+"Martim Seca",
+"Tomás Massacote"
+],
+"suplentes": [
+"Tiago Silva",
+"Bruno Costa",
+"Bernardo Evaristo",
+"João Rodrigues"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-seixal-2-com.html",
+"nota": "A ficha não indica o minuto do golo de Rodrigo Vicente (foi na 1.ª parte)."
+},
+{
+"j": 9,
+"data": "2026-12-08",
+"casa": "VGA",
+"fora": "MOI",
+"golos": [
+0,
+3
+],
+"campo": "Estádio Municipal, Sines",
+"arbitro": "João Soares (Barreiro)",
+"treinadores": [
+"Paulo Silva",
+"Hugo Ferreira"
+],
+"marcadores": [
+{
+"eq": "MOI",
+"nome": "Martim Cardoso",
+"min": "24"
+},
+{
+"eq": "MOI",
+"nome": "Martim Cardoso",
+"min": "45+1"
+},
+{
+"eq": "MOI",
+"nome": "Rodrigo Nascimento",
+"min": "67"
+}
+],
+"vermelhos": [],
+"onzes": {
+"VGA": {
+"titulares": [
+"Cedric Lopes",
+"Valdir Silva",
+"Jairo Souza",
+"Daniel Santos",
+"André Trindade",
+"Sandro Conceição",
+"Gonçalo Torpes",
+"João Oliveira",
+"Modou Samb",
+"Edi Silva",
+"João Gonçalves"
+],
+"suplentes": [
+"Alexandro Gomes",
+"António Ribeiro",
+"Filipe Ribeiro",
+"Jefri Soares",
+"Pedro Sousa"
+]
+},
+"MOI": {
+"titulares": [
+"João Crespo",
+"Felipe Amaral",
+"José Custódio",
+"Miguel Matoso",
+"Paulo Arsénio",
+"David Silva",
+"Pedro Oliveira",
+"Leonardo Leiro",
+"João Custódio",
+"Martim Cardoso",
+"Rodrigo Nascimento"
+],
+"suplentes": [
+"Ruan Souza",
+"Miguel Ferreira",
+"Diogo Maria",
+"Cajó",
+"Heleno Augusto"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-v-gama-0-moitense-3.html"
+},
+{
+"j": 10,
+"data": "2026-12-06",
+"casa": "AMO",
+"fora": "GRA",
+"golos": [
+0,
+1
+],
+"campo": "Parque do Serrado, Amora",
+"arbitro": "Miguel Bento (Pinhal Novo)",
+"treinadores": [
+"Jason Fortes",
+"Nuno Pinto"
+],
+"marcadores": [
+{
+"eq": "GRA",
+"nome": "Fernando Pira",
+"min": "29"
+}
+],
+"vermelhos": [],
+"onzes": {
+"AMO": {
+"titulares": [
+"João Gonçalves",
+"Tiago Hub",
+"Afonso Mouta",
+"Vicente Bronze",
+"Diego Nelson",
+"Júlio Lopes",
+"Jailson Sané",
+"Rui Cruz",
+"Afonso Henriques",
+"Rafael Coelho",
+"Maximo Ryskal"
+],
+"suplentes": [
+"Francisco Caires",
+"Tomás Gonçalves",
+"Enzo Gomes",
+"David Vital",
+"Simão Tomaz"
+]
+},
+"GRA": {
+"titulares": [
+"Ricardo Gonçalves",
+"Alexandre Gonçalves",
+"Fernando Pira",
+"Júnior",
+"Tomás Jesus",
+"Afonso Costa",
+"Telmo Tavares",
+"Rodrigo Mira",
+"Simão Sardinha",
+"Rafael Cândido",
+"Alexandre Batista"
+],
+"suplentes": [
+"Alisson Silva",
+"Leandro Alves",
+"Ricky",
+"Martim Casimiro",
+"Flávio Amaro"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-amora-b-0.html"
+},
+{
+"j": 10,
+"data": "2026-12-06",
+"casa": "BAR",
+"fora": "SEI",
+"golos": [
+2,
+1
+],
+"campo": "Campo da Verderena, Barreiro",
+"arbitro": "Bruno Silva (Barreiro)",
+"treinadores": [
+"Martins Ventura",
+"Tiago Correia"
+],
+"marcadores": [
+{
+"eq": "BAR",
+"nome": "João Bandeira",
+"min": "10",
+"tipo": "gp"
+},
+{
+"eq": "BAR",
+"nome": "João Bandeira",
+"min": "55"
+},
+{
+"eq": "SEI",
+"nome": "Zack Lejeune",
+"min": "83"
+}
+],
+"vermelhos": [],
+"onzes": {
+"BAR": {
+"titulares": [
+"Diogo Almeida",
+"Calilo Cissé",
+"Matheus Carvalho",
+"Guilherme Candeias",
+"Pedro José",
+"Marcelino Sá",
+"Ezio Pinto",
+"Ricardo Canário",
+"Danilson Veiga",
+"João Bandeira",
+"Wender Mafra"
+],
+"suplentes": [
+"Daniel Pecena",
+"João Ratinho",
+"Tiago Nunes",
+"Tomás Gutierres",
+"Miguel Hernandez"
+]
+},
+"SEI": {
+"titulares": [
+"Tiago Jota",
+"Fábio Freitas",
+"Fábio Delgado",
+"Rui Correia",
+"Leonildo Ceita",
+"Francisco Regala",
+"Lucas Augusto",
+"Pedro Costa",
+"Rodrigo Vicente",
+"Cristiano Quaresma",
+"Gonçalo Martins"
+],
+"suplentes": [
+"Zack Lejeune",
+"Rui Társio",
+"Nilson Martins",
+"Sílvio Pinto",
+"Alex Graça"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-barreirense-2.html"
+},
+{
+"j": 10,
+"data": "2026-12-06",
+"casa": "CIN",
+"fora": "PAL",
+"golos": [
+3,
+2
+],
+"campo": "Campo da Bela Vista, Setúbal",
+"arbitro": "Duarte Arroja (Barreiro)",
+"treinadores": [
+"Alfredo Lopes",
+"Luís Conceição"
+],
+"marcadores": [
+{
+"eq": "CIN",
+"nome": "Tomás Massacote",
+"min": "22"
+},
+{
+"eq": "PAL",
+"nome": "Leonardo Pereira",
+"min": "40"
+},
+{
+"eq": "CIN",
+"nome": "Tomás Massacote",
+"min": "45+1",
+"tipo": "gp"
+},
+{
+"eq": "PAL",
+"nome": "William Fambé",
+"min": "49"
+},
+{
+"eq": "CIN",
+"nome": "Tomás Massacote",
+"min": "64",
+"tipo": "gp"
+}
+],
+"vermelhos": [],
+"onzes": {
+"CIN": {
+"titulares": [
+"Thierry Costa",
+"Guilherme Santos",
+"Pedro Rodrigues",
+"André Nunes",
+"Rúben Santos",
+"Arthur Medeiros",
+"Guilherme Nobre",
+"João Alves",
+"Tomás Massacote",
+"Martim Seca",
+"Leonardo Paulino"
+],
+"suplentes": [
+"Joel Gomes",
+"Bernardo Evaristo",
+"Bruno Costa",
+"Afonso Mendes",
+"Tiago Silva"
+]
+},
+"PAL": {
+"titulares": [
+"José Marinheiro",
+"Rodrigo Vinagre",
+"Rafael Pascoal",
+"Miguel Manhita",
+"Diogo Vilela",
+"Rui Carreira",
+"Rafael Alfredo",
+"Diogo Mendes",
+"William Fambé",
+"António Pereira",
+"Leonardo Pereira"
+],
+"suplentes": [
+"Martim Osório",
+"Sérgio Pendão",
+"Helmut Ari",
+"Afonso Machado",
+"Duarte Rolo"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-com-industria-3.html"
+},
+{
+"j": 10,
+"data": "2026-12-06",
+"casa": "CPI",
+"fora": "VGA",
+"golos": [
+2,
+0
+],
+"campo": "Estádio Municipal José Martins Vieira, Cova da Piedade",
+"arbitro": "Pedro Ferreira (Setúbal)",
+"treinadores": [
+"Henrique Silva",
+"Paulo Silva"
+],
+"marcadores": [
+{
+"eq": "CPI",
+"nome": null,
+"min": "18",
+"tipo": "ag"
+},
+{
+"eq": "CPI",
+"nome": "Luís Leal",
+"min": "53"
+}
+],
+"vermelhos": [],
+"onzes": {
+"CPI": {
+"titulares": [
+"Petterson Santos",
+"Daniel Carvalha",
+"Afonso Correia",
+"Simão Nunes",
+"Ricardo Fernandes",
+"Tiago Feiteira",
+"Luís Oliveira",
+"Vasco Ramalho",
+"Duarte Ramos",
+"Hugo Sousa",
+"Luís Leal"
+],
+"suplentes": [
+"França",
+"Fernando Rufino",
+"Lourenço Sousa",
+"Guilherme Correia",
+"Flávio Moniz"
+]
+},
+"VGA": {
+"titulares": [
+"Cedric Lopes",
+"Valdir Silva",
+"Jairo Souza",
+"Daniel Santos",
+"Manuel Guerreiro",
+"Sandro Conceição",
+"João Oliveira",
+"Modou Samb",
+"António Ribeiro",
+"Filipe Ribeiro",
+"Edi Silva"
+],
+"suplentes": [
+"Vasco Fernandes",
+"João Gonçalves",
+"André Trindade",
+"Luís Pereira"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-c-piedade-2-v-gama.html"
+},
+{
+"j": 10,
+"data": "2026-12-06",
+"casa": "LAG",
+"fora": "CHA",
+"golos": [
+0,
+2
+],
+"campo": "Campo Adelino Cais Esteves, Lagameças",
+"arbitro": "André Dias (Setúbal)",
+"treinadores": [
+"Hugo Mira",
+"Ricardo Aires"
+],
+"marcadores": [
+{
+"eq": "CHA",
+"nome": "Hugo Letras",
+"min": "50"
+},
+{
+"eq": "CHA",
+"nome": "David Barroso",
+"min": "66"
+}
+],
+"vermelhos": [],
+"onzes": {
+"LAG": {
+"titulares": [
+"Gonçalo Saraiva",
+"Samuel Dias",
+"André Soares",
+"André Moreira",
+"Rodrigo Fero",
+"Teotónio Costa",
+"Rodrigo Paulino",
+"Francisco Nunes",
+"Diogo Nascimento",
+"Santiago Dias",
+"Bruno Cipriano"
+],
+"suplentes": [
+"Rafael Pais",
+"Martim Rocha",
+"Euler Gerónimo",
+"Diogo Varela",
+"Miguel Fialho"
+]
+},
+"CHA": {
+"titulares": [
+"Afonso Teixeira",
+"Tiago Mendes",
+"Diogo Camões",
+"Afonso Longa",
+"Mário Gomes",
+"Diogo Oliveira",
+"Duarte Raposo",
+"David Fortuna",
+"Bruno Pinheiro",
+"Hugo Letras",
+"Izaque Ruas"
+],
+"suplentes": [
+"Rodrigo António",
+"David Barroso",
+"Diogo Lopes",
+"Kelson Abreu",
+"Gustavo Naia"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-lagamecas-0.html"
+},
+{
+"j": 10,
+"data": "2026-12-06",
+"casa": "MOI",
+"fora": "CMO",
+"golos": [
+2,
+2
+],
+"campo": "Juncal Desportos, Moita",
+"arbitro": "Tomás Pissarra (Barreiro)",
+"treinadores": [
+"Hugo Ferreira",
+"Hélio Pinto"
+],
+"marcadores": [
+{
+"eq": "CMO",
+"nome": "Fábio Marinheiro",
+"min": "4"
+},
+{
+"eq": "MOI",
+"nome": "Cajó",
+"min": "9"
+},
+{
+"eq": "MOI",
+"nome": "Cajó",
+"min": "22"
+},
+{
+"eq": "CMO",
+"nome": "Ivan Reis",
+"min": "71"
+}
+],
+"vermelhos": [
+{
+"eq": "CMO",
+"nome": "Santiago Furtado",
+"min": "88"
+}
+],
+"onzes": {
+"MOI": {
+"titulares": [
+"João Crespo",
+"Felipe Amaral",
+"Paulo Arsénio",
+"José Custódio",
+"Miguel Matoso",
+"Leonardo Leiro",
+"João Custódio",
+"Pedro Oliveira",
+"David Silva",
+"Cajó",
+"Martim Cardoso"
+],
+"suplentes": [
+"Tiago Neves",
+"João Gomes",
+"Diogo Maria",
+"Ruan Ribeiro",
+"Rafael Delgado"
+]
+},
+"CMO": {
+"titulares": [
+"Diogo Arreigota",
+"Miguel Pinéu",
+"Gabriel Piçarra",
+"Fábio Marinheiro",
+"Santiago Furtado",
+"Gui Oliveira",
+"Tiago Miguel",
+"Miguel Loureiro",
+"João Moura",
+"Luís Elói",
+"Ivan Reis"
+],
+"suplentes": [
+"Alessio Omrani",
+"Tomás Barbeiro",
+"Pedro Rodrigues"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-moitense-2-co.html"
+},
+{
+"j": 10,
+"data": "2026-12-06",
+"casa": "SES",
+"fora": "ALF",
+"golos": [
+2,
+1
+],
+"campo": "Estádio Vila Amália, Sesimbra",
+"arbitro": "Gonçalo Veríssimo (Setúbal)",
+"treinadores": [
+"Duarte Jorge",
+"Edu Machado"
+],
+"marcadores": [
+{
+"eq": "SES",
+"nome": "David Dias",
+"min": "5"
+},
+{
+"eq": "SES",
+"nome": "André Gomes",
+"min": "33"
+},
+{
+"eq": "ALF",
+"nome": "Dan Costa",
+"min": "77"
+}
+],
+"vermelhos": [],
+"onzes": {
+"SES": {
+"titulares": [
+"Gonçalo Costa",
+"David Dias",
+"Nelson Cruz",
+"João Carmo",
+"Marco Lopes",
+"Francisco Sénica",
+"Bernardo Soares",
+"João Louro",
+"João Pereira",
+"Hugo Caeiro",
+"André Gomes"
+],
+"suplentes": [
+"Lourenço Aires",
+"Rodrigo Afonso",
+"Pedro Teixeira",
+"Miguel Junqueira"
+]
+},
+"ALF": {
+"titulares": [
+"Rafael Farinha",
+"Tiago Duarte",
+"Henrique Rosa",
+"Hernâni Aguiar",
+"Paulo Mendes",
+"Dan Costa",
+"Miguel Gatinho",
+"Micael Pereira",
+"Iuri Gonçalves",
+"Alexandre Parada",
+"Rodrigo Duarte"
+],
+"suplentes": [
+"Manuel Ezequiel",
+"Diogo Galvão",
+"Jorge Polido",
+"Tiago Silva",
+"Rodrigo Costa"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-sesimbra-2-alfarim.html"
+},
+{
+"j": 10,
+"data": "2026-12-06",
+"casa": "USA",
+"fora": "PES",
+"golos": [
+0,
+0
+],
+"campo": "Campo Miróbriga, Santiago do Cacém",
+"arbitro": "Joel Martins (Pinhal Novo)",
+"treinadores": [
+"João Nunes",
+"Nuno Ferreira"
+],
+"marcadores": [],
+"vermelhos": [],
+"onzes": {
+"USA": {
+"titulares": [
+"Afonso Sérgio",
+"João Vítor",
+"Henrique Sequeira",
+"Rhuan Terra",
+"Tiago Brito",
+"Luís Andrade",
+"Lucas Bridey",
+"Diogo Rodrigues",
+"Epifânio Cá",
+"David Cabral",
+"Vavá"
+],
+"suplentes": [
+"Jean Dasylva",
+"Samba Landim",
+"Renildo Fonseca",
+"Fábio Dieb",
+"Edmilson Gomes"
+]
+},
+"PES": {
+"titulares": [
+"Rúben Cruz",
+"Jorge Matias",
+"João Santos",
+"Gonçalo Jorge",
+"Heta",
+"Guilherme Soças",
+"Gustavo Rodrigues",
+"Bruninho",
+"Leo Chão",
+"Gonçalo Dias",
+"Gonçalo Cardoso"
+],
+"suplentes": [
+"Ricardo Nóbrega",
+"Tomás Silva",
+"Afonso Récio"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-u-santiago-0.html"
+},
+{
+"j": 11,
+"data": "2026-12-13",
+"casa": "ALF",
+"fora": "MOI",
+"golos": [
+2,
+1
+],
+"campo": "Complexo Desportivo, Alfarim",
+"arbitro": "Tiago Salteiro (Lisboa)",
+"treinadores": [
+"Edu Machado",
+"Hugo Ferreira"
+],
+"marcadores": [
+{
+"eq": "MOI",
+"nome": "Martim Cardoso",
+"min": "18",
+"tipo": "gp"
+},
+{
+"eq": "ALF",
+"nome": "Rodrigo Duarte",
+"min": "35"
+},
+{
+"eq": "ALF",
+"nome": "Manuel Ezequiel",
+"min": "80"
+}
+],
+"vermelhos": [],
+"onzes": {
+"ALF": {
+"titulares": [
+"Rafael Farinha",
+"Tiago Duarte",
+"Henrique Rosa",
+"Hernâni Aguiar",
+"Henrique Ezequiel",
+"Manuel Ezequiel",
+"Dan Costa",
+"Tiago Silva",
+"Micael Pereira",
+"Rodrigo Duarte",
+"Diogo Galvão"
+],
+"suplentes": [
+"Martim Sousa",
+"Paulo Mendes",
+"Iuri Gonçalves",
+"João Capítulo"
+]
+},
+"MOI": {
+"titulares": [
+"João Crespo",
+"Felipe Amaral",
+"Ruan Ribeiro",
+"Miguel Matoso",
+"Paulo Arsénio",
+"David Silva",
+"Pedro Oliveira",
+"Leonardo Leiro",
+"João Custódio",
+"Martim Cardoso",
+"Cajó"
+],
+"suplentes": [
+"Tiago Neves",
+"Rodrigo Nascimento",
+"Diogo Maria",
+"João Gomes",
+"Miguel Ferreira"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-alfarim-2-moitense.html"
+},
+{
+"j": 11,
+"data": "2026-12-13",
+"casa": "CMO",
+"fora": "CPI",
+"golos": [
+2,
+1
+],
+"campo": "Campo da Liberdade, Montijo",
+"arbitro": "Leandro Ribeiro (Almada / Seixal)",
+"treinadores": [
+"Hélio Pinto",
+"Henrique Silva"
+],
+"marcadores": [
+{
+"eq": "CMO",
+"nome": "Ivan Reis",
+"min": "42"
+},
+{
+"eq": "CMO",
+"nome": "Gabriel Piçarra",
+"min": "60"
+},
+{
+"eq": "CPI",
+"nome": "André Pimenta",
+"min": "87"
+}
+],
+"vermelhos": [
+{
+"eq": "CMO",
+"nome": "Duarte Ferreira",
+"min": "85"
+}
+],
+"onzes": {
+"CMO": {
+"titulares": [
+"Diogo Arreigota",
+"Duarte Ferreira",
+"Gabriel Piçarra",
+"Rafael Borges",
+"Santiago Furtado",
+"Miguel Loureiro",
+"Tomás Barbeiro",
+"Gui Oliveira",
+"Luís Elói",
+"João Moura",
+"Ivan Reis"
+],
+"suplentes": [
+"André Araújo",
+"Alessio Omrani",
+"Gustavo Santo"
+]
+},
+"CPI": {
+"titulares": [
+"Petterson Santos",
+"Tiago Feiteira",
+"Vasco Ramalho",
+"Hugo Sousa",
+"Daniel Carvalha",
+"Luís Leal",
+"Luís Oliveira",
+"Afonso Correia",
+"Duarte Ramos",
+"Simão Nunes",
+"Ricardo Fernandes"
+],
+"suplentes": [
+"André Pimenta",
+"Lourenço Sousa",
+"Pedro Francisco",
+"Gonçalo Pinto",
+"Guilherme Correia"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-co-montijo-2-c.html"
+},
+{
+"j": 11,
+"data": "2026-12-13",
+"casa": "GRA",
+"fora": "CIN",
+"golos": [
+0,
+1
+],
+"campo": "Estádio Municipal, Grândola",
+"arbitro": "Tomás Dias (Almada / Seixal)",
+"treinadores": [
+"Nuno Pinto",
+"Alfredo Lopes"
+],
+"marcadores": [
+{
+"eq": "CIN",
+"nome": "André Nunes",
+"min": "40"
+}
+],
+"vermelhos": [
+{
+"eq": "CIN",
+"nome": "Afonso Pereira",
+"min": "82"
+}
+],
+"onzes": {
+"GRA": {
+"titulares": [
+"Alisson Silva",
+"Alexandre Gonçalves",
+"Fernando Pira",
+"Júnior",
+"Simão Sardinha",
+"Leandro Alves",
+"Afonso Costa",
+"Rodrigo Mira",
+"Martim Casimiro",
+"Alexandre Batista",
+"Ricky"
+],
+"suplentes": [
+"Rafael Cândido",
+"Flávio Amaro",
+"André Moreno",
+"Mandit Singh"
+]
+},
+"CIN": {
+"titulares": [
+"Thierry Costa",
+"Guilherme Santos",
+"André Nunes",
+"Rúben Santos",
+"João Rodrigues",
+"Arthur Medeiros",
+"João Alves",
+"Pedro Rodrigues",
+"Joel Gomes",
+"Bruno Costa",
+"Leonardo Paulino"
+],
+"suplentes": [
+"Martim Seca",
+"Tomás Massacote",
+"Bernardo Evaristo",
+"Afonso Mendes"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-grandolense-0-com.html"
+},
+{
+"j": 11,
+"data": "2026-12-13",
+"casa": "PAL",
+"fora": "BAR",
+"golos": [
+2,
+0
+],
+"campo": "Campo Cornélio Palma, Palmela",
+"arbitro": "Pedro Modesto (Setúbal)",
+"treinadores": [
+"Luís Conceição",
+"Martins Ventura"
+],
+"marcadores": [
+{
+"eq": "PAL",
+"nome": "Martim Osório",
+"min": "35"
+},
+{
+"eq": "PAL",
+"nome": "Leonardo Pais",
+"min": "59"
+}
+],
+"vermelhos": [],
+"onzes": {
+"PAL": {
+"titulares": [
+"José Marinheiro",
+"Rodrigo Vinagre",
+"Rafael Pascoal",
+"Miguel Manhita",
+"Diogo Vilela",
+"Sérgio Pendão",
+"Rafael Alfredo",
+"William Fambé",
+"Martim Osório",
+"Duarte Rolo",
+"Leonardo Pais"
+],
+"suplentes": [
+"Francisco Almeida",
+"Gonçalo Teixeira",
+"Helmut Ari",
+"António Pereira",
+"Beymer Candoque"
+]
+},
+"BAR": {
+"titulares": [
+"Daniel Pecena",
+"Marcelino Sá",
+"Tomás Gutierres",
+"João Bandeira",
+"Miguel Hernandez",
+"Danilson Veiga",
+"Tiago Nunes",
+"Ezio Pinto",
+"Iero Seidi",
+"Pedro José",
+"Ricardo Canário"
+],
+"suplentes": [
+"Rodrigo Loureiro"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-palmelense-2.html"
+},
+{
+"j": 11,
+"data": "2026-12-13",
+"casa": "PES",
+"fora": "CHA",
+"golos": [
+2,
+2
+],
+"campo": "Campo dos Pescadores, Costa de Caparica",
+"arbitro": "André Pessoa (Setúbal)",
+"treinadores": [
+"Nuno Ferreira",
+"Ricardo Aires"
+],
+"marcadores": [
+{
+"eq": "CHA",
+"nome": "David Barroso",
+"min": "20"
+},
+{
+"eq": "PES",
+"nome": "Gonçalo Cardoso",
+"min": "35"
+},
+{
+"eq": "PES",
+"nome": "Leo Chão",
+"min": "64"
+},
+{
+"eq": "CHA",
+"nome": "Afonso Longa",
+"min": "80"
+}
+],
+"vermelhos": [],
+"onzes": {
+"PES": {
+"titulares": [
+"Rúben Cruz",
+"Jorge Matias",
+"Gonçalo Jorge",
+"João Santos",
+"Heta",
+"Gustavo Rodrigues",
+"Guilherme Soças",
+"Leo Chão",
+"Gonçalo Dias",
+"Gonçalo Cardoso",
+"Bruninho"
+],
+"suplentes": [
+"Afonso Récio",
+"Gildo Sambú",
+"Miguel Barbosa"
+]
+},
+"CHA": {
+"titulares": [
+"Afonso Teixeira",
+"Tiago Mendes",
+"Diogo Camões",
+"Pedro Lopes",
+"Guilherme Sampaio",
+"Duarte Raposo",
+"David Fortuna",
+"Diogo Lopes",
+"Bruno Pinheiro",
+"David Barroso",
+"Hugo Letras"
+],
+"suplentes": [
+"Gustavo Naia",
+"Afonso Longa",
+"Rodrigo António",
+"Mário Gomes"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-pescadores-2.html"
+},
+{
+"j": 11,
+"data": "2026-12-13",
+"casa": "SEI",
+"fora": "SES",
+"golos": [
+1,
+0
+],
+"campo": "Estádio Municipal do Bravo, Seixal",
+"arbitro": "Tiago Baptista (Almada / Seixal)",
+"treinadores": [
+"Tiago Correia",
+"Duarte Jorge"
+],
+"marcadores": [
+{
+"eq": "SEI",
+"nome": "Zack Lejeune",
+"min": "90+5"
+}
+],
+"vermelhos": [
+{
+"eq": "SEI",
+"nome": "Pedro Costa",
+"min": "61"
+},
+{
+"eq": "SES",
+"nome": "Tiago Santos",
+"min": "3"
+}
+],
+"onzes": {
+"SEI": {
+"titulares": [
+"Tiago Jota",
+"Tomás Constantino",
+"Fábio Delgado",
+"Rui Correia",
+"Leonildo Ceita",
+"Francisco Regala",
+"Lucas Augusto",
+"Pedro Costa",
+"Cristiano Quaresma",
+"Rui Társio",
+"Rodrigo Vicente"
+],
+"suplentes": [
+"Sílvio Pinto",
+"Nilson Martins",
+"Zack Lejeune"
+]
+},
+"SES": {
+"titulares": [
+"Tiago Santos",
+"Bernardo Ahumada",
+"David Dias",
+"Nelson Cruz",
+"Lourenço Aires",
+"André Gomes",
+"Miguel Junqueira",
+"Eric Silva",
+"João Louro",
+"Marco Lopes",
+"Pedro Teixeira"
+],
+"suplentes": [
+"Gonçalo Costa",
+"Francisco Sénica",
+"Hugo Caeiro",
+"João Carmo",
+"Emanuel Cá"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-seixal-1-sesimbra-0.html"
+},
+{
+"j": 11,
+"data": "2026-12-13",
+"casa": "USA",
+"fora": "AMO",
+"golos": [
+3,
+1
+],
+"campo": "Campo Miróbriga, Santiago do Cacém",
+"arbitro": "Tiago Bolegas (Setúbal)",
+"treinadores": [
+"João Nunes",
+"Jason Fortes"
+],
+"marcadores": [
+{
+"eq": "USA",
+"nome": "Lucas Bridey",
+"min": "6"
+},
+{
+"eq": "USA",
+"nome": "Rhuan Terra",
+"min": "45",
+"tipo": "gp"
+},
+{
+"eq": "USA",
+"nome": "Samba Landim",
+"min": "56"
+},
+{
+"eq": "AMO",
+"nome": "Elton Bessunha",
+"min": "75"
+}
+],
+"vermelhos": [],
+"onzes": {
+"USA": {
+"titulares": [
+"Afonso Sérgio",
+"Rhuan Terra",
+"Tiago Brito",
+"Henrique Sequeira",
+"Lucas Bridey",
+"Edmilson Gomes",
+"Vavá",
+"Diogo Rodrigues",
+"Renildo Fonseca",
+"David Cabral",
+"Shélcio Balbúrdio"
+],
+"suplentes": [
+"Samba Landim",
+"Fábio Dieb",
+"Jean Dasylva",
+"Manuel Godinho",
+"Epifânio Cá"
+]
+},
+"AMO": {
+"titulares": [
+"Rodrigo Salvador",
+"Diogo Ramos",
+"Afonso Mouta",
+"Tiago Hub",
+"Fábio Pina",
+"Nelson Fernandes",
+"Júlio Lopes",
+"Francisco Caires",
+"Diogo Baldé",
+"Enzo Gomes",
+"Simão Tomaz"
+],
+"suplentes": [
+"Maximo Ryskal",
+"Elton Bessunha",
+"Vicente Bronze",
+"Rui Cruz",
+"Afonso Henriques"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-u-santiago-3-amora.html"
+},
+{
+"j": 11,
+"data": "2026-12-13",
+"casa": "VGA",
+"fora": "LAG",
+"golos": [
+3,
+0
+],
+"campo": "Estádio Municipal, Sines",
+"arbitro": "Tomás Silva (Pinhal Novo)",
+"treinadores": [
+"Paulo Silva",
+"Hugo Mira"
+],
+"marcadores": [
+{
+"eq": "VGA",
+"nome": "António Ribeiro",
+"min": "5"
+},
+{
+"eq": "VGA",
+"nome": "Modou Samb",
+"min": "37"
+},
+{
+"eq": "VGA",
+"nome": "Filipe Ribeiro",
+"min": "45+1"
+}
+],
+"vermelhos": [],
+"onzes": {
+"VGA": {
+"titulares": [
+"Ricardo Cruz",
+"Valdir Silva",
+"Daniel Santos",
+"André Trindade",
+"Sandro Conceição",
+"Alexandro Gomes",
+"João Oliveira",
+"Modou Samb",
+"António Ribeiro",
+"Filipe Ribeiro",
+"Edi Silva"
+],
+"suplentes": [
+"Vasco Fernandes",
+"Pedro Sousa",
+"Jefri Soares",
+"João Gonçalves"
+]
+},
+"LAG": {
+"titulares": [
+"Gonçalo Saraiva",
+"André Moreira",
+"Diogo Varela",
+"André Soares",
+"Rafael Pais",
+"Bruno Cipriano",
+"Diogo Nascimento",
+"Teotónio Costa",
+"Fabrício Izzo",
+"Rodrigo Paulino",
+"Martim Rocha"
+],
+"suplentes": [
+"Miguel Fialho",
+"Euler Gerónimo",
+"Santiago Dias",
+"Júlio Santos"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-v-gama-3-lagamecas.html"
+},
+{
+"j": 12,
+"data": "2026-12-20",
+"casa": "AMO",
+"fora": "PES",
+"golos": [
+1,
+2
+],
+"campo": "Parque do Serrado, Amora",
+"arbitro": "Rodrigo Esteves (Almada / Seixal)",
+"treinadores": [
+"Jason Fortes",
+"Nuno Ferreira"
+],
+"marcadores": [
+{
+"eq": "PES",
+"nome": "Bruninho",
+"min": "30"
+},
+{
+"eq": "AMO",
+"nome": "Tiago Hub",
+"min": "54"
+},
+{
+"eq": "PES",
+"nome": "Bruninho",
+"min": "68"
+}
+],
+"vermelhos": [
+{
+"eq": "PES",
+"nome": "Afonso Récio",
+"min": "90+5"
+}
+],
+"onzes": {
+"AMO": {
+"titulares": [
+"João Gonçalves",
+"Diego Nelson",
+"Tomás Gonçalves",
+"Tiago Hub",
+"Afonso Mouta",
+"Vicente Bronze",
+"Francisco Caires",
+"Jailson Sané",
+"Júlio Lopes",
+"Diogo Baldé",
+"Maximo Ryskal"
+],
+"suplentes": [
+"Fábio Pina",
+"Elton Bessunha",
+"Martim Horta",
+"Riaan Araújo",
+"Afonso Henriques"
+]
+},
+"PES": {
+"titulares": [
+"Rúben Cruz",
+"Jorge Matias",
+"Gonçalo Jorge",
+"João Santos",
+"Heta",
+"Gonçalo Monteiro",
+"Guilherme Soças",
+"Bruninho",
+"Gonçalo Cardoso",
+"Gonçalo Dias",
+"Leo Chão"
+],
+"suplentes": [
+"Afonso Récio",
+"Miguel Barbosa",
+"João Picoto",
+"João Neves"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-amora-b-1.html"
+},
+{
+"j": 12,
+"data": "2026-12-20",
+"casa": "BAR",
+"fora": "GRA",
+"golos": [
+1,
+0
+],
+"campo": "Campo da Verderena, Barreiro",
+"arbitro": "Joel Martins (Pinhal Novo)",
+"treinadores": [
+"Luís Manuel",
+"Nuno Pinto"
+],
+"marcadores": [
+{
+"eq": "BAR",
+"nome": "Rodrigo Loureiro",
+"min": "90+6"
+}
+],
+"vermelhos": [
+{
+"eq": "BAR",
+"nome": "João Bandeira",
+"min": "41"
+}
+],
+"onzes": {
+"BAR": {
+"titulares": [
+"Diogo Almeida",
+"Iero Seidi",
+"Guilherme Candeias",
+"Tiago Nunes",
+"Ezio Pinto",
+"Marcelino Sá",
+"Pedro José",
+"Ricardo Canário",
+"Miguel Hernandez",
+"João Bandeira",
+"Danilson Veiga"
+],
+"suplentes": [
+"Calilo Cissé",
+"Rodrigo Loureiro",
+"Salvador Martins"
+]
+},
+"GRA": {
+"titulares": [
+"Alisson Silva",
+"Alexandre Gonçalves",
+"Fernando Pira",
+"Rodrigo Mira",
+"Tomás Jesus",
+"Afonso Costa",
+"Leandro Alves",
+"Simão Sardinha",
+"Martim Casimiro",
+"Alexandre Batista",
+"Ricky"
+],
+"suplentes": [
+"Gonçalo Batista",
+"Rafael Cândido",
+"Diogo Louro",
+"Flávio Amaro"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-barreirense-1.html"
+},
+{
+"j": 12,
+"data": "2026-12-20",
+"casa": "CHA",
+"fora": "VGA",
+"golos": [
+1,
+1
+],
+"campo": "Campo do Cassapo, Charneca de Caparica",
+"arbitro": "Henrique Carvalho (Almada / Seixal)",
+"treinadores": [
+"Ricardo Aires",
+"Paulo Silva"
+],
+"marcadores": [
+{
+"eq": "CHA",
+"nome": "Hugo Letras",
+"min": "36"
+},
+{
+"eq": "VGA",
+"nome": "Sandro Conceição",
+"min": "90+6"
+}
+],
+"vermelhos": [],
+"onzes": {
+"CHA": {
+"titulares": [
+"Afonso Teixeira",
+"Duarte Raposo",
+"Tiago Mendes",
+"Diogo Camões",
+"Bruno Pinheiro",
+"Rodrigo António",
+"David Fortuna",
+"David Barroso",
+"Pedro Lopes",
+"Afonso Longa",
+"Hugo Letras"
+],
+"suplentes": [
+"Diogo Oliveira",
+"Kelson Abreu",
+"Gustavo Naia"
+]
+},
+"VGA": {
+"titulares": [
+"Cedric Lopes",
+"Valdir Silva",
+"Daniel Santos",
+"André Trindade",
+"Sandro Conceição",
+"Alexandro Gomes",
+"João Oliveira",
+"Modou Samb",
+"António Ribeiro",
+"Filipe Ribeiro",
+"Edi Silva"
+],
+"suplentes": [
+"Jefri Soares",
+"Gonçalo Torpes",
+"João Gonçalves",
+"Ali Echhabi",
+"Vasco Fernandes"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-charneca-1-v-gama-1.html"
+},
+{
+"j": 12,
+"data": "2026-12-20",
+"casa": "CIN",
+"fora": "USA",
+"golos": [
+2,
+1
+],
+"campo": "Campo da Bela Vista, Setúbal",
+"arbitro": "Gonçalo Silva Nunes (Lisboa)",
+"treinadores": [
+"Alfredo Lopes",
+"João Nunes"
+],
+"marcadores": [
+{
+"eq": "CIN",
+"nome": "Tomás Massacote",
+"min": "43"
+},
+{
+"eq": "CIN",
+"nome": "Rúben Santos",
+"min": "79",
+"tipo": "gp"
+},
+{
+"eq": "USA",
+"nome": "Epifânio Cá",
+"min": "90+4"
+}
+],
+"vermelhos": [],
+"onzes": {
+"CIN": {
+"titulares": [
+"Thierry Costa",
+"Guilherme Santos",
+"Pedro Rodrigues",
+"André Nunes",
+"Rúben Santos",
+"João Alves",
+"João Rodrigues",
+"Bernardo Nunes",
+"Martim Seca",
+"Tomás Massacote",
+"Leonardo Paulino"
+],
+"suplentes": [
+"Joel Gomes",
+"Bruno Costa",
+"Guilherme Nobre",
+"Afonso Mendes"
+]
+},
+"USA": {
+"titulares": [
+"Afonso Sérgio",
+"Diogo Rodrigues",
+"Henrique Sequeira",
+"Rhuan Terra",
+"Tiago Brito",
+"Edmilson Gomes",
+"Lucas Bridey",
+"Simão Silva",
+"Fábio Dieb",
+"David Cabral",
+"Vavá"
+],
+"suplentes": [
+"Manuel Godinho",
+"Samba Landim",
+"Epifânio Cá",
+"Jean Dasylva"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-com-industria-2-u.html"
+},
+{
+"j": 12,
+"data": "2026-12-20",
+"casa": "CPI",
+"fora": "ALF",
+"golos": [
+1,
+0
+],
+"campo": "Estádio Municipal José Martins Vieira, Cova da Piedade",
+"arbitro": "Orlando Coelho (Barreiro)",
+"treinadores": [
+"Henrique Silva",
+"Edu Machado"
+],
+"marcadores": [
+{
+"eq": "CPI",
+"nome": "Duarte Ramos",
+"min": "40"
+}
+],
+"vermelhos": [
+{
+"eq": "CPI",
+"nome": "Gonçalo Pinto",
+"min": "90+3"
+}
+],
+"onzes": {
+"CPI": {
+"titulares": [
+"Petterson Santos",
+"Daniel Carvalha",
+"Ricardo Fernandes",
+"Afonso Correia",
+"Pedro Francisco",
+"Tiago Feiteira",
+"Luís Oliveira",
+"Duarte Ramos",
+"Guilherme Correia",
+"Hugo Sousa",
+"Lourenço Sousa"
+],
+"suplentes": [
+"Vasco Ramalho",
+"Gonçalo Pinto",
+"Simão Nunes",
+"Luís Leal",
+"Fernando Rufino"
+]
+},
+"ALF": {
+"titulares": [
+"Rafael Farinha",
+"Tiago Duarte",
+"Henrique Rosa",
+"Hernâni Aguiar",
+"Manuel Ezequiel",
+"Dan Costa",
+"Henrique Ezequiel",
+"Tiago Silva",
+"Iuri Gonçalves",
+"Rodrigo Duarte",
+"Diogo Galvão"
+],
+"suplentes": [
+"Alex Correia",
+"João Capítulo",
+"Martim Sousa",
+"Jorge Polido",
+"Paulo Mendes"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-c-piedade-1.html"
+},
+{
+"j": 12,
+"data": "2026-12-20",
+"casa": "LAG",
+"fora": "CMO",
+"golos": [
+0,
+1
+],
+"campo": "Campo Adelino Cais Esteves, Lagameças",
+"arbitro": "Lucas Feijão (Barreiro)",
+"treinadores": [
+"Hugo Mira",
+"Hélio Pinto"
+],
+"marcadores": [
+{
+"eq": "CMO",
+"nome": "João Moura",
+"min": "4"
+}
+],
+"vermelhos": [],
+"onzes": {
+"LAG": {
+"titulares": [
+"Gonçalo Saraiva",
+"André Soares",
+"Miguel Fialho",
+"Fabrício Izzo",
+"Rodrigo Paulino",
+"Martim Rocha",
+"Diogo Nascimento",
+"Santiago Dias",
+"Rafael Pais",
+"Bruno Cipriano",
+"Diogo Varela"
+],
+"suplentes": [
+"Júlio César",
+"Teotónio Costa"
+]
+},
+"CMO": {
+"titulares": [
+"Diogo Arreigota",
+"Miguel Pinéu",
+"Gabriel Piçarra",
+"Fábio Marinheiro",
+"Rafael Borges",
+"Gui Oliveira",
+"Tomás Barbeiro",
+"Miguel Loureiro",
+"João Moura",
+"Luís Elói",
+"Ivan Reis"
+],
+"suplentes": [
+"Santiago Furtado",
+"Pedro Rodrigues"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-lagamecas-0-co.html"
+},
+{
+"j": 12,
+"data": "2026-12-20",
+"casa": "MOI",
+"fora": "SEI",
+"golos": [
+1,
+0
+],
+"campo": "Juncal Desportos, Moita",
+"arbitro": "Pedro Contumélias (Setúbal)",
+"treinadores": [
+"Hugo Ferreira",
+"Tiago Correia"
+],
+"marcadores": [
+{
+"eq": "MOI",
+"nome": "Pedro Oliveira",
+"min": "49"
+}
+],
+"vermelhos": [],
+"onzes": {
+"MOI": {
+"titulares": [
+"João Crespo",
+"Paulo Arsénio",
+"Ruan Ribeiro",
+"Miguel Matoso",
+"Felipe Amaral",
+"Leonardo Leiro",
+"João Custódio",
+"Pedro Oliveira",
+"Rafael Bastos",
+"Martim Cardoso",
+"Cajó"
+],
+"suplentes": [
+"Rodrigo Nascimento",
+"Diogo Maria",
+"João Gomes",
+"Rafael Delgado"
+]
+},
+"SEI": {
+"titulares": [
+"Tiago Jota",
+"Tomás Constantino",
+"Fábio Delgado",
+"Rui Correia",
+"Leonildo Ceita",
+"Francisco Regala",
+"Lucas Augusto",
+"Nilson Martins",
+"Cristiano Quaresma",
+"Alex Graça",
+"Rodrigo Vicente"
+],
+"suplentes": [
+"Zack Lejeune",
+"Sílvio Pinto",
+"Ronivaldo Ferreira",
+"Gonçalo Martins"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-moitense-1-seixal-0.html"
+},
+{
+"j": 12,
+"data": "2026-12-20",
+"casa": "SES",
+"fora": "PAL",
+"golos": [
+3,
+2
+],
+"campo": "Estádio Vila Amália, Sesimbra",
+"arbitro": "Miguel Bento (Pinhal Novo)",
+"treinadores": [
+"Duarte Jorge",
+"Luís Conceição"
+],
+"marcadores": [
+{
+"eq": "SES",
+"nome": "Hugo Caeiro",
+"min": "13"
+},
+{
+"eq": "SES",
+"nome": "André Gomes",
+"min": "21"
+},
+{
+"eq": "SES",
+"nome": "David Dias",
+"min": "63"
+},
+{
+"eq": "PAL",
+"nome": "William Fambé",
+"min": "66"
+},
+{
+"eq": "PAL",
+"nome": "Leonardo Pais",
+"min": "82"
+}
+],
+"vermelhos": [],
+"onzes": {
+"SES": {
+"titulares": [
+"Gonçalo Costa",
+"Eric Silva",
+"David Dias",
+"Nelson Cruz",
+"João Louro",
+"Miguel Junqueira",
+"João Pereira",
+"João Carmo",
+"Rodrigo António",
+"Hugo Caeiro",
+"André Gomes"
+],
+"suplentes": [
+"Emanuel Cá",
+"Diogo Antunes",
+"Pedro Teixeira"
+]
+},
+"PAL": {
+"titulares": [
+"José Marinheiro",
+"Gonçalo Teixeira",
+"Rafael Pascoal",
+"Miguel Manhita",
+"Francisco Almeida",
+"António Pereira",
+"Rafael Alfredo",
+"William Fambé",
+"Martim Osório",
+"Duarte Rolo",
+"Leonardo Pais"
+],
+"suplentes": [
+"Beymer Candoque",
+"Helmut Ari",
+"Bruno Rocha",
+"João Jerónimo",
+"Evandro Figueiredo"
+]
+}
+},
+"fonte": "https://www.jornaldedesporto.pt/2026/12/1-divisao-af-setubal-sesimbra-3.html"
+}
+]

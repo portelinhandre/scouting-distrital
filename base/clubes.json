@@ -1,0 +1,1288 @@
+{
+ "PES": {
+  "nome": "GD Pescadores da Costa da Caparica",
+  "curto": "Pescadores",
+  "cor": "#0f7a33",
+  "cor2": "#f3c948",
+  "campo": "Campo dos Pescadores, Costa de Caparica",
+  "treinador": "Nuno Ferreira",
+  "tecnica": [
+   {
+    "nome": "Dino Pereira",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Tomás Cagica",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Rui Algarvio",
+    "funcao": "Treinador de guarda-redes"
+   },
+   {
+    "nome": "Rodrigo Nunes",
+    "funcao": "Preparador físico"
+   },
+   {
+    "nome": "David Roque",
+    "funcao": "Analista"
+   }
+  ],
+  "setores": {
+   "GR": [
+    "Rúben Cruz",
+    "Ilídio Santos",
+    "Martim Gonçalves"
+   ],
+   "DEF": [
+    "Heta",
+    "João Picoto",
+    "João Santos",
+    "Jorge Matias",
+    "Mário Martins",
+    "Gonçalo Jorge",
+    "Daniel Brito",
+    "Gonçalo Esteves",
+    "Daniel Assunção",
+    "João Neves"
+   ],
+   "MED": [
+    "Afonso Récio",
+    "Miguel Barbosa",
+    "Gustavo Rodrigues",
+    "Diogo Lobo",
+    "Lucas Alves",
+    "Guilherme Soças",
+    "Tomás Silva",
+    "Luís Filipe",
+    "André Leça"
+   ],
+   "AVA": [
+    "Bruninho",
+    "Leo Chão",
+    "Gonçalo Dias",
+    "Gildo Sambú",
+    "Ricardo Nóbrega",
+    "Edmilson Baldé",
+    "Ibrahim Ly",
+    "Gonçalo Cardoso",
+    "Pipoca"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Verde com branco nos ombros",
+    "camisola": {
+     "base": "#0e9a5b",
+     "manga": "#0e9a5b",
+     "gola": "#0e9a5b",
+     "riscas": null,
+     "ombro": "#ffffff"
+    },
+    "calcao": "#ffffff",
+    "meias": "#0e9a5b"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com preto nos ombros, calção e meias brancos",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": "#161616"
+    },
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo amarelo com preto nos ombros",
+    "camisola": {
+     "base": "#f4d316",
+     "manga": "#f4d316",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": "#161616"
+    },
+    "calcao": "#f4d316",
+    "meias": "#f4d316"
+   }
+  ],
+  "marca": "Adidas",
+  "equip_nota": "Camisolas de seniores 26/27 na loja oficial da Desportiva. Calções e meias segundo a ficha de veteranos do clube. Guarda-redes: fotografia do Jornal de Desporto de 26 de setembro de 2026. O calção branco do alternativo vem da mesma fotografia."
+ },
+ "SES": {
+  "nome": "GD Sesimbra",
+  "curto": "Sesimbra",
+  "cor": "#6b1435",
+  "cor2": "#ffffff",
+  "campo": "Estádio Vila Amália, Sesimbra",
+  "treinador": "Duarte Jorge",
+  "tecnica": [
+   {
+    "nome": "João Nunes",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Pedro Canana",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "João Silva",
+    "funcao": "Treinador de guarda-redes"
+   },
+   {
+    "nome": "Nelson Silva",
+    "funcao": "Analista"
+   },
+   {
+    "nome": "Carlos Ribeiro",
+    "funcao": "Delegado"
+   },
+   {
+    "nome": "André Pestana",
+    "funcao": "Fisioterapeuta"
+   }
+  ],
+  "setores": {
+   "GR": [
+    "Gonçalo Costa",
+    "Rafael Lourenço",
+    "Cristiano Almeida",
+    "Maksym Shtykhan"
+   ],
+   "DEF": [
+    "Nelson Cruz",
+    "Eric Silva",
+    "Gustavo Santos",
+    "Bernardo Ahumada",
+    "Lourenço Aires",
+    "Martim Jesus",
+    "David Dias",
+    "João Carmo"
+   ],
+   "MED": [
+    "Miguel Junqueira",
+    "Marco Lopes",
+    "Francisco Sénica",
+    "João Louro",
+    "João Pereira",
+    "Bernardo Soares",
+    "Diogo Antunes",
+    "Hugo Sousa"
+   ],
+   "AVA": [
+    "Pedro Teixeira",
+    "Hugo Caeiro",
+    "Cláudio Fialho",
+    "Rodrigo Pronto",
+    "André Gomes",
+    "Rodrigo Afonso",
+    "Emanuel Cá"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Bordô com branco nos ombros, calção branco",
+    "camisola": {
+     "base": "#651a35",
+     "manga": "#651a35",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": "#ffffff"
+    },
+    "calcao": "#ffffff",
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco, por confirmar na loja",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#651a35",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#ffffff",
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Verde",
+    "camisola": {
+     "base": "#0e9a5b",
+     "manga": "#0e9a5b",
+     "gola": "#0e9a5b",
+     "riscas": null,
+     "ombro": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Amarelo",
+    "camisola": {
+     "base": "#f2cf1d",
+     "manga": "#f2cf1d",
+     "gola": "#f2cf1d",
+     "riscas": null,
+     "ombro": "#161616"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Adidas",
+  "equip_nota": "Principal: camisola de 2026 na loja oficial da Desportiva. Calção e guarda-redes são modelos de 2025/26 da mesma loja. O alternativo vem da apresentação do clube e não aparece na loja."
+ },
+ "CPI": {
+  "nome": "CD Cova da Piedade",
+  "curto": "Cova da Piedade",
+  "cor": "#7b0a14",
+  "cor2": "#d9a93c",
+  "campo": "Estádio Municipal José Martins Vieira, Cova da Piedade",
+  "treinador": "Henrique Silva",
+  "tecnica": [
+   {
+    "nome": "Gonçalo Barros",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Fábio Páscoa",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Gonçalo Vitorino",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Diogo Tavares",
+    "funcao": "Treinador de guarda-redes"
+   },
+   {
+    "nome": "Ivan Tadeu",
+    "funcao": "Fisioterapeuta"
+   },
+   {
+    "nome": "Pedro Silva",
+    "funcao": "Delegado"
+   }
+  ],
+  "setores": {
+   "GR": [
+    "João Cardoso",
+    "Petterson Santos",
+    "Duarte Rico",
+    "André Nabais"
+   ],
+   "DEF": [
+    "Pedro Francisco",
+    "Daniel Carvalha",
+    "Simão Nunes",
+    "Afonso Correia",
+    "Ricardo Fernandes",
+    "Gonçalo Castela",
+    "Flávio Moniz",
+    "João Mizalaque",
+    "Afonso Farinha",
+    "Henrique Bombas"
+   ],
+   "MED": [
+    "Tiago Feiteira",
+    "Vasco Ramalho",
+    "França",
+    "Luís Oliveira",
+    "Duarte Ramos",
+    "Guilherme Correia",
+    "André Pimenta",
+    "Rafa Carvalho",
+    "João Alves"
+   ],
+   "AVA": [
+    "Luís Leal",
+    "Lourenço Sousa",
+    "Hugo Sousa",
+    "João Marouca",
+    "Gonçalo Pinto",
+    "Xavier Duarte",
+    "Gui Tavares",
+    "Fernando Rufino",
+    "Gabriel Bastos",
+    "Kikito Dias",
+    "Campillo"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Riscas grená e douradas",
+    "camisola": {
+     "base": "#7b1024",
+     "manga": "#7b1024",
+     "gola": "#d9a93c",
+     "riscas": "#d9a93c",
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com dourado",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#d9a93c",
+     "riscas": null,
+     "ombro": "#d9a93c"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Verde, por confirmar nos seniores",
+    "camisola": {
+     "base": "#0e9a5b",
+     "manga": "#0e9a5b",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Amarelo, por confirmar nos seniores",
+    "camisola": {
+     "base": "#f2cf1d",
+     "manga": "#f2cf1d",
+     "gola": "#f2cf1d",
+     "riscas": null,
+     "ombro": "#161616"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Adidas",
+  "equip_nota": "Loja oficial da Desportiva, camisolas 26/27. Os de guarda-redes estão na loja com etiqueta de formação.",
+  "taca": {
+   "titulo": "Taça AF Setúbal: 1.º na Série D, com 15–0 em golos",
+   "jogos": [
+    [
+     "30 ago.",
+     "Pinhalnovense (casa)",
+     "6–0",
+     "V"
+    ],
+    [
+     "5 set.",
+     "Alcochetense (fora)",
+     "1–0",
+     "V"
+    ],
+    [
+     "13 set.",
+     "Vinhense (casa)",
+     "5–0",
+     "V"
+    ],
+    [
+     "27 set.",
+     "CO Montijo (fora)",
+     "3–0",
+     "V"
+    ]
+   ],
+   "seguinte": "1.ª eliminatória: Cova da Piedade – Barreirense, 31 de janeiro de 2027, 15h00."
+  }
+ },
+ "CIN": {
+  "nome": "UF Comércio e Indústria",
+  "curto": "Comércio e Indústria",
+  "cor": "#1d1d20",
+  "cor2": "#f5d312",
+  "campo": "Campo da Bela Vista, Setúbal",
+  "treinador": "Alfredo Lopes",
+  "tecnica": [],
+  "setores": {
+   "GR": [
+    "Afonso Pereira"
+   ],
+   "DEF": [
+    "Rodrigo Cunha",
+    "Guilherme Nobre",
+    "João Rodrigues",
+    "Guilherme Santos"
+   ],
+   "MED": [
+    "Rúben Santos",
+    "Afonso Mendes",
+    "André Nunes"
+   ],
+   "AVA": [
+    "Tomás Massacote",
+    "Guilherme Grosa",
+    "Tiago Neves"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola branca com pormenores amarelos, calção e meias amarelos",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#f4d316",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#f4d316",
+    "meias": "#f4d316"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Claw",
+  "equip_nota": "Fotografias do Jornal de Desporto de 3 e 4 de outubro de 2026, em dois jogos fora. Falta confirmar se é este o principal.",
+  "pos_fonte": "zerozero"
+ },
+ "CMO": {
+  "nome": "CO Montijo",
+  "curto": "CO Montijo",
+  "cor": "#1b7a2a",
+  "cor2": "#ffd91c",
+  "campo": "Campo da Liberdade, Montijo",
+  "treinador": "Hélio Pinto",
+  "tecnica": [],
+  "setores": {
+   "GR": [
+    "Diogo Arreigota"
+   ],
+   "DEF": [
+    "Jorge Ramos",
+    "Miguel Pinéu",
+    "Rafael Borges",
+    "Duarte Ferreira",
+    "Fábio Marinheiro",
+    "Gabriel Piçarra",
+    "Santiago Furtado"
+   ],
+   "MED": [
+    "Miguel Loureiro",
+    "Gui Oliveira",
+    "Gustavo Santo",
+    "André Araújo",
+    "Alessio Omrani"
+   ],
+   "AVA": [
+    "João Moura",
+    "Luís Elói",
+    "João Caminata",
+    "André Caeiro",
+    "Omar Alani",
+    "Pedro Rodrigues",
+    "Tiago Miguel"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola amarela com desenhos verdes, calção verde, meias amarelas com topo verde",
+    "camisola": {
+     "base": "#f4d316",
+     "manga": "#f4d316",
+     "gola": "#138a4a",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#138a4a",
+    "meias": "#f4d316"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "CDT (2025/26)",
+  "equip_nota": "Fotografia do Jornal de Desporto de 19 de setembro de 2026. Marca segundo o Football Kit Archive, da época passada.",
+  "nota": "Hélio Pinto substituiu Fábio Rego a 25 de novembro, depois do jogo no Barreiro.",
+  "pos_fonte": "zerozero"
+ },
+ "GRA": {
+  "nome": "CR O Grandolense",
+  "curto": "Grandolense",
+  "cor": "#1149a8",
+  "cor2": "#d6202f",
+  "campo": "Estádio Municipal, Grândola",
+  "treinador": "Nuno Pinto",
+  "tecnica": [
+   {
+    "nome": "Rui Carvalho",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Fernando Onça",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Miguel Geraldo",
+    "funcao": "Treinador de guarda-redes"
+   },
+   {
+    "nome": "Pedro Augusto",
+    "funcao": "Analista"
+   },
+   {
+    "nome": "Diogo Pereira",
+    "funcao": "Delegado"
+   }
+  ],
+  "setores": {
+   "GR": [
+    "Alisson Silva",
+    "Ricardo Gonçalves",
+    "José Gonçalves"
+   ],
+   "DEF": [
+    "Alexandre Gonçalves",
+    "Tomás Jesus",
+    "Simão Sardinha",
+    "Telmo Tavares",
+    "Daniel Severino",
+    "Bernardo Duarte",
+    "Júnior",
+    "Rodrigo Mira",
+    "Rafael Ganhão",
+    "Micael Henriques",
+    "Afonso Mendes"
+   ],
+   "MED": [
+    "Fernando Pira",
+    "Afonso Costa",
+    "Alexandre Batista",
+    "Rodrigo Cardoso",
+    "Simão Noronha",
+    "Diogo Louro",
+    "Mandit Singh",
+    "Martim Ribeiro"
+   ],
+   "AVA": [
+    "Ricky",
+    "Martim Casimiro",
+    "Leandro Alves",
+    "Rafael Cândido",
+    "Gonçalo Batista",
+    "Flávio Amaro",
+    "Tiago Louro",
+    "André Moreno"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Riscas vermelhas e azuis",
+    "camisola": {
+     "base": "#c61f31",
+     "manga": "#c61f31",
+     "gola": "#c61f31",
+     "riscas": "#1d3f9b",
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola branca com pormenores vermelhos, calção branco com faixa vermelha, meias brancas",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#cf1f2e",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Lacatoni (2025/26)",
+  "equip_nota": "Principal de 2025/26, do Football Kit Archive. Falta confirmar 2026/27. Alternativo: fotografia do Jornal de Desporto de 20 de setembro de 2026."
+ },
+ "PAL": {
+  "nome": "Palmelense FC",
+  "curto": "Palmelense",
+  "cor": "#c20f2b",
+  "cor2": "#111111",
+  "campo": "Campo Cornélio Palma, Palmela",
+  "treinador": "Luís Conceição",
+  "tecnica": [],
+  "setores": {
+   "GR": [
+    "José Marinheiro"
+   ],
+   "DEF": [
+    "Miguel Manhita",
+    "Diogo Vilela",
+    "Rodrigo Vinagre",
+    "Rafael Pascoal",
+    "Gonçalo Teixeira",
+    "Afonso Machado"
+   ],
+   "MED": [
+    "João Jerónimo",
+    "Diogo Mendes",
+    "Rafael Alfredo",
+    "Duarte Rolo",
+    "Bruno Rocha",
+    "Francisco Almeida",
+    "Martim Osório",
+    "António Pereira"
+   ],
+   "AVA": [
+    "Sérgio Pendão",
+    "Leonardo Pereira",
+    "William Fambé",
+    "Evandro Figueiredo",
+    "Rui Carreira",
+    "Beymer Candoque",
+    "Helmut Ari"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho com branco nos ombros",
+    "camisola": {
+     "base": "#d3122c",
+     "manga": "#d3122c",
+     "gola": "#d3122c",
+     "riscas": null,
+     "ombro": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Preto com branco nos ombros",
+    "camisola": {
+     "base": "#1a1a1c",
+     "manga": "#1a1a1c",
+     "gola": "#1a1a1c",
+     "riscas": null,
+     "ombro": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Cinzento",
+    "camisola": {
+     "base": "#97999d",
+     "manga": "#97999d",
+     "gola": "#97999d",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Adidas",
+  "equip_nota": "Loja oficial da Desportiva: camisola de jogo seniores e alternativa, modelos publicados em junho de 2025. Falta confirmar se são os de 2026/27.",
+  "pos_fonte": "zerozero"
+ },
+ "BAR": {
+  "nome": "FC Barreirense",
+  "curto": "Barreirense",
+  "cor": "#b01128",
+  "cor2": "#f0b92a",
+  "campo": "Campo da Verderena, Barreiro",
+  "treinador": "Luís Manuel",
+  "tecnica": [],
+  "setores": {},
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Riscas verticais vermelhas e brancas, mangas vermelhas. Calção branco ou vermelho, meias vermelhas",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#cf1f2e",
+     "gola": "#cf1f2e",
+     "riscas": "#cf1f2e",
+     "ombro": null
+    },
+    "calcao": "#ffffff",
+    "meias": "#cf1f2e"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Preto com vermelho nos ombros, calção preto",
+    "camisola": {
+     "base": "#161616",
+     "manga": "#161616",
+     "gola": "#cf1f2e",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#161616",
+    "meias": null
+   }
+  ],
+  "marca": "Joma",
+  "equip_nota": "Fotografias do Jornal de Desporto de setembro e dezembro de 2026. A de dezembro é Joma, com calção branco; em agosto e setembro aparecem camisolas às riscas Puma e Nike.",
+  "nota": "Terceiro treinador da época: Jorge Prazeres saiu a 27 de novembro, Martins Ventura foi interino e Luís Manuel estreou-se na 12.ª jornada. Os três jogos à porta fechada e a perda de três pontos estão suspensos até à decisão do recurso; a tabela ainda não desconta esses pontos."
+ },
+ "VGA": {
+  "nome": "Vasco da Gama AC",
+  "curto": "Vasco da Gama",
+  "cor": "#17150f",
+  "cor2": "#f3b70c",
+  "campo": "Estádio Municipal, Sines",
+  "treinador": "Paulo Silva",
+  "tecnica": [],
+  "setores": {
+   "GR": [
+    "Cedric Lopes",
+    "Ricardo Cruz"
+   ],
+   "DEF": [
+    "Valdir Silva",
+    "Vasco Fernandes"
+   ],
+   "MED": [
+    "Sandro Conceição",
+    "Alexandro Gomes",
+    "Jefri Soares"
+   ],
+   "AVA": [
+    "André Trindade",
+    "Edi Silva",
+    "Filipe Ribeiro"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Riscas verticais pretas e amarelas, calção preto",
+    "camisola": {
+     "base": "#f0b81c",
+     "manga": "#161616",
+     "gola": "#161616",
+     "riscas": "#161616",
+     "ombro": null
+    },
+    "calcao": "#161616",
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola branca com pormenores pretos, calção preto",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#161616",
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "DK Sportswear",
+  "equip_nota": "Fotografias do Jornal de Desporto de agosto e setembro de 2026.",
+  "pos_fonte": "zerozero"
+ },
+ "MOI": {
+  "nome": "Moitense",
+  "curto": "Moitense",
+  "cor": "#08703a",
+  "cor2": "#c8202c",
+  "campo": "Juncal Desportos, Moita",
+  "treinador": "Hugo Ferreira",
+  "tecnica": [],
+  "setores": {
+   "GR": [
+    "João Crespo",
+    "Tomás Lopes"
+   ],
+   "DEF": [
+    "Guilherme Silva",
+    "Roberto Lopes",
+    "Paulo Arsénio",
+    "João Gomes",
+    "Ruan Souza",
+    "Pedro Cruz"
+   ],
+   "MED": [
+    "João Custódio",
+    "Leonardo Leiro",
+    "David Silva",
+    "Pedro Oliveira",
+    "Diogo Maria",
+    "Miguel Ferreira",
+    "Rafael Bastos"
+   ],
+   "AVA": [
+    "Rodrigo Nascimento",
+    "Martim Cardoso",
+    "Rafael Delgado",
+    "Guilherme Hernandez",
+    "Heleno Augusto"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola verde, calção preto, meias verdes",
+    "camisola": {
+     "base": "#0f7a55",
+     "manga": "#0f7a55",
+     "gola": "#0f7a55",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#161616",
+    "meias": "#0f7a55"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola branca com gola preta (2025/26)",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Marca própria (UFCM 1923)",
+  "equip_nota": "Principal: fotografias do Jornal de Desporto de setembro e outubro de 2026. Alternativo: fotografia de dezembro de 2025, com camisola Mizuno; falta confirmar se se mantém.",
+  "pos_fonte": "zerozero"
+ },
+ "ALF": {
+  "nome": "GD Alfarim",
+  "curto": "Alfarim",
+  "cor": "#0b4694",
+  "cor2": "#ffe01a",
+  "campo": "Complexo Desportivo, Alfarim",
+  "treinador": "Edu Machado",
+  "tecnica": [],
+  "setores": {
+   "GR": [
+    "Rafael Farinha"
+   ],
+   "DEF": [
+    "Henrique Rosa",
+    "Jorge Polido",
+    "Alex Correia",
+    "Paulo Mendes"
+   ],
+   "MED": [
+    "Micael Pereira",
+    "Leandro Tavares",
+    "Iuri Gonçalves",
+    "Manuel Ezequiel",
+    "Tiago Silva"
+   ],
+   "AVA": [
+    "Martim Sousa",
+    "Edson Vicente",
+    "Diogo Galvão",
+    "Rodrigo Costa",
+    "Alexandre Parada"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola azul com gola amarela, calção e meias azuis",
+    "camisola": {
+     "base": "#1c56d6",
+     "manga": "#1c56d6",
+     "gola": "#f4d316",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#1c56d6",
+    "meias": "#1c56d6"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo amarelo-dourado com pormenores pretos (2025/26)",
+    "camisola": {
+     "base": "#e0bd3c",
+     "manga": "#e0bd3c",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#e0bd3c",
+    "meias": null
+   }
+  ],
+  "marca": "Select",
+  "equip_nota": "Principal: fotografia do Jornal de Desporto de 6 de dezembro de 2026. Guarda-redes: fotografia de equipa de maio de 2026, da época passada.",
+  "nota": "Edu Machado substituiu Dinis Rosa antes da 4.ª jornada.",
+  "pos_fonte": "zerozero"
+ },
+ "CHA": {
+  "nome": "Charneca de Caparica FC",
+  "curto": "Charneca de Caparica",
+  "cor": "#1457b8",
+  "cor2": "#f7e01e",
+  "campo": "Campo do Cassapo, Charneca de Caparica",
+  "treinador": "Ricardo Aires",
+  "tecnica": [],
+  "setores": {},
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Amarelo com gola azul, calção azul",
+    "camisola": {
+     "base": "#f2cf1d",
+     "manga": "#f2cf1d",
+     "gola": "#27367f",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#1b56c4",
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Todo azul (veteranos)",
+    "camisola": {
+     "base": "#2f7fd0",
+     "manga": "#2f7fd0",
+     "gola": "#2f7fd0",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#2f7fd0",
+    "meias": "#2f7fd0"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Laranja",
+    "camisola": {
+     "base": "#f2611f",
+     "manga": "#f2611f",
+     "gola": "#f2611f",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Verde",
+    "camisola": {
+     "base": "#0e9a5b",
+     "manga": "#0e9a5b",
+     "gola": "#0e9a5b",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Adidas",
+  "equip_nota": "Loja oficial da Desportiva, modelos publicados em agosto de 2026. Alternativo: página dos veteranos do clube em veteranos.pt, por confirmar nos seniores."
+ },
+ "SEI": {
+  "nome": "Seixal 1925",
+  "curto": "Seixal 1925",
+  "cor": "#7a1c36",
+  "cor2": "#2f4a9e",
+  "campo": "Estádio Municipal do Bravo, Seixal",
+  "treinador": "Tiago Correia",
+  "tecnica": [],
+  "setores": {
+   "GR": [
+    "Tiago Jota"
+   ],
+   "DEF": [
+    "Fábio Delgado",
+    "Rui Correia",
+    "Tiago Gonçalves",
+    "Fábio Freitas",
+    "Ronivaldo Ferreira",
+    "Tomás Constantino"
+   ],
+   "MED": [
+    "Pedro Pereira",
+    "Pedro Costa",
+    "Francisco Regala",
+    "Lucas Augusto",
+    "Zack Lejeune",
+    "Nilson Martins",
+    "Bambo"
+   ],
+   "AVA": [
+    "Cristiano Quaresma",
+    "Alex Graça",
+    "Marcin Adamik",
+    "Rodrigo Vicente",
+    "Sílvio Pinto",
+    "Rui Társio",
+    "Gonçalo Martins",
+    "Ivan Reis"
+   ]
+  },
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Riscas grená e azuis, calção branco",
+    "camisola": {
+     "base": "#7b2239",
+     "manga": "#7b2239",
+     "gola": "#7b2239",
+     "riscas": "#2f3f82",
+     "ombro": null
+    },
+    "calcao": "#ffffff",
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco, calção vermelho",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#dc1733",
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Preto com vivos brancos",
+    "camisola": {
+     "base": "#17171a",
+     "manga": "#17171a",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Adidas",
+  "equip_nota": "Loja oficial da Desportiva, imagens de agosto e dezembro de 2025. Falta confirmar se são os de 2026/27.",
+  "pos_fonte": "zerozero"
+ },
+ "USA": {
+  "nome": "União SC, Santiago do Cacém",
+  "curto": "União Santiago",
+  "cor": "#a5122a",
+  "cor2": "#14265e",
+  "campo": "Campo Miróbriga, Santiago do Cacém",
+  "treinador": "João Nunes",
+  "tecnica": [],
+  "setores": {},
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Riscas verticais vermelhas e azuis, calção e meias azuis",
+    "camisola": {
+     "base": "#cf1f2e",
+     "manga": "#cf1f2e",
+     "gola": "#2b3aa6",
+     "riscas": "#2b3aa6",
+     "ombro": null
+    },
+    "calcao": "#2b3aa6",
+    "meias": "#2b3aa6"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola branca com faixa vertical azul e vermelha ao centro",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null,
+     "centro": [
+      "#2440c4",
+      "#cf1f2e"
+     ]
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "G7 Sport",
+  "equip_nota": "Fotografias do Jornal de Desporto de agosto e setembro de 2026. A branca é G7 Sport; a de riscas ainda traz a marca Aronick, por isso falta confirmar se é a desta época.",
+  "nota": "Carlos Ferreira saiu no fim de outubro. Houve soluções interinas até João Nunes, que aparece nas fichas desde a 9.ª jornada."
+ },
+ "AMO": {
+  "nome": "Amora FC “B”",
+  "curto": "Amora B",
+  "cor": "#1d1fc4",
+  "cor2": "#ffe100",
+  "campo": "Parque do Serrado, Amora",
+  "treinador": "Jason Fortes",
+  "tecnica": [],
+  "setores": {},
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Adidas",
+  "equip_nota": "Equipamentos por confirmar: não há modelos de jogo deste clube na Desportiva.",
+  "nota": "Equipa B: sujeita às regras próprias das equipas B."
+ },
+ "LAG": {
+  "nome": "GD Lagameças",
+  "curto": "Lagameças",
+  "cor": "#a90d33",
+  "cor2": "#1b9be6",
+  "campo": "Campo Adelino Cais Esteves, Lagameças",
+  "treinador": "Hugo Mira",
+  "tecnica": [],
+  "setores": {},
+  "alcunhas": {},
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": null,
+  "equip_nota": "Equipamentos por confirmar: não há modelos de jogo deste clube na Desportiva."
+ }
+}
