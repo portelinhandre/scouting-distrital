@@ -52,3 +52,4 @@ Campos opcionais da camisola: `riscas` (verticais), `aneis` (horizontais), `faix
 - `#` é o menu; `#1`, `#2a` e `#2b` são as provas; a sigla abre a equipa e `#j11-alv-agm` o jogo.
 - `exportar.js` faz o PDF e o PowerPoint a partir de `dados.json`, no momento do download. Não há ficheiros para refazer à segunda-feira: basta `dados.json`. Só se mexe em `exportar.js` se mudar o formato dos dados. `fontes.js` traz os tipos de letra do PDF.
 - O download usa a função `downloads` declarada no artifact. Não a retires.
+- Há uma cópia em https://portelinhandre.github.io/scouting-distrital/ (repositório portelinhandre/scouting-distrital, ramo main), onde qualquer pessoa pode descarregar. Leva os mesmos ficheiros alterados. Quem não pode descarregar no artifact vê um link para lá.
