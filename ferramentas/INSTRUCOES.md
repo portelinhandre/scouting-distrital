@@ -142,6 +142,19 @@ Ficheiros próprios: `base/sub17b.json` (dados) → `python3 ferramentas/sub17b.
 - Siglas: SAJ é a Sanjoanense e SAN a Académica de Santarém; LOU é o Lourosa e LDC o Louletano; MAR é o Marítimo e MRZ o Marrazes.
 - Emblemas em falta: SMA, DIO, OEI e ALM.
 
+## Nacional Sub-19, I Divisão (FPF)
+
+Ficheiros próprios: `base/sub19.json` (dados) → `python3 ferramentas/sub19.py AAAA-MM-DD` → `sub19.json` (o que a página lê). Mesmas regras dos outros escalões jovens: só dados de equipa, nunca nomes de jogadores, só a época 2026/27. Os emblemas são `emblemas/S19-XXX.png`.
+
+- **Primeira fase em curso**: 2 séries de 10, 18 jornadas. Em `jogos` estão os 90 jogos de cada série: conhecem-se os 80 das jornadas 1 a 16; os de 9 e 16 de janeiro (17.ª e 18.ª) têm `golos` a `null`. Preenche `golos` e corrige `data` se o jogo mudar de dia. O motor calcula a tabela, os últimos resultados, o próximo jogo e a distância ao 4.º lugar.
+- `pontos`: pontos de uma tabela publicada e a jornada dela. Atualiza-os todas as semanas: se não baterem com os resultados, o motor para.
+- `deduzido`: 12 resultados sem notícia direta, os únicos possíveis com as tabelas, os registos em casa e fora e as classificações das primeiras jornadas. Com notícia, tira a marca.
+- O Famalicão trocou de campo com Moreirense, Vitória SC e FC Porto: a jornada é a do calendário, por isso há datas fora de ordem.
+- A tabela do apostaganha.com tem dois erros nos golos: o Mafra marcou 18 (não 17) e a UD Leiria sofreu 27 (não 26).
+- **2.ª fase**: os quatro primeiros de cada série vão ao apuramento de campeão (O Jogo); os outros doze jogam a manutenção. Em 2025/26 a manutenção tinha duas séries de seis, metade dos pontos (arredondada para cima) e dois despromovidos por série: confirma se é igual em 2026/27 antes de o escrever na página. Quando houver equipas e calendário, acrescenta `fase2` como em `sub17.json`/`sub17.py` (id `s19f`).
+- **Fontes**: apostaganha.com/equipas/XXX-u19/ (abre: tabela, últimos dez resultados com data e próximos jogos; poucos pedidos de cada vez); sapo.pt com os textos de O Jogo ("Juniores: resultados, classificação e próxima jornada"); academicodeviseu.pt, moreirensefc.pt, slbenfica.pt. O Jogo e zerozero: só por pesquisa.
+- Treinador por confirmar: Alverca e Torreense (o site do clube indica Carlos Pinto, sem dizer a época). No Gil Vicente, o clube indica Pedro Duarte e o zerozero Pedro Leitão.
+
 ## Nacional Sub-19, II Divisão (FPF)
 
 Ficheiros próprios: `base/sub19b.json` (dados) → `python3 ferramentas/sub19b.py AAAA-MM-DD` → `sub19b.json` (o que a página lê). Mesmas regras dos sub-15: só pesquisa normal, só dados de equipa, nunca nomes de jogadores, só a época 2026/27. Os emblemas são `emblemas/S29-XXX.png`; sem ficheiro, a página mostra a sigla.
