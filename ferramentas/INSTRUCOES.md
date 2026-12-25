@@ -53,3 +53,17 @@ Campos opcionais da camisola: `riscas` (verticais), `aneis` (horizontais), `faix
 - `exportar.js` faz o PDF e o PowerPoint a partir de `dados.json`, no momento do download. Não há ficheiros para refazer à segunda-feira: basta `dados.json`. Só se mexe em `exportar.js` se mudar o formato dos dados. `fontes.js` traz os tipos de letra do PDF.
 - O download usa a função `downloads` declarada no artifact. Não a retires.
 - Há uma cópia em https://portelinhandre.github.io/scouting-distrital/ (repositório portelinhandre/scouting-distrital, ramo main), onde qualquer pessoa pode descarregar. Leva os mesmos ficheiros alterados. Quem não pode descarregar no artifact vê um link para lá.
+
+## Nacional Sub-15, I Divisão (FPF)
+
+Prova à parte, com ficheiros próprios: `base/sub15.json` (dados) → `python3 ferramentas/sub15.py AAAA-MM-DD` → `sub15.json` (o que a página lê). `constroi.py` não lhe toca.
+
+- **Só dados de equipa.** É um escalão de menores e o site é público: nunca acrescentes nomes de jogadores, marcadores, cartões nem fotografias.
+- **Fonte: só a pesquisa normal (WebSearch, modo "extended").** Não abras sites, por pedido do utilizador. O que resultou: `resultados.fpf.pt` com "competitionId=29836 seasonId=106 Série Sul (ou Norte) classificação linha a linha" e os nomes das equipas; notícias de slbenfica.pt, sporting.pt, fcporto.pt, record.pt e glorioso1904.pt; ogol.com.br por equipa "(S15)"; agenda do Portimonense; Jornal de Santarém.
+- Aceita um resultado só se baterem a prova, a época 2026/27, a data e o calendário (`matriz`; a jornada n+9 repete a n com a casa trocada). Ignora equipas B, futsal, feminino e outras épocas. Resultado que a pesquisa dá sem ordem clara das equipas não entra.
+- `resultados`: `j`, `casa`, `fora`, `golos` (ou null, só para mudar a data) e `data`. Jogo em atraso mantém a jornada original.
+- `tabela`: classificação publicada pela FPF. Só a troques por uma mais recente e completa das dez equipas; muda então `tabela_apos` e `tabela_data` (dia seguinte ao último jogo que ela inclui). As duas séries partilham estes campos: troca as duas ao mesmo tempo.
+- `agora`: [equipa, jogos, pontos] publicados depois da tabela. O motor confere-os quando conhece todos os jogos.
+- Se `sub15.py` der ERRO, corrige os dados, nunca o motor. Se não houver nada novo, não alteres nada: a data mostrada é a da última pesquisa com dados.
+- O regulamento de 2026/27 (quem passa ao apuramento de campeão) está por confirmar. Quando a primeira fase acabar (janeiro de 2027), pára e descreve no resumo: a segunda fase é uma prova nova.
+- Emblemas em `emblemas/S15-XXX.png`: sites oficiais (Feirense, Belenenses, Taboeira), Wikipédia e SeekLogo. Sem ficheiro, a página mostra a sigla; `sub15.py` precisa da pasta `emblemas/` para saber quais existem, por isso descarrega também os S15-*.png.

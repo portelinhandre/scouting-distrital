@@ -43,9 +43,28 @@ function diapositivos(c,{G,D,t,camisas,emb}){
  const barra=(tit,x,y,w)=>{c.texto(tit,x,y,w,.36,{t:1,s:18,v:'m',uma:1})};
  const lista=(L,x,y,w,h,f,max=.44)=>{const a=Math.min(max,h/Math.max(1,L.length));L.forEach((v,i)=>{const Y=y+i*a;f(v,x,Y,w,a,i);c.caixa(x,Y+a-.008,w,.008,LIN)});return y+L.length*a};
 
+ if(D.simples)return simples();
+ /* Provas só com dados de equipa (sub-15) */
+ function simples(){
+ const a=e.agora||r,gl=x=>x.gm==null?'–':x.gm+'–'+x.gs,gg=e.agora&&e.agora.gm!=null?e.agora:r;
+ c.slide(NOITE);c.caixa(9.03,0,4.31,7.5,C1);c.caixa(9.03,0,.14,7.5,C2);c.img(emb[t],9.86,2.4,2.7,2.7);
+ c.texto(`${D.prova}. ${D.assoc}, ${G.epoca}`,LX,.75,7.8,.35,{s:16,c:'#c4d3d4',uma:1});c.texto(e.curto,LX,1.5,7.8,2.5,{t:1,s:80,c:BR,v:'m'});c.texto(e.nome,LX,4.1,7.8,.4,{s:18,c:'#c4d3d4',uma:1});
+ [[e.pos+'.º',`após ${D.jornada} jornadas`],[a.pts,`pontos em ${a.j} jogos`],[gl(gg),`golos em ${gg.j} jogos`]].forEach(([x,b],i)=>{c.texto(x,LX+i*2.6,4.95,2.4,.95,{t:1,s:48,c:BR,v:'b',uma:1});c.texto(b,LX+i*2.6,5.95,2.4,.35,{s:15,c:'#c4d3d4',uma:1})});
+ c.texto('Pesquisa de '+dl(D.atualizado)+'. Só dados de equipa.',LX,6.75,7.8,.3,{s:12,c:'#9fb4b6'});
+ {pag('Classificação',`${D.prova}, após a ${D.jornada}.ª jornada`);const h=.44,K=[['J',7.1,'j'],['V',7.75,'v'],['E',8.4,'e'],['D',9.05,'d'],['Golos',9.75,0],['Pontos',11.3,'pts']];K.forEach(([k,x])=>c.texto(k,x,1.6,k.length>1?1.1:.5,.28,{s:12,c:MUT,a:'r',v:'m'}));
+ D.ordem.forEach((k,i)=>{const q=E[k],Y=1.95+i*h,S=k===t,co=S?BR:INK;if(S)c.caixa(LX-.1,Y,LW+.2,h,C1);c.texto(i+1,LX,Y,.4,h,{s:15,c:co,v:'m',b:S});c.img(emb[k],LX+.5,Y+.04,h-.08,h-.08);c.texto(q.curto,LX+1.05,Y,5,h,{s:15,c:co,v:'m',b:S,uma:1});K.forEach(([H,x,f])=>c.texto(f?q.reg[f]:gl(q.reg),x,Y,H.length>1?1.1:.5,h,{s:15,c:co,v:'m',a:'r',b:S||f==='pts'}));c.caixa(LX-.1,Y+h-.008,LW+.2,i+1===D.apuram?.03:.008,i+1===D.apuram?INK:LIN)});
+ c.texto(D.zona,LX,6.55,LW,.55,{s:12,c:MUT})}
+ {pag('Números e leitura',`Após a ${D.jornada}.ª jornada, em ${pl(r.j,'jogo','jogos')}`);[[`${r.v}-${r.e}-${r.d}`,'vitórias, empates, derrotas'],[r.pts,'pontos'],[r.gm??'–','golos marcados'+(r.gm==null?', por confirmar':'')],[r.gs??'–','golos sofridos'+(r.gs==null?', por confirmar':'')]].forEach(([x,b],i)=>{const X=LX+i*LW/4;c.texto(x,X,1.5,LW/4-.2,.85,{t:1,s:44,v:'b',uma:1});c.texto(b,X,2.4,LW/4-.2,.3,{s:13,c:MUT,uma:1})});
+ if(e.agora)c.texto(`Entretanto: ${a.pts} pontos em ${a.j} jogos${a.gm!=null?`, com ${a.v}-${a.e}-${a.d} e golos ${gl(a)}`:''}.`,LX,2.85,LW,.35,{s:15,b:1,uma:1});
+ const w=(LW-.4)/2;[['Pontos fortes',e.fortes.length?e.fortes:['Os números ainda não mostram um ponto forte claro.'],C1,BR],['A vigiar',e.vigiar.length?e.vigiar:['Sem alertas nos números.'],ALT,INK]].forEach(([k,L,f,ct],i)=>{const X=LX+i*(w+.4);c.caixa(X,3.4,w,3.55,f);c.texto(k,X+.3,3.55,w-.6,.45,{t:1,s:22,c:ct,v:'m'});L.forEach((v,j)=>c.texto(v,X+.3,4.15+j*.53,w-.6,.48,{s:16,c:ct,uma:1}))})}
+ {pag('Resultados jogo a jogo',`Conhecem-se ${e.conhecidos} de ${e.res.length} resultados`);const h=Math.ceil(e.res.length/2),w=(LW-.6)/2;[e.res.slice(0,h),e.res.slice(h)].forEach((L,i)=>lista(L,LX+i*(w+.6),1.7,w,4.9,(x,X,Y,W,A)=>{c.texto('J'+x.j,X,Y,.45,A,{s:12,c:MUT,v:'m'});c.texto(dt(x.data),X+.5,Y,.85,A,{s:12,c:MUT,v:'m',uma:1});c.img(emb[x.adv],X+1.4,Y+(A-.32)/2,.32,.32);c.texto(E[x.adv].curto,X+1.85,Y,W-3.9,A,{s:14,b:1,v:'m',uma:1});c.texto(x.casa?'casa':'fora',X+W-2,Y,.55,A,{s:12,c:MUT,v:'m'});if(x.golos){c.texto(x.golos.join('–'),X+W-1.35,Y,.8,A,{t:1,s:17,v:'m',a:'c'});vd(X+W-.32,Y+(A-.28)/2,x.r,.28)}else c.texto('por confirmar',X+W-1.35,Y,1.35,A,{s:12,c:MUT,v:'m',a:'r',uma:1})},.55));
+ c.texto('Nos jogos por confirmar, a data é a de referência da jornada.',LX,6.8,LW,.3,{s:12,c:MUT})}
+ {const n=e.proximos[0];c.slide(NOITE);c.caixa(0,7.22,13.333,.28,C2);c.texto('Próximo jogo',0,.55,13.333,.7,{t:1,s:36,c:BR,a:'c',v:'m'});if(n){[n.casa?t:n.adv,n.casa?n.adv:t].forEach((k,i)=>{const x=1+i*6.33,q=E[k],z=q.agora||q.reg;c.img(emb[k],x+1.55,1.6,1.9,1.9);c.texto(q.curto,x,3.65,5,.65,{t:1,s:30,c:BR,a:'c',v:'m',uma:1});c.texto(`${q.pos}.º após ${D.jornada} jornadas, ${pl(z.pts,'ponto','pontos')} em ${z.j} jogos`,x,4.32,5,.32,{s:15,c:'#c4d3d4',a:'c',uma:1})});c.texto('vs',6.17,2.3,1,.6,{t:1,s:28,c:'#c4d3d4',a:'c',v:'m'});c.texto(`${n.j}.ª jornada, ${dl(n.data)}\nHora e campo por confirmar`,1,5.2,11.333,.75,{b:1,s:18,c:BR,a:'c'});const z=e.proximos[1];if(z)c.texto(`Depois: ${E[z.adv].curto} (${z.casa?'casa':'fora'}, ${dt(z.data)})`,1,6.3,11.333,.4,{s:14,c:'#c4d3d4',a:'c'})}}
+ }
+
  /* 1. Capa */
  c.slide(NOITE);c.caixa(9.03,0,4.31,7.5,C1);c.caixa(9.03,0,.14,7.5,C2);c.img(emb[t],9.86,2.4,2.7,2.7);
- c.texto(`${D.prova}. ${G.assoc}, ${G.escalao.toLowerCase()}, ${G.epoca}`,LX,.75,7.8,.35,{s:16,c:'#c4d3d4',uma:1});
+ c.texto(`${D.prova}. ${D.assoc||G.assoc}, ${D.simples?'':G.escalao.toLowerCase()+', '}${G.epoca}`,LX,.75,7.8,.35,{s:16,c:'#c4d3d4',uma:1});
  c.texto(e.curto,LX,1.5,7.8,2.5,{t:1,s:80,c:BR,v:'m'});c.texto(e.nome,LX,4.1,7.8,.4,{s:18,c:'#c4d3d4',uma:1});
  [[e.pos+'.º','lugar'],[r.pts,'pontos'],[r.gm+'–'+r.gs,'golos']].forEach(([a,b],i)=>{c.texto(a,LX+i*2.6,4.95,2.4,.95,{t:1,s:48,c:BR,v:'b',uma:1});c.texto(b,LX+i*2.6,5.95,2.4,.35,{s:16,c:'#c4d3d4'})});
  c.texto('Dados atualizados a '+dl(G.atualizado),LX,6.75,7.8,.3,{s:12,c:'#9fb4b6'});
@@ -119,13 +138,13 @@ function diapositivos(c,{G,D,t,camisas,emb}){
 }
 
 /* camisa(k,i) devolve o SVG da página; aqui passa a imagem com cores fixas. */
-window.exportarScouting=async({G,D,t,tipo,camisa})=>{
+window.exportarScouting=async({G,D,t,tipo,camisa,src=k=>`emblemas/${k}.png`})=>{
  await Promise.all([...LIBS[tipo].map(script),...(document.fonts?['600 20px Oswald','400 16px "Public Sans"','700 16px "Public Sans"'].map(f=>document.fonts.load(f).catch(()=>0)):[])]);
  const emb={},E=D.equipas;
- await Promise.all(D.ordem.map(async k=>{emb[k]=await imagem(`emblemas/${k}.png`,k===t?376:188,k===t?376:188)}));
- const camisas=await Promise.all(E[t].equipamentos.slice(0,4).map((k,i)=>{const s=camisa(k,'x'+i).replace(/var\(--mut\)/g,MUT).replace(/viewBox="0 0 200 \d+"/,'xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 290" width="600" height="870"');return imagem('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s),600,870)}));
+ await Promise.all(D.ordem.map(async k=>{emb[k]=await imagem(src(k),k===t?376:188,k===t?376:188)}));
+ const camisas=await Promise.all((E[t].equipamentos||[]).slice(0,4).map((k,i)=>{const s=camisa(k,'x'+i).replace(/var\(--mut\)/g,MUT).replace(/viewBox="0 0 200 \d+"/,'xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 290" width="600" height="870"');return imagem('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s),600,870)}));
  const c=tipo==='pdf'?telaPdf():telaPpt();diapositivos(c,{G,D,t,camisas,emb});
- const nome=E[t].curto.replace(/[^\p{L}\p{N} .-]/gu,'').trim();
+ const nome=(E[t].curto+(D.simples?' Sub-15':'')).replace(/[^\p{L}\p{N} .-]/gu,'').trim();
  return {filename:`Scouting ${nome} ${G.epoca.replace('/','-')}.${tipo}`,data:await c.fim(`Scouting ${E[t].curto} ${G.epoca}`)};
 };
 }
