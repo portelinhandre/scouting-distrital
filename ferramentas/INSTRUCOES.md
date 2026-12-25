@@ -146,6 +146,8 @@ Ficheiros próprios: `base/sub17b.json` (dados) → `python3 ferramentas/sub17b.
 
 Ficheiros próprios: `base/sub19b.json` (dados) → `python3 ferramentas/sub19b.py AAAA-MM-DD` → `sub19b.json` (o que a página lê). Mesmas regras dos sub-15: só pesquisa normal, só dados de equipa, nunca nomes de jogadores, só a época 2026/27. Os emblemas são `emblemas/S29-XXX.png`; sem ficheiro, a página mostra a sigla.
 
+Onde se acharam mais resultados: a API de notícias da Rádio Cova da Beira (`https://rcb-radiocovadabeira.pt/wp-json/wp/v2/posts?search=sertanense`, crónicas do Sertanense e do Gouveia com resultados de toda a Série C) e a pesquisa normal por «Perfil do Treinador» ou por fichas de 2026/27 do clube, com os adversários e as datas, que devolve os últimos jogos com marcador.
+
 - Primeira fase concluída a 19/12/2026: quatro séries de 12 equipas, 11 jornadas. `deduzido` e `desfecho` como no Sub-17, II Divisão.
 - `jornada` é a última com tabela completa: 11 na Série D e 10 nas Séries A, B e C, por não se conhecerem os outros resultados da 11.ª. Quando se conhecerem, acrescenta-os a `resultados`, passa `jornada` a 11 e atualiza `tabela`.
 - `parcial: true` numa linha da tabela (Série C): contam só os resultados conhecidos. Tira a marca quando a linha ficar completa.

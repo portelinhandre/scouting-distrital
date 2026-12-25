@@ -181,8 +181,8 @@
      "v": 2,
      "e": 0,
      "d": 8,
-     "gm": null,
-     "gs": null,
+     "gm": 13,
+     "gs": 31,
      "pts": 6
     },
     {
@@ -201,8 +201,8 @@
      "v": 1,
      "e": 1,
      "d": 8,
-     "gm": null,
-     "gs": null,
+     "gm": 14,
+     "gs": 29,
      "pts": 4
     }
    ],
@@ -219,17 +219,23 @@
      "j": 1,
      "casa": "MIR",
      "fora": "MOR",
-     "golos": null,
+     "golos": [
+      0,
+      6
+     ],
      "data": null,
-     "desfecho": "D"
+     "deduzido": true
     },
     {
      "j": 1,
      "casa": "VAR",
      "fora": "STM",
-     "golos": null,
+     "golos": [
+      2,
+      1
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 1,
@@ -255,9 +261,12 @@
      "j": 1,
      "casa": "FRE",
      "fora": "CHA",
-     "golos": null,
+     "golos": [
+      2,
+      1
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 2,
@@ -299,9 +308,11 @@
      "j": 2,
      "casa": "CON",
      "fora": "LAG",
-     "golos": null,
-     "data": null,
-     "desfecho": "D"
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
     },
     {
      "j": 2,
@@ -317,17 +328,22 @@
      "j": 3,
      "casa": "LIM",
      "fora": "MOR",
-     "golos": null,
-     "data": null,
-     "desfecho": "D"
+     "golos": [
+      0,
+      4
+     ],
+     "data": null
     },
     {
      "j": 3,
      "casa": "AFS",
      "fora": "STM",
-     "golos": null,
+     "golos": [
+      0,
+      0
+     ],
      "data": null,
-     "desfecho": "E"
+     "deduzido": true
     },
     {
      "j": 3,
@@ -343,17 +359,21 @@
      "j": 3,
      "casa": "VAR",
      "fora": "CON",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      3,
+      2
+     ],
+     "data": null
     },
     {
      "j": 3,
      "casa": "LAG",
      "fora": "CHA",
-     "golos": null,
-     "data": null,
-     "desfecho": "D"
+     "golos": [
+      2,
+      3
+     ],
+     "data": null
     },
     {
      "j": 3,
@@ -377,9 +397,12 @@
      "j": 4,
      "casa": "STM",
      "fora": "LIM",
-     "golos": null,
+     "golos": [
+      1,
+      0
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 4,
@@ -415,17 +438,22 @@
      "j": 4,
      "casa": "MNH",
      "fora": "LAG",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      4,
+      1
+     ],
+     "data": null
     },
     {
      "j": 5,
      "casa": "MOR",
      "fora": "STM",
-     "golos": null,
+     "golos": [
+      2,
+      0
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 5,
@@ -441,9 +469,11 @@
      "j": 5,
      "casa": "AFS",
      "fora": "CON",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
     },
     {
      "j": 5,
@@ -469,9 +499,11 @@
      "j": 5,
      "casa": "FRE",
      "fora": "LAG",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      6,
+      2
+     ],
+     "data": null
     },
     {
      "j": 6,
@@ -497,9 +529,11 @@
      "j": 6,
      "casa": "CON",
      "fora": "LIM",
-     "golos": null,
-     "data": null,
-     "desfecho": "D"
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
     },
     {
      "j": 6,
@@ -515,17 +549,23 @@
      "j": 6,
      "casa": "MNH",
      "fora": "MIR",
-     "golos": null,
+     "golos": [
+      3,
+      1
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 6,
      "casa": "LAG",
      "fora": "VAR",
-     "golos": null,
+     "golos": [
+      1,
+      2
+     ],
      "data": null,
-     "desfecho": "D"
+     "deduzido": true
     },
     {
      "j": 7,
@@ -551,9 +591,11 @@
      "j": 7,
      "casa": "LIM",
      "fora": "CHA",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
     },
     {
      "j": 7,
@@ -713,9 +755,11 @@
      "j": 10,
      "casa": "FRE",
      "fora": "CON",
-     "golos": null,
-     "data": null,
-     "desfecho": "E"
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
     },
     {
      "j": 10,
@@ -1361,9 +1405,11 @@
      "j": 9,
      "casa": "ARR",
      "fora": "BMR",
-     "golos": null,
-     "data": null,
-     "desfecho": "D"
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
     },
     {
      "j": 9,
@@ -1447,6 +1493,16 @@
     },
     {
      "j": 11,
+     "casa": "ACV",
+     "fora": "BMR",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
      "casa": "SAN",
      "fora": "NAC",
      "golos": [
@@ -1462,7 +1518,7 @@
    "serie": "C",
    "jornada": 10,
    "zona": "Os dois primeiros vão à fase de subida; os outros, à manutenção.",
-   "nota": "Falta saber quem ganhou em dez jogos: nas equipas com menos de dez jogos na tabela, contam só os resultados conhecidos.",
+   "nota": "",
    "desistiu": [],
    "equipas": [
     [
@@ -1548,6 +1604,16 @@
      "pts": 24
     },
     {
+     "t": "ACA",
+     "j": 10,
+     "v": 7,
+     "e": 1,
+     "d": 2,
+     "gm": null,
+     "gs": null,
+     "pts": 22
+    },
+    {
      "t": "SAT",
      "j": 10,
      "v": 7,
@@ -1558,25 +1624,24 @@
      "pts": 21
     },
     {
-     "t": "ACA",
-     "j": 8,
-     "v": 5,
-     "e": 1,
-     "d": 2,
-     "gm": null,
-     "gs": null,
-     "pts": 16,
-     "parcial": true
-    },
-    {
-     "t": "GOU",
+     "t": "MRV",
      "j": 10,
      "v": 4,
-     "e": 1,
-     "d": 5,
+     "e": 3,
+     "d": 3,
      "gm": null,
      "gs": null,
-     "pts": 13
+     "pts": 15
+    },
+    {
+     "t": "ALC",
+     "j": 10,
+     "v": 5,
+     "e": 0,
+     "d": 5,
+     "gm": 21,
+     "gs": 23,
+     "pts": 15
     },
     {
      "t": "CAL",
@@ -1589,26 +1654,14 @@
      "pts": 13
     },
     {
-     "t": "MRV",
-     "j": 9,
-     "v": 3,
-     "e": 3,
-     "d": 3,
-     "gm": null,
-     "gs": null,
-     "pts": 12,
-     "parcial": true
-    },
-    {
-     "t": "ALC",
-     "j": 8,
+     "t": "GOU",
+     "j": 10,
      "v": 4,
-     "e": 0,
-     "d": 4,
-     "gm": null,
-     "gs": null,
-     "pts": 12,
-     "parcial": true
+     "e": 1,
+     "d": 5,
+     "gm": 9,
+     "gs": 15,
+     "pts": 13
     },
     {
      "t": "UNI",
@@ -1616,9 +1669,19 @@
      "v": 3,
      "e": 1,
      "d": 6,
+     "gm": 14,
+     "gs": 23,
+     "pts": 10
+    },
+    {
+     "t": "LUS",
+     "j": 10,
+     "v": 2,
+     "e": 0,
+     "d": 8,
      "gm": null,
      "gs": null,
-     "pts": 10
+     "pts": 6
     },
     {
      "t": "ELV",
@@ -1631,26 +1694,14 @@
      "pts": 6
     },
     {
-     "t": "LUS",
-     "j": 8,
-     "v": 1,
-     "e": 0,
-     "d": 7,
-     "gm": null,
-     "gs": null,
-     "pts": 3,
-     "parcial": true
-    },
-    {
      "t": "SER",
-     "j": 7,
+     "j": 10,
      "v": 0,
      "e": 2,
-     "d": 5,
-     "gm": null,
-     "gs": null,
-     "pts": 2,
-     "parcial": true
+     "d": 8,
+     "gm": 12,
+     "gs": 42,
+     "pts": 2
     }
    ],
    "resultados": [
@@ -1663,6 +1714,14 @@
       0
      ],
      "data": null
+    },
+    {
+     "j": 1,
+     "casa": "ELV",
+     "fora": "LUS",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
     },
     {
      "j": 1,
@@ -1726,6 +1785,14 @@
     },
     {
      "j": 2,
+     "casa": "ACA",
+     "fora": "ELV",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 2,
      "casa": "UNI",
      "fora": "EST",
      "golos": [
@@ -1736,6 +1803,16 @@
     },
     {
      "j": 2,
+     "casa": "ALC",
+     "fora": "SAT",
+     "golos": [
+      4,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
      "casa": "GOU",
      "fora": "CAL",
      "golos": [
@@ -1743,6 +1820,17 @@
       0
      ],
      "data": null
+    },
+    {
+     "j": 3,
+     "casa": "SER",
+     "fora": "LUS",
+     "golos": [
+      2,
+      3
+     ],
+     "data": null,
+     "deduzido": true
     },
     {
      "j": 3,
@@ -1778,9 +1866,12 @@
      "j": 3,
      "casa": "SAT",
      "fora": "GOU",
-     "golos": null,
+     "golos": [
+      6,
+      0
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 3,
@@ -1804,6 +1895,16 @@
     },
     {
      "j": 4,
+     "casa": "ACA",
+     "fora": "SER",
+     "golos": [
+      7,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
      "casa": "UNI",
      "fora": "MRV",
      "golos": [
@@ -1814,8 +1915,28 @@
     },
     {
      "j": 4,
+     "casa": "ALC",
+     "fora": "ELV",
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
      "casa": "GOU",
      "fora": "EST",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "CAL",
+     "fora": "SAT",
      "golos": [
       0,
       1
@@ -1926,6 +2047,14 @@
     },
     {
      "j": 6,
+     "casa": "CAL",
+     "fora": "ELV",
+     "golos": null,
+     "data": null,
+     "desfecho": "V"
+    },
+    {
+     "j": 6,
      "casa": "SAT",
      "fora": "EST",
      "golos": [
@@ -2028,6 +2157,16 @@
     },
     {
      "j": 8,
+     "casa": "CAL",
+     "fora": "SER",
+     "golos": [
+      4,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
      "casa": "SAT",
      "fora": "MRV",
      "golos": [
@@ -2118,9 +2257,11 @@
      "j": 10,
      "casa": "GOU",
      "fora": "UNI",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      4,
+      2
+     ],
+     "data": null
     },
     {
      "j": 10,
@@ -2154,6 +2295,24 @@
      "data": null
     },
     {
+     "j": 10,
+     "casa": "ELV",
+     "fora": "MRV",
+     "golos": null,
+     "data": null,
+     "desfecho": "D"
+    },
+    {
+     "j": 11,
+     "casa": "ALC",
+     "fora": "GOU",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
      "j": 11,
      "casa": "LUS",
      "fora": "EST",
@@ -2170,7 +2329,7 @@
    "serie": "D",
    "jornada": 11,
    "zona": "Os dois primeiros vão à fase de subida; os outros, à manutenção.",
-   "nota": "Montijo–Lusitano, da 10.ª jornada, foi noticiado como 1–0, mas a classificação do mesmo jornal só bate certo com um empate: ficou como empate, sem marcador.",
+   "nota": "",
    "desistiu": [],
    "equipas": [
     [
@@ -2271,8 +2430,8 @@
      "v": 6,
      "e": 3,
      "d": 2,
-     "gm": null,
-     "gs": null,
+     "gm": 23,
+     "gs": 10,
      "pts": 21
     },
     {
@@ -2949,9 +3108,11 @@
      "j": 10,
      "casa": "MON",
      "fora": "LGC",
-     "golos": null,
-     "data": null,
-     "desfecho": "E"
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
     },
     {
      "j": 11,
@@ -4272,6 +4433,38 @@
    "l": [
     [
      "Paulo Ferreira",
+     "Treinador"
+    ]
+   ]
+  },
+  "SAN": {
+   "l": [
+    [
+     "Rúben Neves",
+     "Treinador"
+    ]
+   ]
+  },
+  "BMR": {
+   "l": [
+    [
+     "Bruno Silva",
+     "Treinador"
+    ]
+   ]
+  },
+  "LAG": {
+   "l": [
+    [
+     "Pedro Félix",
+     "Treinador"
+    ]
+   ]
+  },
+  "UNI": {
+   "l": [
+    [
+     "Gonçalo Pinto",
      "Treinador"
     ]
    ]
