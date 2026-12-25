@@ -64,6 +64,10 @@ Prova à parte, com ficheiros próprios: `base/sub15.json` (dados) → `python3 
 - `resultados`: `j`, `casa`, `fora`, `golos` (ou null, só para mudar a data) e `data`. Jogo em atraso mantém a jornada original.
 - `tabela`: classificação publicada pela FPF. Só a troques por uma mais recente e completa das dez equipas; muda então `tabela_apos` e `tabela_data` (dia seguinte ao último jogo que ela inclui). As duas séries partilham estes campos: troca as duas ao mesmo tempo.
 - `agora`: [equipa, jogos, pontos] publicados depois da tabela. O motor confere-os quando conhece todos os jogos.
+- Só conta a época atual. Um resultado sem data ou sem prova de que é desta época não entra (as legendas de fotografias do zerozero misturam épocas).
+- Fontes que funcionam por pesquisa: páginas de equipa sub-15 do zerozero (não uses páginas de estádio), osbelenenses.com, fcalverca.pt ("JOGOS | …"), O Setubalense, estorilpraia.pt, futebol.portimonense.pt, fcporto.ws, glorioso1904.pt e Sofascore. Cuidado com rioavefc.pt/feminino/iniciados, que é a equipa feminina.
+- Classificações intermédias da série (fcfamalicao.pt/academia/sub-15/classificacao, vitoriasc.pt/sub-15) servem para deduzir resultados. Só entra um marcador deduzido quando é o único possível com a tabela oficial.
+- Não passes a outra prova da FPF enquanto faltarem resultados desta.
 - Se `sub15.py` der ERRO, corrige os dados, nunca o motor. Se não houver nada novo, não alteres nada: a data mostrada é a da última pesquisa com dados.
 - O regulamento de 2026/27 (quem passa ao apuramento de campeão) está por confirmar. Quando a primeira fase acabar (janeiro de 2027), pára e descreve no resumo: a segunda fase é uma prova nova.
 - Emblemas em `emblemas/S15-XXX.png`: sites oficiais (Feirense, Belenenses, Taboeira), Wikipédia e SeekLogo. Sem ficheiro, a página mostra a sigla; `sub15.py` precisa da pasta `emblemas/` para saber quais existem, por isso descarrega também os S15-*.png.

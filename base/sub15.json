@@ -465,6 +465,156 @@
       2
      ],
      "data": "2026-12-12"
+    },
+    {
+     "j": 1,
+     "casa": "BRA",
+     "fora": "PAC",
+     "golos": [
+      4,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "FCP",
+     "fora": "TON",
+     "golos": [
+      9,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "FCP",
+     "fora": "FAM",
+     "golos": [
+      9,
+      0
+     ],
+     "data": "2026-09-17"
+    },
+    {
+     "j": 7,
+     "casa": "GIL",
+     "fora": "PAC",
+     "golos": [
+      0,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "TON",
+     "fora": "PAC",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "RIO",
+     "fora": "TON",
+     "golos": [
+      2,
+      5
+     ],
+     "data": null
+    },
+    {
+     "j": 12,
+     "casa": "GIL",
+     "fora": "FEI",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 12,
+     "casa": "RIO",
+     "fora": "VSC",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 12,
+     "casa": "BRA",
+     "fora": "TON",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 13,
+     "casa": "TON",
+     "fora": "FAM",
+     "golos": [
+      3,
+      5
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "FCP",
+     "fora": "PAC",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "VSC",
+     "fora": "PAC",
+     "golos": [
+      0,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "FEI",
+     "fora": "FAM",
+     "golos": [
+      2,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "BRA",
+     "fora": "RIO",
+     "golos": [
+      5,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 14,
+     "casa": "VSC",
+     "fora": "TON",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
     }
    ]
   },
@@ -580,8 +730,8 @@
      "v": 4,
      "e": 2,
      "d": 5,
-     "gm": null,
-     "gs": null,
+     "gm": 20,
+     "gs": 21,
      "pts": 14
     },
     {
@@ -1009,6 +1159,336 @@
      "fora": "FAR",
      "golos": null,
      "data": "2027-01-09"
+    },
+    {
+     "j": 1,
+     "casa": "SLB",
+     "fora": "POR",
+     "golos": [
+      5,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 1,
+     "casa": "BEL",
+     "fora": "VFC",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 2,
+     "casa": "POR",
+     "fora": "SAN",
+     "golos": [
+      4,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "FAR",
+     "fora": "ALV",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-10-18"
+    },
+    {
+     "j": 4,
+     "casa": "VFC",
+     "fora": "ANC",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "ALV",
+     "fora": "BEL",
+     "golos": [
+      1,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "POR",
+     "fora": "VFC",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "FAR",
+     "fora": "BEL",
+     "golos": [
+      1,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "VFC",
+     "fora": "FAR",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "BEL",
+     "fora": "SLB",
+     "golos": [
+      1,
+      3
+     ],
+     "data": "2026-10-03"
+    },
+    {
+     "j": 6,
+     "casa": "ALV",
+     "fora": "SAN",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 6,
+     "casa": "EST",
+     "fora": "ANC",
+     "golos": [
+      6,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "POR",
+     "fora": "EST",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "FAR",
+     "fora": "SLB",
+     "golos": [
+      0,
+      6
+     ],
+     "data": null
+    },
+    {
+     "j": 7,
+     "casa": "ANC",
+     "fora": "ALV",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "EST",
+     "fora": "VFC",
+     "golos": [
+      4,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "VFC",
+     "fora": "ALV",
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "POR",
+     "fora": "BEL",
+     "golos": [
+      0,
+      5
+     ],
+     "data": null
+    },
+    {
+     "j": 9,
+     "casa": "ANC",
+     "fora": "SLB",
+     "golos": [
+      1,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "VFC",
+     "fora": "BEL",
+     "golos": [
+      0,
+      4
+     ],
+     "data": null
+    },
+    {
+     "j": 12,
+     "casa": "VFC",
+     "fora": "SAN",
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 12,
+     "casa": "EST",
+     "fora": "BEL",
+     "golos": [
+      2,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 12,
+     "casa": "ALV",
+     "fora": "FAR",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
+    },
+    {
+     "j": 13,
+     "casa": "FAR",
+     "fora": "POR",
+     "golos": [
+      3,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 13,
+     "casa": "ANC",
+     "fora": "VFC",
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 15,
+     "casa": "FAR",
+     "fora": "VFC",
+     "golos": [
+      0,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "BEL",
+     "fora": "EST",
+     "golos": [
+      5,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "SAN",
+     "fora": "VFC",
+     "golos": [
+      3,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 3,
+     "casa": "ANC",
+     "fora": "POR",
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
+    },
+    {
+     "j": 4,
+     "casa": "POR",
+     "fora": "FAR",
+     "golos": [
+      0,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 5,
+     "casa": "SAN",
+     "fora": "EST",
+     "golos": [
+      3,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 10,
+     "casa": "EST",
+     "fora": "FAR",
+     "golos": [
+      2,
+      0
+     ],
+     "data": null
+    },
+    {
+     "j": 11,
+     "casa": "ALV",
+     "fora": "EST",
+     "golos": [
+      1,
+      1
+     ],
+     "data": null
     }
    ]
   }
