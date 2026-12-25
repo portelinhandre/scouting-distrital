@@ -1565,11 +1565,15 @@
     "meias": null
    },
    {
-    "tipo": "Alternativo",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "tipo": "Usado em jogo",
+    "desc": "Laranja, calção e meias brancos, com o Nazarenos",
+    "camisola": {
+     "base": "#ee7a1c",
+     "manga": "#ee7a1c",
+     "gola": "#ee7a1c"
+    },
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
    },
    {
     "tipo": "Guarda-redes",
@@ -1584,7 +1588,7 @@
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Fotografia de imprensa regional: 18 de outubro de 2026."
+  "equip_nota": "Fotografias da imprensa regional: 18 de outubro de 2026 (preto e guarda-redes) e jogo com o Nazarenos, divulgada pelo Diário de Leiria em dezembro de 2026 (laranja)."
  },
  "NAV": {
   "equipamentos": [
@@ -1773,14 +1777,15 @@
   "equipamentos": [
    {
     "tipo": "Usado em jogo",
-    "desc": "Laranja, calção e meias brancos, fora de casa",
+    "desc": "Metade preta e metade branca, mangas trocadas, calção e meias pretos",
     "camisola": {
-     "base": "#ee7a1c",
-     "manga": "#ee7a1c",
-     "gola": "#ee7a1c"
+     "base": "#17181a",
+     "manga": "#ffffff",
+     "gola": "#ffffff",
+     "metade": "#ffffff"
     },
-    "calcao": "#ffffff",
-    "meias": "#ffffff"
+    "calcao": "#17181a",
+    "meias": "#17181a"
    },
    {
     "tipo": "Alternativo",
@@ -1791,7 +1796,7 @@
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Fotografia do Diário de Leiria: jogo em Castelo Branco, dezembro de 2026. Sem etiqueta oficial: a designação é uma leitura das fotografias."
+  "equip_nota": "Fotografia divulgada pelo Diário de Leiria em dezembro de 2026, de um jogo com a União da Serra. As equipas foram identificadas pelos emblemas. Sem etiqueta oficial: a designação é uma leitura da fotografia."
  },
  "FAZ": {
   "equipamentos": [

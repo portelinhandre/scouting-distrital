@@ -7269,11 +7269,70 @@ null
 ]
 },
 "BRB": {
-"fonte": "Sofascore",
-"parcial": true,
+"fonte": "zerozero e SC Braga, só jogadores com 18 anos ou mais",
 "j": [
 [
-"Afonso Sousa",
+"Gonçalo Dias",
+null,
+"GR",
+null,
+null,
+0,
+null,
+null
+],
+[
+"João Carvalho",
+null,
+"GR",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Gabriel Menezes",
+null,
+"GR",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Renato Amorim",
+null,
+"GR",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Tomás Marques",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Jónatas Noro",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Nuno Matos",
 null,
 "DEF",
 null,
@@ -7293,12 +7352,82 @@ null,
 null
 ],
 [
+"Afonso Sousa",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
 "Guilherme Costa",
 null,
 "DEF",
 null,
 null,
 1,
+null,
+null
+],
+[
+"João Matos",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Lucas Oliveira",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"João Salvador",
+null,
+"DEF",
+null,
+null,
+1,
+null,
+null
+],
+[
+"Diogo Lobo",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Samba Diatara",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"João Lomba",
+null,
+"MED",
+null,
+null,
+0,
 null,
 null
 ],
@@ -7313,12 +7442,62 @@ null,
 null
 ],
 [
-"João Aragão",
+"Yanis da Rocha",
 null,
 "MED",
 null,
 null,
-2,
+0,
+null,
+null
+],
+[
+"Dinis Gama",
+null,
+"MED",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Guilherme Barbosa",
+null,
+"MED",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Edgar Nanque",
+null,
+"MED",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Rodrigo Abreu",
+null,
+"MED",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Luisinho",
+null,
+"MED",
+null,
+null,
+0,
 null,
 null
 ],
@@ -7333,12 +7512,32 @@ null,
 null
 ],
 [
-"Rúben Furtado",
+"Yan Said",
 null,
 "AVA",
 null,
 null,
-4,
+0,
+null,
+null
+],
+[
+"Guilherme Moraes",
+null,
+"AVA",
+null,
+null,
+1,
+null,
+null
+],
+[
+"Afonso Duarte",
+null,
+"AVA",
+null,
+null,
+0,
 null,
 null
 ],
@@ -7353,12 +7552,102 @@ null,
 null
 ],
 [
+"Rodrigo Silva",
+null,
+"AVA",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Rúben Furtado",
+null,
+"AVA",
+null,
+null,
+4,
+null,
+null
+],
+[
+"João Vasconcelos",
+null,
+"AVA",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Francisco França",
+null,
+"AVA",
+null,
+null,
+3,
+null,
+null
+],
+[
 "Kauan Kelvin",
 null,
 "AVA",
 null,
 null,
 4,
+null,
+null
+],
+[
+"Kyanno Silva",
+null,
+"AVA",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Samy Merheg",
+null,
+"AVA",
+null,
+null,
+0,
+null,
+null
+],
+[
+"João Aragão",
+null,
+"AVA",
+null,
+null,
+2,
+null,
+null
+],
+[
+"Sandro Vidigal",
+null,
+"AVA",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Afonso Patrão",
+null,
+"AVA",
+null,
+null,
+0,
 null,
 null
 ],
@@ -7383,17 +7672,7 @@ null,
 null
 ],
 [
-"Guilherme Moraes",
-null,
-"AVA",
-null,
-null,
-1,
-null,
-null
-],
-[
-"Francisco França",
+"Tomás Muller",
 null,
 "AVA",
 null,
@@ -13625,7 +13904,7 @@ null
 ]
 },
 "BEI": {
-"fonte": "Sofascore",
+"fonte": "Notícias de Aveiro e Sofascore, já sem os três dispensados de dezembro",
 "parcial": true,
 "j": [
 [
@@ -13642,26 +13921,6 @@ null
 "Diogo Almeida",
 null,
 "GR",
-null,
-null,
-0,
-null,
-null
-],
-[
-"Gustavo Almeida",
-null,
-"DEF",
-null,
-null,
-4,
-null,
-null
-],
-[
-"Jorge Silva",
-null,
-"DEF",
 null,
 null,
 0,
@@ -13689,6 +13948,36 @@ null,
 null
 ],
 [
+"Diogo Abdul",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"André Motta",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Sana Mané",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
 "Ibrahima Sy",
 null,
 "MED",
@@ -13709,26 +13998,6 @@ null,
 null
 ],
 [
-"André Mendy",
-null,
-"MED",
-null,
-null,
-0,
-null,
-null
-],
-[
-"Marcelinho",
-null,
-"MED",
-null,
-null,
-0,
-null,
-null
-],
-[
 "Eduardo Souza",
 null,
 "MED",
@@ -13739,12 +14008,62 @@ null,
 null
 ],
 [
-"David Souza",
+"Lucas Ornellas",
+null,
+"MED",
+null,
+null,
+1,
+null,
+null
+],
+[
+"Di Matos",
+null,
+"MED",
+null,
+null,
+0,
+null,
+null
+],
+[
+"João Sá",
+null,
+"MED",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Gustavo Almeida",
 null,
 "AVA",
 null,
 null,
-0,
+4,
+null,
+null
+],
+[
+"David Oliveira",
+null,
+"AVA",
+null,
+null,
+2,
+null,
+null
+],
+[
+"Didi",
+null,
+"AVA",
+null,
+null,
+2,
 null,
 null
 ],
@@ -13759,7 +14078,27 @@ null,
 null
 ],
 [
-"Francisco Campos",
+"Francisco Martim",
+null,
+"AVA",
+null,
+null,
+0,
+null,
+null
+],
+[
+"André Mendy",
+null,
+"AVA",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Julián Perez",
 null,
 "AVA",
 null,
@@ -21770,6 +22109,371 @@ null,
 null,
 null,
 0,
+null,
+null
+]
+]
+},
+"SCB": {
+"fonte": "zerozero",
+"j": [
+[
+"José Roxo",
+null,
+"GR",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Neneca",
+null,
+"GR",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Cadu Neves",
+null,
+"GR",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Tomé Sousa",
+null,
+"GR",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Pedro Tavares",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Yan Feres",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"João Vilela",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Samuel Velho",
+null,
+"DEF",
+null,
+null,
+1,
+null,
+null
+],
+[
+"Edgar Antunes",
+null,
+"DEF",
+null,
+null,
+1,
+null,
+null
+],
+[
+"José Franco",
+null,
+"DEF",
+null,
+null,
+1,
+null,
+null
+],
+[
+"Marcos Pacheco",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Pedro Correia",
+null,
+"DEF",
+null,
+null,
+1,
+null,
+null
+],
+[
+"Rodrigo Dias",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Kamika",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Elson Santos",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"MT",
+null,
+"DEF",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Diogo Andrade",
+null,
+"MED",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Martim Madeira",
+null,
+"MED",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Pedro Jesus",
+null,
+"MED",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Jaime Medeiros",
+null,
+"MED",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Thiago Medeiros",
+null,
+"MED",
+null,
+null,
+1,
+null,
+null
+],
+[
+"Diego Tavares",
+null,
+"MED",
+null,
+null,
+1,
+null,
+null
+],
+[
+"Seydou Fofana",
+null,
+"MED",
+null,
+null,
+1,
+null,
+null
+],
+[
+"Leonardo Ponte",
+null,
+"MED",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Rúben Pestana",
+null,
+"MED",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Fredy",
+null,
+"MED",
+null,
+null,
+3,
+null,
+null
+],
+[
+"Lucas Santos",
+null,
+"AVA",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Luiz Otávio",
+null,
+"AVA",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Afonso Duarte",
+null,
+"AVA",
+null,
+null,
+1,
+null,
+null
+],
+[
+"João Barros",
+null,
+"AVA",
+null,
+null,
+2,
+null,
+null
+],
+[
+"Ricardo Brito",
+null,
+"AVA",
+null,
+null,
+3,
+null,
+null
+],
+[
+"Gonçalo Antunes",
+null,
+"AVA",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Tiago Duarte",
+null,
+"AVA",
+null,
+null,
+0,
+null,
+null
+],
+[
+"Osvaldo Miranda",
+null,
+"AVA",
+null,
+null,
+1,
+null,
+null
+],
+[
+"Lucas Reis",
+null,
+"AVA",
+null,
+null,
+1,
+null,
+null
+],
+[
+"Fábio Ferreira",
+null,
+"AVA",
+null,
+null,
+1,
 null,
 null
 ]
