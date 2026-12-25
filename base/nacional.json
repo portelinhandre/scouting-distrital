@@ -1,655 +1,6369 @@
-{"atualizado": "2026-12-25", "datas": {"liga3": ["2026-08-09", "2026-08-16", "2026-08-23", "2026-09-06", "2026-09-13", "2026-10-11", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-28", "2026-12-06", "2026-12-13", "2026-12-20", "2027-01-03", "2027-01-10", "2027-01-17", "2027-01-24", "2027-01-30"], "cp": ["2026-08-16", "2026-08-23", "2026-09-06", "2026-09-13", "2026-10-11", "2026-10-25", "2026-11-01", "2026-11-08", "2026-11-28", "2026-12-06", "2026-12-13", "2026-12-20", "2027-01-10", "2027-01-17", "2027-01-24", "2027-01-30", "2027-02-07", "2027-02-14", "2027-02-21", "2027-02-28", "2027-03-07", "2027-03-14", "2027-03-21", "2027-04-04", "2027-04-11", "2027-04-17"]}, "tecnica": {
-"PAR": [["Agostinho Bento", "Treinador"]], 
-"LEC": [["Mika", "Treinador"]], 
-"MCO": [["Milton Mendes", "Treinador"]], 
-"VIA": [["Filipe Mesquita", "Treinador"]], 
-"FAF": [["Mário Ferreira", "Treinador"]], 
-"VAR": [["André Pinto", "Treinador"]], 
-"PAC": [["Vítor Paneira", "Treinador"]], 
-"TRO": [["Ricardo Malafaia", "Treinador"]], 
-"VSB": [["Gil Lameiras", "Treinador"]], 
-"BEL": [["Gonçalo Brandão", "Treinador"]], 
-"ATL": [["Pedro D'Oliveira", "Treinador"]], 
-"MAF": [["Tim Sparv", "Treinador"]], 
-"USA": [["Dimas Teixeira", "Treinador"]], 
-"OLI": [["Pedro Ribeiro", "Treinador"]], 
-"LOU": [["Pedro Russiano", "Treinador"]], 
-"LUS": [["Carlos Fernandes", "Treinador"]], 
-"CAL": [["João Aguiar", "Treinador"]], 
-"COV": [["Dani Matos", "Treinador"], ["João Caridade", "Treinador-adjunto"]], 
-"SER": [["Natan Costa", "Treinador"]], 
-"BRB": [["Rúben Teles", "Treinador"], ["Pedro Costa", "Treinador-adjunto"], ["Tiago Silva", "Treinador-adjunto"], ["Diogo Silva", "Treinador-adjunto"]], 
-"TIR": [["Marco Louçano", "Treinador"], ["Jorge Alves", "Treinador-adjunto"]], 
-"LIM": [["Rui Antunes", "Treinador"]], 
-"BRG": [["André Irulegui", "Treinador"], ["Luís Borges", "Treinador-adjunto"], ["Bruno Rato", "Treinador de guarda-redes"]], 
-"MAI": [["Bock", "Treinador"], ["Pedro Monteiro", "Treinador-adjunto"]], 
-"CHB": [["Bruno Batista", "Treinador"], ["Rodrigo Pian", "Treinador-adjunto"], ["Rui Valente", "Treinador-adjunto"], ["José Joaquim", "Treinador de guarda-redes"], ["Gabriel Sol", "Analista"]], 
-"PBA": [["Fernando Rego", "Treinador"]], 
-"MON": [["José Manuel Viage", "Treinador"], ["Miguel Carvalho", "Treinador-adjunto"]], 
-"CEL": [["Domingos Barros", "Treinador"]], 
-"REB": [["Eurico Couto", "Treinador"], ["Rochinha", "Treinador-adjunto"]], 
-"BRI": [["Nélson Almeida", "Treinador"]], 
-"MFO": [["Hugo Xavier", "Treinador"]], 
-"VIN": [["Rafael Pinheiro", "Treinador"]], 
-"OVA": [["Hélder Castro", "Treinador"]], 
-"FLO": [["Fábio Vieira", "Treinador"]], 
-"CAM": [["André Anastácio", "Treinador"]], 
-"CAS": [["João Pica", "Treinador"], ["Diogo Santos", "Treinador-adjunto"], ["Tó Oliveira", "Treinador de guarda-redes"], ["Ana Margarida Loureiro", "Fisioterapeuta"]], 
-"MAC": [["António Oliveira", "Treinador"], ["Hernâni Tomás", "Treinador-adjunto"]], 
-"SAJ": [["Pedro Hipólito", "Treinador"], ["Emídio Cobra", "Treinador-adjunto"], ["Ruben Gomes", "Treinador-adjunto"]], 
-"SAL": [["Rui Eduardo Borges", "Treinador"]], 
-"LAM": [["Tiago Leite", "Treinador"]], 
-"ALP": [["Hélder Pereira", "Treinador"]], 
-"CIN": [["Paulo Mendes", "Treinador"]], 
-"ECA": [["Daniel Ferreira", "Treinador"]], 
-"BEI": [["Fábio Barros (Fabeta)", "Treinador"], ["Henrique Martins", "Treinador-adjunto"], ["Rui Santana", "Treinador-adjunto"], ["José Dias", "Treinador-adjunto"]], 
-"SOU": [["Sérgio Martins", "Treinador"], ["Francisco Carneiro", "Treinador-adjunto"]], 
-"GUA": [["Rui Ferreira", "Treinador"], ["João Soares", "Treinador-adjunto"], ["Igor Rosário", "Treinador de guarda-redes"], ["Bernardo Pinheiro", "Preparador físico"], ["Miguel Gonçalo", "Analista"]], 
-"MLV": [["Paulo Silva", "Treinador"]], 
-"MOR": [["Pedro Alegre", "Treinador"], ["André Vieira", "Treinador-adjunto"], ["João Silva", "Treinador-adjunto"], ["Nuno Silva", "Treinador de guarda-redes"], ["Nuno Borges", "Analista"]], 
-"OHO": [["Nuno Pedro", "Treinador"]], 
-"ELV": [["Ivo Miranda", "Treinador"]], 
-"NAV": [["Pedro Emanuel", "Treinador"]], 
-"SIN": [["Carlos Pinto", "Treinador"]], 
-"IMO": [["Leandro Palma", "Treinador"]], 
-"SCB": [["Danildo Accioly", "Treinador"], ["Henrique Martins", "Treinador-adjunto"], ["Elson Botelho", "Treinador-adjunto"]], 
-"VFC": [["João Nívea", "Treinador"]], 
-"AMO": [["Vítor Gamito", "Treinador"], ["Mário Palmeira", "Equipa técnica"], ["Filipe Fernandes", "Analista"], ["Tomé Rocha", "Treinador de guarda-redes"]], 
-"ALC": [["Toni Pereira", "Treinador"]], 
-"FAZ": [["Diogo Cordeiro", "Treinador interino, anunciado em novembro"]], 
-"ALB": [["Nélson Antunes", "Treinador"]], 
-"FAT": [["Nuno Kata", "Treinador"]], 
-"BCB": [["Nuno Rolão", "Treinador"]], 
-"NOG": [["Filipe Alexandre Salvado", "Treinador"]], 
-"SRP": [["João Daniel Rico", "Treinador"], ["Rafael Lopes", "Treinador-adjunto"]], 
-"LAJ": [["Nuno Janeiro", "Treinador"]], 
-"ALJ": [["João Nunes", "Treinador"]], 
-"STN": [["Gonçalo Cruz", "Treinador"], ["André Marques", "Treinador-adjunto"], ["Paulo Salgado", "Treinador de guarda-redes"]]}, "notas": {"DEZ": "Em novembro, o Conselho de Disciplina da FPF desclassificou o clube e suspendeu-o por um ano. O tribunal suspendeu a execução dessas sanções (Correio de Sintra, 30/11/2026) e a equipa continua em prova.", "PAR": "Já garantiu um lugar na fase de subida.", "SJV": "O treinador Sandro Raniere saiu em novembro. O sucessor está por confirmar.", "USE": "O treinador Pedro Emanuel saiu para a Naval em novembro. O sucessor está por confirmar."}, "series": [
-{"id": "l3a", "liga": true, "serie": "A", "ordem": ["PAR", "LEC", "MCO", "VIA", "VAR", "FAF", "PAC", "VSB", "TRO", "SJV"], "oficial": {"PAR": 34, "LEC": 21, "MCO": 19, "VIA": 18, "VAR": 16, "FAF": 16, "PAC": 15, "VSB": 15, "TRO": 12, "SJV": 10}, "equipas": [
-{"t": "PAR", "nome": "USC Paredes", "curto": "Paredes", "cor": "#1f5f8b", "cor2": "#f2c230"}, 
-{"t": "LEC", "nome": "Leça FC", "curto": "Leça", "cor": "#0b6b3a", "cor2": "#f2c230"}, 
-{"t": "MCO", "nome": "AD Marco 09", "curto": "Marco 09", "cor": "#b3141c", "cor2": "#ffffff"}, 
-{"t": "VIA", "nome": "SC Vianense", "curto": "Vianense", "cor": "#14538a", "cor2": "#f2c230"}, 
-{"t": "VAR", "nome": "Varzim SC", "curto": "Varzim", "cor": "#14345c", "cor2": "#f2c230"}, 
-{"t": "FAF", "nome": "AD Fafe", "curto": "Fafe", "cor": "#151515", "cor2": "#f2c500"}, 
-{"t": "PAC", "nome": "FC Paços de Ferreira", "curto": "Paços Ferreira", "cor": "#0d6b34", "cor2": "#f2e200"}, 
-{"t": "VSB", "nome": "Vitória SC B", "curto": "Vitória SC B", "cor": "#141414", "cor2": "#ffffff"}, 
-{"t": "TRO", "nome": "CD Trofense", "curto": "Trofense", "cor": "#1a2f5e", "cor2": "#d9232e"}, 
-{"t": "SJV", "nome": "SC São João de Ver", "curto": "São João de Ver", "cor": "#b3141c", "cor2": "#ffffff"}], "resultados": [
-{"j": 1, "casa": "PAR", "fora": "VSB", "golos": [3, 1], "data": "2026-08-07"}, 
-{"j": 1, "casa": "MCO", "fora": "PAC", "golos": [2, 1], "data": "2026-08-09"}, 
-{"j": 1, "casa": "TRO", "fora": "VAR", "golos": [0, 1], "data": "2026-08-09"}, 
-{"j": 1, "casa": "FAF", "fora": "VIA", "golos": [0, 0], "data": "2026-08-09"}, 
-{"j": 1, "casa": "LEC", "fora": "SJV", "golos": [1, 1], "data": "2026-08-09"}, 
-{"j": 2, "casa": "VSB", "fora": "LEC", "golos": [2, 0], "data": "2026-08-15"}, 
-{"j": 2, "casa": "PAC", "fora": "PAR", "golos": [0, 1], "data": "2026-08-15"}, 
-{"j": 2, "casa": "VIA", "fora": "TRO", "golos": [2, 0], "data": "2026-08-15"}, 
-{"j": 2, "casa": "SJV", "fora": "FAF", "golos": [1, 3], "data": "2026-08-16"}, 
-{"j": 2, "casa": "VAR", "fora": "MCO", "golos": [2, 1], "data": "2026-08-16"}, 
-{"j": 3, "casa": "FAF", "fora": "VSB", "golos": [1, 1], "data": "2026-08-21"}, 
-{"j": 3, "casa": "TRO", "fora": "SJV", "golos": [1, 0], "data": "2026-08-22"}, 
-{"j": 3, "casa": "PAC", "fora": "VAR", "golos": [1, 4], "data": "2026-08-22"}, 
-{"j": 3, "casa": "PAR", "fora": "LEC", "golos": [1, 2], "data": "2026-08-23"}, 
-{"j": 3, "casa": "MCO", "fora": "VIA", "golos": [2, 0], "data": "2026-08-23"}, 
-{"j": 4, "casa": "VIA", "fora": "PAC", "golos": [2, 2], "data": "2026-09-05"}, 
-{"j": 4, "casa": "VSB", "fora": "TRO", "golos": [0, 0], "data": "2026-09-05"}, 
-{"j": 4, "casa": "VAR", "fora": "PAR", "golos": [0, 1], "data": "2026-09-05"}, 
-{"j": 4, "casa": "LEC", "fora": "FAF", "golos": [0, 3], "data": "2026-09-06"}, 
-{"j": 4, "casa": "SJV", "fora": "MCO", "golos": [0, 0], "data": "2026-09-06"}, 
-{"j": 5, "casa": "VAR", "fora": "VIA", "golos": [1, 2], "data": "2026-09-12"}, 
-{"j": 5, "casa": "MCO", "fora": "VSB", "golos": [1, 0], "data": "2026-09-12"}, 
-{"j": 5, "casa": "TRO", "fora": "LEC", "golos": [1, 4], "data": "2026-09-12"}, 
-{"j": 5, "casa": "PAC", "fora": "SJV", "golos": [1, 1], "data": "2026-09-13"}, 
-{"j": 5, "casa": "PAR", "fora": "FAF", "golos": [2, 1], "data": "2026-09-13"}, 
-{"j": 6, "casa": "LEC", "fora": "MCO", "golos": [2, 0], "data": "2026-10-10"}, 
-{"j": 6, "casa": "VIA", "fora": "PAR", "golos": [3, 3], "data": "2026-10-10"}, 
-{"j": 6, "casa": "VSB", "fora": "PAC", "golos": [0, 1], "data": "2026-10-11"}, 
-{"j": 6, "casa": "SJV", "fora": "VAR", "golos": [2, 1], "data": "2026-10-11"}, 
-{"j": 6, "casa": "FAF", "fora": "TRO", "golos": [2, 2], "data": "2026-10-11"}, 
-{"j": 7, "casa": "PAC", "fora": "LEC", "golos": [1, 0], "data": "2026-10-23"}, 
-{"j": 7, "casa": "PAR", "fora": "TRO", "golos": [4, 0], "data": "2026-10-24"}, 
-{"j": 7, "casa": "MCO", "fora": "FAF", "golos": [0, 0], "data": "2026-10-25"}, 
-{"j": 7, "casa": "VIA", "fora": "SJV", "golos": [1, 3], "data": "2026-10-25"}, 
-{"j": 7, "casa": "VAR", "fora": "VSB", "golos": [2, 4], "data": "2026-10-25"}, 
-{"j": 8, "casa": "FAF", "fora": "PAC", "golos": [3, 1], "data": "2026-10-30"}, 
-{"j": 8, "casa": "LEC", "fora": "VAR", "golos": [2, 0], "data": "2026-10-31"}, 
-{"j": 8, "casa": "TRO", "fora": "MCO", "golos": [0, 2], "data": "2026-10-31"}, 
-{"j": 8, "casa": "VSB", "fora": "VIA", "golos": [2, 2], "data": "2026-11-01"}, 
-{"j": 8, "casa": "PAR", "fora": "SJV", "golos": [2, 1], "data": "2026-11-01"}, 
-{"j": 9, "casa": "SJV", "fora": "VSB", "golos": [0, 2], "data": "2026-11-07"}, 
-{"j": 9, "casa": "VIA", "fora": "LEC", "golos": [0, 0], "data": "2026-11-07"}, 
-{"j": 9, "casa": "MCO", "fora": "PAR", "golos": [1, 3], "data": "2026-11-07"}, 
-{"j": 9, "casa": "VAR", "fora": "FAF", "golos": [2, 0], "data": "2026-11-08"}, 
-{"j": 9, "casa": "PAC", "fora": "TRO", "golos": [4, 3], "data": "2026-11-08"}, 
-{"j": 10, "casa": "VAR", "fora": "TRO", "golos": [0, 1], "data": "2026-11-28"}, 
-{"j": 10, "casa": "PAC", "fora": "MCO", "golos": [1, 1], "data": "2026-11-28"}, 
-{"j": 10, "casa": "VIA", "fora": "FAF", "golos": [1, 1], "data": "2026-11-29"}, 
-{"j": 10, "casa": "SJV", "fora": "LEC", "golos": [0, 2], "data": "2026-11-29"}, 
-{"j": 10, "casa": "VSB", "fora": "PAR", "golos": [0, 1], "data": "2026-11-29"}, 
-{"j": 11, "casa": "MCO", "fora": "VAR", "golos": [1, 1], "data": "2026-12-04"}, 
-{"j": 11, "casa": "TRO", "fora": "VIA", "golos": [1, 2], "data": "2026-12-05"}, 
-{"j": 11, "casa": "FAF", "fora": "SJV", "golos": [1, 1], "data": "2026-12-05"}, 
-{"j": 11, "casa": "PAR", "fora": "PAC", "golos": [2, 1], "data": "2026-12-05"}, 
-{"j": 11, "casa": "LEC", "fora": "VSB", "golos": [1, 1], "data": "2026-12-06"}, 
-{"j": 12, "casa": "VIA", "fora": "MCO", "golos": [2, 0], "data": "2026-12-12"}, 
-{"j": 12, "casa": "SJV", "fora": "TRO", "golos": [0, 2], "data": "2026-12-12"}, 
-{"j": 12, "casa": "LEC", "fora": "PAR", "golos": [2, 4], "data": "2026-12-12"}, 
-{"j": 12, "casa": "VAR", "fora": "PAC", "golos": [2, 1], "data": "2026-12-13"}, 
-{"j": 12, "casa": "VSB", "fora": "FAF", "golos": [1, 1], "data": "2026-12-13"}, 
-{"j": 13, "casa": "MCO", "fora": "SJV", "golos": [2, 0], "data": "2026-12-19"}, 
-{"j": 13, "casa": "TRO", "fora": "VSB", "golos": [1, 1], "data": "2026-12-19"}, 
-{"j": 13, "casa": "FAF", "fora": "LEC", "golos": [0, 4], "data": "2026-12-20"}, 
-{"j": 13, "casa": "PAC", "fora": "VIA", "golos": [3, 2], "data": "2026-12-20"}, 
-{"j": 13, "casa": "PAR", "fora": "VAR", "golos": [2, 1], "data": "2026-12-20"}], "marcados": [
-{"j": 14, "casa": "VSB", "fora": "MCO", "data": "2027-01-03", "hora": "11:00"}, 
-{"j": 14, "casa": "VIA", "fora": "VAR", "data": "2027-01-03", "hora": "15:00"}, 
-{"j": 14, "casa": "LEC", "fora": "TRO", "data": "2027-01-03", "hora": "15:00"}, 
-{"j": 14, "casa": "SJV", "fora": "PAC", "data": "2027-01-03", "hora": "15:00"}, 
-{"j": 14, "casa": "FAF", "fora": "PAR", "data": "2027-01-04", "hora": "20:30"}]}, 
-{"id": "l3b", "liga": true, "serie": "B", "ordem": ["BEL", "ATL", "USA", "MAF", "OLI", "LOU", "LUS", "CAL", "COV", "SER"], "oficial": {"BEL": 27, "ATL": 24, "USA": 21, "MAF": 21, "OLI": 18, "LOU": 17, "LUS": 17, "CAL": 13, "COV": 11, "SER": 11}, "equipas": [
-{"t": "BEL", "nome": "CF Os Belenenses", "curto": "Belenenses", "cor": "#0e3a72", "cor2": "#d9232e"}, 
-{"t": "ATL", "nome": "Atlético CP", "curto": "Atlético CP", "cor": "#0f3a7d", "cor2": "#f2c500"}, 
-{"t": "USA", "nome": "União de Santarém", "curto": "U. Santarém", "cor": "#151515", "cor2": "#f2a900"}, 
-{"t": "MAF", "nome": "CD Mafra", "curto": "Mafra", "cor": "#0a6b2f", "cor2": "#f7e600"}, 
-{"t": "OLI", "nome": "UD Oliveirense", "curto": "Oliveirense", "cor": "#b5121b", "cor2": "#1b1b1b"}, 
-{"t": "LOU", "nome": "Louletano DC", "curto": "Louletano", "cor": "#a3202a", "cor2": "#ffffff"}, 
-{"t": "LUS", "nome": "Lusitano de Évora", "curto": "Lusitano Évora", "cor": "#0f6b3c", "cor2": "#d9232e"}, 
-{"t": "CAL", "nome": "Caldas SC", "curto": "Caldas", "cor": "#111111", "cor2": "#d9232e"}, 
-{"t": "COV", "nome": "SC Covilhã", "curto": "Covilhã", "cor": "#0c6b3f", "cor2": "#ffffff"}, 
-{"t": "SER", "nome": "GD Vitória de Sernache", "curto": "Vit. Sernache", "cor": "#1c1c1c", "cor2": "#f7e000"}], "resultados": [
-{"j": 1, "casa": "OLI", "fora": "LOU", "golos": [0, 0], "data": "2026-08-08"}, 
-{"j": 1, "casa": "COV", "fora": "USA", "golos": [2, 0], "data": "2026-08-08"}, 
-{"j": 1, "casa": "BEL", "fora": "CAL", "golos": [1, 0], "data": "2026-08-08"}, 
-{"j": 1, "casa": "MAF", "fora": "SER", "golos": [5, 0], "data": "2026-08-08"}, 
-{"j": 1, "casa": "LUS", "fora": "ATL", "golos": [0, 1], "data": "2026-08-08"}, 
-{"j": 2, "casa": "USA", "fora": "OLI", "golos": [1, 1], "data": "2026-08-14"}, 
-{"j": 2, "casa": "ATL", "fora": "MAF", "golos": [1, 1], "data": "2026-08-15"}, 
-{"j": 2, "casa": "LOU", "fora": "BEL", "golos": [1, 3], "data": "2026-08-15"}, 
-{"j": 2, "casa": "SER", "fora": "COV", "golos": [0, 0], "data": "2026-08-16"}, 
-{"j": 2, "casa": "CAL", "fora": "LUS", "golos": [0, 0], "data": "2026-08-16"}, 
-{"j": 3, "casa": "BEL", "fora": "USA", "golos": [5, 0], "data": "2026-08-22"}, 
-{"j": 3, "casa": "LUS", "fora": "MAF", "golos": [2, 1], "data": "2026-08-22"}, 
-{"j": 3, "casa": "COV", "fora": "ATL", "golos": [0, 3], "data": "2026-08-22"}, 
-{"j": 3, "casa": "CAL", "fora": "LOU", "golos": [2, 4], "data": "2026-08-23"}, 
-{"j": 3, "casa": "OLI", "fora": "SER", "golos": [3, 2], "data": "2026-08-23"}, 
-{"j": 4, "casa": "USA", "fora": "CAL", "golos": [0, 1], "data": "2026-09-04"}, 
-{"j": 4, "casa": "MAF", "fora": "COV", "golos": [1, 0], "data": "2026-09-05"}, 
-{"j": 4, "casa": "SER", "fora": "BEL", "golos": [1, 3], "data": "2026-09-06"}, 
-{"j": 4, "casa": "ATL", "fora": "OLI", "golos": [3, 1], "data": "2026-09-06"}, 
-{"j": 4, "casa": "LOU", "fora": "LUS", "golos": [1, 0], "data": "2026-09-06"}, 
-{"j": 5, "casa": "OLI", "fora": "MAF", "golos": [2, 1], "data": "2026-09-12"}, 
-{"j": 5, "casa": "LOU", "fora": "USA", "golos": [1, 2], "data": "2026-09-12"}, 
-{"j": 5, "casa": "LUS", "fora": "COV", "golos": [2, 2], "data": "2026-09-12"}, 
-{"j": 5, "casa": "BEL", "fora": "ATL", "golos": [1, 0], "data": "2026-09-13"}, 
-{"j": 5, "casa": "CAL", "fora": "SER", "golos": [2, 0], "data": "2026-09-13"}, 
-{"j": 6, "casa": "USA", "fora": "LUS", "golos": [3, 0], "data": "2026-10-09"}, 
-{"j": 6, "casa": "SER", "fora": "LOU", "golos": [1, 0], "data": "2026-10-10"}, 
-{"j": 6, "casa": "COV", "fora": "OLI", "golos": [0, 0], "data": "2026-10-10"}, 
-{"j": 6, "casa": "MAF", "fora": "BEL", "golos": [2, 2], "data": "2026-10-11"}, 
-{"j": 6, "casa": "ATL", "fora": "CAL", "golos": [4, 1], "data": "2026-10-11"}, 
-{"j": 7, "casa": "CAL", "fora": "MAF", "golos": [3, 3], "data": "2026-10-24"}, 
-{"j": 7, "casa": "LUS", "fora": "OLI", "golos": [2, 2], "data": "2026-10-24"}, 
-{"j": 7, "casa": "USA", "fora": "SER", "golos": [2, 1], "data": "2026-10-25"}, 
-{"j": 7, "casa": "LOU", "fora": "ATL", "golos": [2, 2], "data": "2026-10-25"}, 
-{"j": 7, "casa": "BEL", "fora": "COV", "golos": [1, 1], "data": "2026-10-25"}, 
-{"j": 8, "casa": "ATL", "fora": "USA", "golos": [3, 1], "data": "2026-10-31"}, 
-{"j": 8, "casa": "MAF", "fora": "LOU", "golos": [2, 1], "data": "2026-10-31"}, 
-{"j": 8, "casa": "OLI", "fora": "BEL", "golos": [1, 2], "data": "2026-10-31"}, 
-{"j": 8, "casa": "LUS", "fora": "SER", "golos": [0, 1], "data": "2026-11-01"}, 
-{"j": 8, "casa": "COV", "fora": "CAL", "golos": [0, 1], "data": "2026-11-01"}, 
-{"j": 9, "casa": "USA", "fora": "MAF", "golos": [2, 1], "data": "2026-11-06"}, 
-{"j": 9, "casa": "BEL", "fora": "LUS", "golos": [0, 0], "data": "2026-11-06"}, 
-{"j": 9, "casa": "CAL", "fora": "OLI", "golos": [0, 1], "data": "2026-11-07"}, 
-{"j": 9, "casa": "LOU", "fora": "COV", "golos": [2, 0], "data": "2026-11-08"}, 
-{"j": 9, "casa": "SER", "fora": "ATL", "golos": [0, 1], "data": "2026-11-08"}, 
-{"j": 10, "casa": "CAL", "fora": "BEL", "golos": [1, 2], "data": "2026-11-29"}, 
-{"j": 10, "casa": "LOU", "fora": "OLI", "golos": [0, 1], "data": "2026-11-29"}, 
-{"j": 10, "casa": "SER", "fora": "MAF", "golos": [1, 0], "data": "2026-11-29"}, 
-{"j": 10, "casa": "ATL", "fora": "LUS", "golos": [0, 1], "data": "2026-11-29"}, 
-{"j": 10, "casa": "USA", "fora": "COV", "golos": [3, 2], "data": "2026-11-29"}, 
-{"j": 11, "casa": "LUS", "fora": "CAL", "golos": [2, 2], "data": "2026-12-05"}, 
-{"j": 11, "casa": "BEL", "fora": "LOU", "golos": [0, 1], "data": "2026-12-06"}, 
-{"j": 11, "casa": "COV", "fora": "SER", "golos": [1, 0], "data": "2026-12-06"}, 
-{"j": 11, "casa": "OLI", "fora": "USA", "golos": [1, 1], "data": "2026-12-06"}, 
-{"j": 11, "casa": "MAF", "fora": "ATL", "golos": [2, 1], "data": "2026-12-06"}, 
-{"j": 12, "casa": "MAF", "fora": "LUS", "golos": [3, 0], "data": "2026-12-11"}, 
-{"j": 12, "casa": "USA", "fora": "BEL", "golos": [4, 2], "data": "2026-12-12"}, 
-{"j": 12, "casa": "ATL", "fora": "COV", "golos": [2, 2], "data": "2026-12-12"}, 
-{"j": 12, "casa": "LOU", "fora": "CAL", "golos": [2, 0], "data": "2026-12-13"}, 
-{"j": 12, "casa": "SER", "fora": "OLI", "golos": [0, 0], "data": "2026-12-13"}, 
-{"j": 13, "casa": "BEL", "fora": "SER", "golos": [2, 1], "data": "2026-12-19"}, 
-{"j": 13, "casa": "CAL", "fora": "USA", "golos": [2, 2], "data": "2026-12-19"}, 
-{"j": 13, "casa": "LUS", "fora": "LOU", "golos": [1, 0], "data": "2026-12-19"}, 
-{"j": 13, "casa": "OLI", "fora": "ATL", "golos": [0, 1], "data": "2026-12-20"}, 
-{"j": 13, "casa": "COV", "fora": "MAF", "golos": [0, 1], "data": "2026-12-20"}, 
-{"j": 14, "casa": "COV", "fora": "LUS", "golos": [1, 2], "data": "2026-11-21"}], "marcados": [
-{"j": 14, "casa": "ATL", "fora": "BEL", "data": "2027-01-03", "hora": "14:00"}, 
-{"j": 14, "casa": "SER", "fora": "CAL", "data": "2027-01-03", "hora": "15:00"}, 
-{"j": 14, "casa": "USA", "fora": "LOU", "data": "2027-01-03", "hora": "16:00"}, 
-{"j": 14, "casa": "MAF", "fora": "OLI", "data": "2027-01-03", "hora": "20:30"}]}, 
-{"id": "cp1", "liga": false, "serie": "1", "ordem": ["BRB", "TIR", "LIM", "BRG", "MAI", "CHB", "PBA", "MON", "CEL", "REB", "VIM", "BRI", "MFO", "VIN"], "oficial": {"BRB": 26, "TIR": 23, "LIM": 22, "BRG": 22, "MAI": 20, "CHB": 19, "PBA": 17, "MON": 16, "CEL": 16, "REB": 15, "VIM": 15, "BRI": 11, "MFO": 8, "VIN": 0}, "equipas": [
-{"t": "BRB", "nome": "SC Braga B", "curto": "SC Braga B", "cor": "#b5121b", "cor2": "#ffffff"}, 
-{"t": "TIR", "nome": "FC Tirsense", "curto": "Tirsense", "cor": "#151515", "cor2": "#d9b26a"}, 
-{"t": "LIM", "nome": "AD Os Limianos", "curto": "Os Limianos", "cor": "#5a1f6e", "cor2": "#f7e600"}, 
-{"t": "BRG", "nome": "GD Bragança", "curto": "Bragança", "cor": "#1a5c96", "cor2": "#f2c500"}, 
-{"t": "MAI", "nome": "FC Maia Lidador", "curto": "Maia Lidador", "cor": "#14294f", "cor2": "#d9232e"}, 
-{"t": "CHB", "nome": "GD Chaves B", "curto": "Chaves B", "cor": "#1d2f8a", "cor2": "#d9232e"}, 
-{"t": "PBA", "nome": "AD Ponte da Barca", "curto": "Ponte da Barca", "cor": "#141414", "cor2": "#ffffff"}, 
-{"t": "MON", "nome": "CDC Montalegre", "curto": "Montalegre", "cor": "#1a55b0", "cor2": "#f2e200"}, 
-{"t": "CEL", "nome": "CD Celoricense", "curto": "Celoricense", "cor": "#111111", "cor2": "#ffffff"}, 
-{"t": "REB", "nome": "Rebordosa AC", "curto": "Rebordosa", "cor": "#4a3a94", "cor2": "#d9232e"}, 
-{"t": "VIM", "nome": "AC Vila Meã", "curto": "Vila Meã", "cor": "#b01c22", "cor2": "#f2d21b"}, 
-{"t": "BRI", "nome": "Brito SC", "curto": "Brito", "cor": "#151515", "cor2": "#c9ccd1"}, 
-{"t": "MFO", "nome": "SC Maria da Fonte", "curto": "Maria da Fonte", "cor": "#111111", "cor2": "#ffffff"}, 
-{"t": "VIN", "nome": "FC Vinhais", "curto": "Vinhais", "cor": "#b01c22", "cor2": "#e3e3e3"}], "resultados": [
-{"j": 1, "casa": "BRB", "fora": "MAI", "golos": [2, 1], "data": "2026-08-16"}, 
-{"j": 1, "casa": "BRI", "fora": "BRG", "golos": [2, 3], "data": "2026-08-16"}, 
-{"j": 1, "casa": "CEL", "fora": "MON", "golos": [0, 0], "data": "2026-08-16"}, 
-{"j": 1, "casa": "VIN", "fora": "MFO", "golos": [0, 1], "data": "2026-08-16"}, 
-{"j": 1, "casa": "REB", "fora": "TIR", "golos": [0, 1], "data": "2026-08-16"}, 
-{"j": 1, "casa": "LIM", "fora": "CHB", "golos": [3, 1], "data": "2026-08-16"}, 
-{"j": 1, "casa": "PBA", "fora": "VIM", "golos": [1, 2], "data": "2026-08-16"}, 
-{"j": 2, "casa": "TIR", "fora": "VIN", "golos": [3, 0], "data": "2026-08-23"}, 
-{"j": 2, "casa": "BRG", "fora": "BRB", "golos": [0, 0], "data": "2026-08-23"}, 
-{"j": 2, "casa": "MON", "fora": "BRI", "golos": [2, 0], "data": "2026-08-23"}, 
-{"j": 2, "casa": "MFO", "fora": "CEL", "golos": [0, 1], "data": "2026-08-23"}, 
-{"j": 2, "casa": "CHB", "fora": "REB", "golos": [1, 0], "data": "2026-08-23"}, 
-{"j": 2, "casa": "VIM", "fora": "LIM", "golos": [1, 1], "data": "2026-08-23"}, 
-{"j": 2, "casa": "MAI", "fora": "PBA", "golos": [0, 1], "data": "2026-08-23"}, 
-{"j": 3, "casa": "BRB", "fora": "MON", "golos": [2, 2], "data": "2026-09-05"}, 
-{"j": 3, "casa": "MAI", "fora": "BRG", "golos": [0, 1], "data": "2026-09-06"}, 
-{"j": 3, "casa": "BRI", "fora": "MFO", "golos": [2, 1], "data": "2026-09-06"}, 
-{"j": 3, "casa": "CEL", "fora": "TIR", "golos": [2, 1], "data": "2026-09-06"}, 
-{"j": 3, "casa": "VIN", "fora": "CHB", "golos": [1, 2], "data": "2026-09-06"}, 
-{"j": 3, "casa": "REB", "fora": "VIM", "golos": [1, 0], "data": "2026-09-06"}, 
-{"j": 3, "casa": "PBA", "fora": "LIM", "golos": [2, 3], "data": "2026-09-06"}, 
-{"j": 4, "casa": "BRG", "fora": "PBA", "golos": [3, 0], "data": "2026-09-13"}, 
-{"j": 4, "casa": "VIM", "fora": "VIN", "golos": [4, 0], "data": "2026-09-13"}, 
-{"j": 4, "casa": "TIR", "fora": "BRI", "golos": [2, 0], "data": "2026-09-13"}, 
-{"j": 4, "casa": "MFO", "fora": "BRB", "golos": [0, 4], "data": "2026-09-13"}, 
-{"j": 4, "casa": "CHB", "fora": "CEL", "golos": [1, 0], "data": "2026-09-13"}, 
-{"j": 4, "casa": "MON", "fora": "MAI", "golos": [1, 1], "data": "2026-09-13"}, 
-{"j": 4, "casa": "LIM", "fora": "REB", "golos": [1, 1], "data": "2026-09-27"}, 
-{"j": 5, "casa": "BRG", "fora": "MON", "golos": [0, 2], "data": "2026-10-11"}, 
-{"j": 5, "casa": "BRB", "fora": "TIR", "golos": [3, 2], "data": "2026-10-11"}, 
-{"j": 5, "casa": "PBA", "fora": "REB", "golos": [0, 0], "data": "2026-10-11"}, 
-{"j": 5, "casa": "VIN", "fora": "LIM", "golos": [1, 2], "data": "2026-10-11"}, 
-{"j": 5, "casa": "MAI", "fora": "MFO", "golos": [1, 1], "data": "2026-10-11"}, 
-{"j": 5, "casa": "BRI", "fora": "CHB", "golos": [0, 4], "data": "2026-10-11"}, 
-{"j": 5, "casa": "CEL", "fora": "VIM", "golos": [0, 0], "data": "2026-10-11"}, 
-{"j": 6, "casa": "MON", "fora": "PBA", "golos": [0, 1], "data": "2026-10-25"}, 
-{"j": 6, "casa": "MFO", "fora": "BRG", "golos": [1, 2], "data": "2026-10-25"}, 
-{"j": 6, "casa": "TIR", "fora": "MAI", "golos": [3, 5], "data": "2026-10-25"}, 
-{"j": 6, "casa": "CHB", "fora": "BRB", "golos": [0, 1], "data": "2026-10-25"}, 
-{"j": 6, "casa": "VIM", "fora": "BRI", "golos": [1, 3], "data": "2026-10-25"}, 
-{"j": 6, "casa": "LIM", "fora": "CEL", "golos": [3, 2], "data": "2026-10-25"}, 
-{"j": 6, "casa": "REB", "fora": "VIN", "golos": [8, 0], "data": "2026-10-25"}, 
-{"j": 7, "casa": "MON", "fora": "MFO", "golos": [2, 0], "data": "2026-11-01"}, 
-{"j": 7, "casa": "BRG", "fora": "TIR", "golos": [0, 1], "data": "2026-11-01"}, 
-{"j": 7, "casa": "MAI", "fora": "CHB", "golos": [1, 0], "data": "2026-11-01"}, 
-{"j": 7, "casa": "BRB", "fora": "VIM", "golos": [2, 2], "data": "2026-11-01"}, 
-{"j": 7, "casa": "BRI", "fora": "LIM", "golos": [2, 4], "data": "2026-11-01"}, 
-{"j": 7, "casa": "CEL", "fora": "REB", "golos": [0, 0], "data": "2026-11-01"}, 
-{"j": 7, "casa": "PBA", "fora": "VIN", "golos": [2, 1], "data": "2026-11-01"}, 
-{"j": 8, "casa": "MFO", "fora": "PBA", "golos": [3, 1], "data": "2026-11-08"}, 
-{"j": 8, "casa": "TIR", "fora": "MON", "golos": [2, 1], "data": "2026-11-08"}, 
-{"j": 8, "casa": "CHB", "fora": "BRG", "golos": [0, 1], "data": "2026-11-08"}, 
-{"j": 8, "casa": "VIM", "fora": "MAI", "golos": [0, 1], "data": "2026-11-08"}, 
-{"j": 8, "casa": "LIM", "fora": "BRB", "golos": [1, 1], "data": "2026-11-08"}, 
-{"j": 8, "casa": "REB", "fora": "BRI", "golos": [1, 1], "data": "2026-11-08"}, 
-{"j": 8, "casa": "VIN", "fora": "CEL", "golos": [2, 4], "data": "2026-11-08"}, 
-{"j": 9, "casa": "MON", "fora": "CHB", "golos": [1, 1], "data": "2026-11-28"}, 
-{"j": 9, "casa": "BRG", "fora": "VIM", "golos": [1, 1], "data": "2026-11-28"}, 
-{"j": 9, "casa": "MAI", "fora": "LIM", "golos": [2, 1], "data": "2026-11-28"}, 
-{"j": 9, "casa": "BRB", "fora": "REB", "golos": [3, 3], "data": "2026-11-28"}, 
-{"j": 9, "casa": "BRI", "fora": "VIN", "golos": [2, 0], "data": "2026-11-29"}, 
-{"j": 9, "casa": "PBA", "fora": "CEL", "golos": [2, 1], "data": "2026-11-29"}, 
-{"j": 9, "casa": "MFO", "fora": "TIR", "golos": [0, 3], "data": "2026-11-29"}, 
-{"j": 10, "casa": "TIR", "fora": "PBA", "golos": [2, 2], "data": "2026-12-06"}, 
-{"j": 10, "casa": "CHB", "fora": "MFO", "golos": [2, 1], "data": "2026-12-06"}, 
-{"j": 10, "casa": "VIM", "fora": "MON", "golos": [2, 1], "data": "2026-12-06"}, 
-{"j": 10, "casa": "LIM", "fora": "BRG", "golos": [1, 1], "data": "2026-12-06"}, 
-{"j": 10, "casa": "REB", "fora": "MAI", "golos": [0, 1], "data": "2026-12-06"}, 
-{"j": 10, "casa": "VIN", "fora": "BRB", "golos": [0, 2], "data": "2026-12-06"}, 
-{"j": 10, "casa": "CEL", "fora": "BRI", "golos": [1, 1], "data": "2026-12-06"}, 
-{"j": 11, "casa": "BRB", "fora": "CEL", "golos": [4, 0], "data": "2026-12-13"}, 
-{"j": 11, "casa": "MAI", "fora": "VIN", "golos": [3, 0], "data": "2026-12-13"}, 
-{"j": 11, "casa": "PBA", "fora": "BRI", "golos": [3, 0], "data": "2026-12-13"}, 
-{"j": 11, "casa": "TIR", "fora": "CHB", "golos": [1, 0], "data": "2026-12-13"}, 
-{"j": 11, "casa": "MON", "fora": "LIM", "golos": [2, 1], "data": "2026-12-13"}, 
-{"j": 11, "casa": "BRG", "fora": "REB", "golos": [2, 2], "data": "2026-12-13"}, 
-{"j": 11, "casa": "MFO", "fora": "VIM", "golos": [1, 1], "data": "2026-12-13"}, 
-{"j": 12, "casa": "VIM", "fora": "TIR", "golos": [0, 0], "data": "2026-12-19"}, 
-{"j": 12, "casa": "PBA", "fora": "CHB", "golos": [0, 2], "data": "2026-12-20"}, 
-{"j": 12, "casa": "LIM", "fora": "MFO", "golos": [2, 0], "data": "2026-12-20"}, 
-{"j": 12, "casa": "REB", "fora": "MON", "golos": [2, 0], "data": "2026-12-20"}, 
-{"j": 12, "casa": "VIN", "fora": "BRG", "golos": [0, 2], "data": "2026-12-20"}, 
-{"j": 12, "casa": "CEL", "fora": "MAI", "golos": [2, 1], "data": "2026-12-20"}, 
-{"j": 12, "casa": "BRI", "fora": "BRB", "golos": [0, 3], "data": "2026-12-20"}], "marcados": [
-{"j": 13, "casa": "BRG", "fora": "CEL", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "MON", "fora": "VIN", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "MFO", "fora": "REB", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "BRB", "fora": "PBA", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "MAI", "fora": "BRI", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "TIR", "fora": "LIM", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "CHB", "fora": "VIM", "data": "2027-01-10", "hora": "15:00"}]}, 
-{"id": "cp2", "liga": false, "serie": "2", "ordem": ["OVA", "FLO", "CAM", "CAS", "MAC", "SAJ", "SAL", "LAM", "ALP", "CIN", "ECA", "BEI", "GUA", "SOU"], "oficial": {"OVA": 32, "FLO": 19, "CAM": 18, "CAS": 18, "MAC": 17, "SAJ": 17, "SAL": 16, "LAM": 15, "ALP": 14, "CIN": 13, "ECA": 11, "BEI": 9, "GUA": 8, "SOU": 8}, "equipas": [
-{"t": "OVA", "nome": "AD Ovarense", "curto": "Ovarense", "cor": "#1b1b1b", "cor2": "#b5401c"}, 
-{"t": "FLO", "nome": "Florgrade FC", "curto": "Florgrade", "cor": "#0d0d0d", "cor2": "#ffffff"}, 
-{"t": "CAM", "nome": "AD Camacha", "curto": "Camacha", "cor": "#1c4b9b", "cor2": "#f2e200"}, 
-{"t": "CAS", "nome": "AD Castro Daire", "curto": "Castro Daire", "cor": "#4f4a00", "cor2": "#f7e600"}, 
-{"t": "MAC", "nome": "AD Machico", "curto": "Machico", "cor": "#1a5e8a", "cor2": "#ffffff"}, 
-{"t": "SAJ", "nome": "AD Sanjoanense", "curto": "Sanjoanense", "cor": "#0d0d0d", "cor2": "#f5b921"}, 
-{"t": "SAL", "nome": "SC Salgueiros", "curto": "Salgueiros", "cor": "#b5121b", "cor2": "#ffffff"}, 
-{"t": "LAM", "nome": "União de Lamas", "curto": "União de Lamas", "cor": "#b5121b", "cor2": "#f2e200"}, 
-{"t": "ALP", "nome": "FC Alpendorada", "curto": "Alpendorada", "cor": "#2b2f8f", "cor2": "#ffffff"}, 
-{"t": "CIN", "nome": "CD Cinfães", "curto": "Cinfães", "cor": "#2b4aa0", "cor2": "#ffffff"}, 
-{"t": "ECA", "nome": "Estrela da Calheta FC", "curto": "Estr. Calheta", "cor": "#2f5d35", "cor2": "#a87b3a"}, 
-{"t": "BEI", "nome": "SC Beira-Mar", "curto": "Beira-Mar", "cor": "#141414", "cor2": "#f7e000"}, 
-{"t": "GUA", "nome": "Guarda FC", "curto": "Guarda FC", "cor": "#151515", "cor2": "#c8102e"}, 
-{"t": "SOU", "nome": "UD Sousense", "curto": "Sousense", "cor": "#7a5b00", "cor2": "#f7e600"}], "resultados": [
-{"j": 1, "casa": "MAC", "fora": "ECA", "golos": [0, 0], "data": "2026-08-15"}, 
-{"j": 1, "casa": "CAM", "fora": "SAL", "golos": [1, 1], "data": "2026-08-16"}, 
-{"j": 1, "casa": "GUA", "fora": "ALP", "golos": [0, 1], "data": "2026-08-16"}, 
-{"j": 1, "casa": "CAS", "fora": "OVA", "golos": [0, 2], "data": "2026-08-16"}, 
-{"j": 1, "casa": "CIN", "fora": "SOU", "golos": [2, 0], "data": "2026-08-16"}, 
-{"j": 1, "casa": "SAJ", "fora": "BEI", "golos": [1, 1], "data": "2026-08-16"}, 
-{"j": 1, "casa": "LAM", "fora": "FLO", "golos": [1, 1], "data": "2026-08-16"}, 
-{"j": 2, "casa": "SOU", "fora": "CAS", "golos": [0, 1], "data": "2026-08-22"}, 
-{"j": 2, "casa": "BEI", "fora": "MAC", "golos": [0, 2], "data": "2026-08-23"}, 
-{"j": 2, "casa": "ALP", "fora": "CAM", "golos": [1, 2], "data": "2026-08-23"}, 
-{"j": 2, "casa": "OVA", "fora": "LAM", "golos": [1, 0], "data": "2026-08-23"}, 
-{"j": 2, "casa": "SAL", "fora": "SAJ", "golos": [1, 1], "data": "2026-08-23"}, 
-{"j": 2, "casa": "FLO", "fora": "GUA", "golos": [1, 0], "data": "2026-08-23"}, 
-{"j": 2, "casa": "ECA", "fora": "CIN", "golos": [2, 2], "data": "2026-09-27"}, 
-{"j": 3, "casa": "CAM", "fora": "FLO", "golos": [1, 0], "data": "2026-09-06"}, 
-{"j": 3, "casa": "OVA", "fora": "SOU", "golos": [2, 0], "data": "2026-09-06"}, 
-{"j": 3, "casa": "CIN", "fora": "BEI", "golos": [2, 2], "data": "2026-09-06"}, 
-{"j": 3, "casa": "SAJ", "fora": "ALP", "golos": [3, 1], "data": "2026-09-06"}, 
-{"j": 3, "casa": "LAM", "fora": "GUA", "golos": [1, 0], "data": "2026-09-06"}, 
-{"j": 3, "casa": "CAS", "fora": "ECA", "golos": [3, 0], "data": "2026-10-04"}, 
-{"j": 4, "casa": "SOU", "fora": "LAM", "golos": [3, 3], "data": "2026-09-13"}, 
-{"j": 4, "casa": "ECA", "fora": "OVA", "golos": [0, 3], "data": "2026-09-13"}, 
-{"j": 4, "casa": "BEI", "fora": "CAS", "golos": [1, 1], "data": "2026-09-13"}, 
-{"j": 4, "casa": "SAL", "fora": "CIN", "golos": [1, 0], "data": "2026-09-13"}, 
-{"j": 4, "casa": "ALP", "fora": "MAC", "golos": [1, 2], "data": "2026-09-13"}, 
-{"j": 4, "casa": "FLO", "fora": "SAJ", "golos": [2, 0], "data": "2026-09-13"}, 
-{"j": 4, "casa": "GUA", "fora": "CAM", "golos": [2, 2], "data": "2026-09-13"}, 
-{"j": 5, "casa": "MAC", "fora": "FLO", "golos": [4, 0], "data": "2026-10-10"}, 
-{"j": 5, "casa": "SAJ", "fora": "GUA", "golos": [1, 0], "data": "2026-10-10"}, 
-{"j": 5, "casa": "SOU", "fora": "ECA", "golos": [1, 3], "data": "2026-10-11"}, 
-{"j": 5, "casa": "OVA", "fora": "BEI", "golos": [2, 2], "data": "2026-10-11"}, 
-{"j": 5, "casa": "CAS", "fora": "SAL", "golos": [0, 0], "data": "2026-10-11"}, 
-{"j": 5, "casa": "CIN", "fora": "ALP", "golos": [0, 0], "data": "2026-10-11"}, 
-{"j": 5, "casa": "LAM", "fora": "CAM", "golos": [0, 3], "data": "2026-10-11"}, 
-{"j": 6, "casa": "ECA", "fora": "LAM", "golos": [1, 2], "data": "2026-10-25"}, 
-{"j": 6, "casa": "GUA", "fora": "MAC", "golos": [0, 1], "data": "2026-10-25"}, 
-{"j": 6, "casa": "BEI", "fora": "SOU", "golos": [1, 1], "data": "2026-10-25"}, 
-{"j": 6, "casa": "SAL", "fora": "OVA", "golos": [0, 2], "data": "2026-10-25"}, 
-{"j": 6, "casa": "ALP", "fora": "CAS", "golos": [2, 2], "data": "2026-10-25"}, 
-{"j": 6, "casa": "FLO", "fora": "CIN", "golos": [2, 0], "data": "2026-10-25"}, 
-{"j": 6, "casa": "CAM", "fora": "SAJ", "golos": [2, 1], "data": "2026-10-25"}, 
-{"j": 7, "casa": "LAM", "fora": "SAJ", "golos": [1, 2], "data": "2026-10-31"}, 
-{"j": 7, "casa": "ECA", "fora": "BEI", "golos": [1, 1], "data": "2026-11-01"}, 
-{"j": 7, "casa": "SOU", "fora": "SAL", "golos": [1, 1], "data": "2026-11-01"}, 
-{"j": 7, "casa": "OVA", "fora": "ALP", "golos": [2, 1], "data": "2026-11-01"}, 
-{"j": 7, "casa": "CAS", "fora": "FLO", "golos": [1, 1], "data": "2026-11-01"}, 
-{"j": 7, "casa": "CIN", "fora": "GUA", "golos": [0, 1], "data": "2026-11-01"}, 
-{"j": 7, "casa": "MAC", "fora": "CAM", "golos": [0, 0], "data": "2026-11-01"}, 
-{"j": 8, "casa": "BEI", "fora": "LAM", "golos": [1, 1], "data": "2026-11-08"}, 
-{"j": 8, "casa": "SAL", "fora": "ECA", "golos": [1, 0], "data": "2026-11-08"}, 
-{"j": 8, "casa": "FLO", "fora": "OVA", "golos": [1, 3], "data": "2026-11-08"}, 
-{"j": 8, "casa": "GUA", "fora": "CAS", "golos": [0, 2], "data": "2026-11-08"}, 
-{"j": 8, "casa": "SAJ", "fora": "MAC", "golos": [1, 1], "data": "2026-11-08"}, 
-{"j": 8, "casa": "CAM", "fora": "CIN", "golos": [0, 1], "data": "2026-11-21"}, 
-{"j": 8, "casa": "ALP", "fora": "SOU", "golos": [1, 0], "data": "2026-11-22"}, 
-{"j": 9, "casa": "BEI", "fora": "SAL", "golos": [0, 2], "data": "2026-11-28"}, 
-{"j": 9, "casa": "ECA", "fora": "ALP", "golos": [0, 0], "data": "2026-11-28"}, 
-{"j": 9, "casa": "OVA", "fora": "GUA", "golos": [4, 0], "data": "2026-11-28"}, 
-{"j": 9, "casa": "CAS", "fora": "CAM", "golos": [1, 1], "data": "2026-11-28"}, 
-{"j": 9, "casa": "CIN", "fora": "SAJ", "golos": [1, 1], "data": "2026-11-28"}, 
-{"j": 9, "casa": "LAM", "fora": "MAC", "golos": [1, 0], "data": "2026-11-28"}, 
-{"j": 9, "casa": "SOU", "fora": "FLO", "golos": [2, 2], "data": "2026-11-29"}, 
-{"j": 10, "casa": "SAJ", "fora": "CAS", "golos": [2, 0], "data": "2026-12-05"}, 
-{"j": 10, "casa": "SAL", "fora": "LAM", "golos": [1, 1], "data": "2026-12-06"}, 
-{"j": 10, "casa": "ALP", "fora": "BEI", "golos": [2, 1], "data": "2026-12-06"}, 
-{"j": 10, "casa": "FLO", "fora": "ECA", "golos": [2, 0], "data": "2026-12-06"}, 
-{"j": 10, "casa": "GUA", "fora": "SOU", "golos": [1, 0], "data": "2026-12-06"}, 
-{"j": 10, "casa": "CAM", "fora": "OVA", "golos": [1, 1], "data": "2026-12-06"}, 
-{"j": 10, "casa": "CIN", "fora": "MAC", "golos": [0, 0], "data": "2026-12-06"}, 
-{"j": 11, "casa": "ECA", "fora": "GUA", "golos": [3, 2], "data": "2026-12-12"}, 
-{"j": 11, "casa": "OVA", "fora": "SAJ", "golos": [2, 1], "data": "2026-12-13"}, 
-{"j": 11, "casa": "CAS", "fora": "MAC", "golos": [2, 0], "data": "2026-12-13"}, 
-{"j": 11, "casa": "SOU", "fora": "CAM", "golos": [2, 1], "data": "2026-12-13"}, 
-{"j": 11, "casa": "SAL", "fora": "ALP", "golos": [1, 1], "data": "2026-12-13"}, 
-{"j": 11, "casa": "BEI", "fora": "FLO", "golos": [1, 1], "data": "2026-12-13"}, 
-{"j": 11, "casa": "LAM", "fora": "CIN", "golos": [1, 1], "data": "2026-12-13"}, 
-{"j": 12, "casa": "LAM", "fora": "ALP", "golos": [2, 2], "data": "2026-12-20"}, 
-{"j": 12, "casa": "FLO", "fora": "SAL", "golos": [1, 0], "data": "2026-12-20"}, 
-{"j": 12, "casa": "GUA", "fora": "BEI", "golos": [0, 0], "data": "2026-12-20"}, 
-{"j": 12, "casa": "CAM", "fora": "ECA", "golos": [1, 1], "data": "2026-12-20"}, 
-{"j": 12, "casa": "SAJ", "fora": "SOU", "golos": [2, 2], "data": "2026-12-20"}, 
-{"j": 12, "casa": "OVA", "fora": "MAC", "golos": [1, 0], "data": "2026-12-20"}, 
-{"j": 12, "casa": "CIN", "fora": "CAS", "golos": [0, 0], "data": "2026-12-20"}, 
-{"j": 16, "casa": "SAL", "fora": "MAC", "golos": [1, 1], "data": "2026-09-04"}], "marcados": [
-{"j": 13, "casa": "OVA", "fora": "CIN", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "ECA", "fora": "SAJ", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "BEI", "fora": "CAM", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "CAS", "fora": "LAM", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "ALP", "fora": "FLO", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "SOU", "fora": "MAC", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "SAL", "fora": "GUA", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 3, "casa": "MAC", "fora": "SAL", "data": "2027-01-30", "hora": null}]}, 
-{"id": "cp3", "liga": false, "serie": "3", "ordem": ["MLV", "MOR", "OHO", "ELV", "USE", "NAV", "FAT", "ALB", "MAL", "BCB", "NOG", "STN", "NAZ", "FAZ"], "oficial": {"MLV": 25, "MOR": 23, "OHO": 22, "ELV": 21, "USE": 19, "NAV": 17, "FAT": 16, "ALB": 16, "MAL": 16, "BCB": 15, "NOG": 13, "STN": 9, "NAZ": 9, "FAZ": 3}, "equipas": [
-{"t": "MLV", "nome": "CF Os Marialvas", "curto": "Os Marialvas", "cor": "#8f3b12", "cor2": "#f2c500"}, 
-{"t": "MOR", "nome": "Mortágua FC", "curto": "Mortágua", "cor": "#1c5c96", "cor2": "#f2d21b"}, 
-{"t": "OHO", "nome": "FC Oliveira do Hospital", "curto": "Oliv. Hospital", "cor": "#2c3a85", "cor2": "#d9232e"}, 
-{"t": "ELV", "nome": "O Elvas CAD", "curto": "O Elvas", "cor": "#1c3f8c", "cor2": "#f2c500"}, 
-{"t": "USE", "nome": "UD da Serra", "curto": "União da Serra", "cor": "#a3141c", "cor2": "#1b1b1b"}, 
-{"t": "NAV", "nome": "Naval 1893", "curto": "Naval 1893", "cor": "#0f6b38", "cor2": "#ffffff"}, 
-{"t": "FAT", "nome": "CD Fátima", "curto": "Fátima", "cor": "#9c2335", "cor2": "#ffffff"}, 
-{"t": "ALB", "nome": "FC Alverca B", "curto": "Alverca B", "cor": "#1d3f94", "cor2": "#f2d500"}, 
-{"t": "MAL", "nome": "AC Malveira", "curto": "Malveira", "cor": "#1c4f94", "cor2": "#ffffff"}, 
-{"t": "BCB", "nome": "Benfica e Castelo Branco", "curto": "Benfica C. Branco", "cor": "#b5121b", "cor2": "#ffffff"}, 
-{"t": "NOG", "nome": "AD Nogueirense", "curto": "Nogueirense", "cor": "#a3201c", "cor2": "#1b1b1b"}, 
-{"t": "STN", "nome": "Sertanense FC", "curto": "Sertanense", "cor": "#0d0d0d", "cor2": "#ffffff"}, 
-{"t": "NAZ", "nome": "GD Os Nazarenos", "curto": "Nazarenos", "cor": "#0f1116", "cor2": "#d9232e"}, 
-{"t": "FAZ", "nome": "AD Fazendense", "curto": "Fazendense", "cor": "#151515", "cor2": "#f2a900"}], "resultados": [
-{"j": 1, "casa": "MAL", "fora": "MLV", "golos": [0, 1], "data": "2026-08-16"}, 
-{"j": 1, "casa": "ELV", "fora": "FAT", "golos": [1, 1], "data": "2026-08-16"}, 
-{"j": 1, "casa": "MOR", "fora": "NAZ", "golos": [3, 1], "data": "2026-08-16"}, 
-{"j": 1, "casa": "NOG", "fora": "STN", "golos": [1, 1], "data": "2026-08-16"}, 
-{"j": 1, "casa": "NAV", "fora": "USE", "golos": [1, 2], "data": "2026-08-16"}, 
-{"j": 1, "casa": "OHO", "fora": "BCB", "golos": [2, 3], "data": "2026-08-16"}, 
-{"j": 1, "casa": "ALB", "fora": "FAZ", "golos": [5, 0], "data": "2026-09-27"}, 
-{"j": 2, "casa": "FAZ", "fora": "NOG", "golos": [3, 3], "data": "2026-08-23"}, 
-{"j": 2, "casa": "FAT", "fora": "MAL", "golos": [5, 0], "data": "2026-08-23"}, 
-{"j": 2, "casa": "BCB", "fora": "NAV", "golos": [1, 4], "data": "2026-08-23"}, 
-{"j": 2, "casa": "NAZ", "fora": "ELV", "golos": [0, 1], "data": "2026-08-23"}, 
-{"j": 2, "casa": "USE", "fora": "ALB", "golos": [2, 1], "data": "2026-08-23"}, 
-{"j": 2, "casa": "STN", "fora": "MOR", "golos": [1, 3], "data": "2026-08-23"}, 
-{"j": 2, "casa": "MLV", "fora": "OHO", "golos": [1, 2], "data": "2026-08-23"}, 
-{"j": 3, "casa": "MLV", "fora": "FAT", "golos": [3, 0], "data": "2026-09-06"}, 
-{"j": 3, "casa": "MAL", "fora": "NAZ", "golos": [3, 0], "data": "2026-09-06"}, 
-{"j": 3, "casa": "MOR", "fora": "FAZ", "golos": [2, 1], "data": "2026-09-06"}, 
-{"j": 3, "casa": "NOG", "fora": "USE", "golos": [1, 1], "data": "2026-09-06"}, 
-{"j": 3, "casa": "ALB", "fora": "BCB", "golos": [0, 1], "data": "2026-09-06"}, 
-{"j": 3, "casa": "OHO", "fora": "NAV", "golos": [1, 0], "data": "2026-09-06"}, 
-{"j": 3, "casa": "ELV", "fora": "STN", "golos": [2, 0], "data": "2026-09-27"}, 
-{"j": 4, "casa": "NAZ", "fora": "MLV", "golos": [0, 3], "data": "2026-09-13"}, 
-{"j": 4, "casa": "FAT", "fora": "OHO", "golos": [0, 1], "data": "2026-09-13"}, 
-{"j": 4, "casa": "NAV", "fora": "ALB", "golos": [1, 0], "data": "2026-09-13"}, 
-{"j": 4, "casa": "BCB", "fora": "NOG", "golos": [2, 3], "data": "2026-09-13"}, 
-{"j": 4, "casa": "FAZ", "fora": "ELV", "golos": [1, 2], "data": "2026-09-13"}, 
-{"j": 4, "casa": "STN", "fora": "MAL", "golos": [1, 1], "data": "2026-09-13"}, 
-{"j": 4, "casa": "USE", "fora": "MOR", "golos": [1, 1], "data": "2026-09-13"}, 
-{"j": 5, "casa": "ELV", "fora": "USE", "golos": [1, 2], "data": "2026-10-11"}, 
-{"j": 5, "casa": "OHO", "fora": "ALB", "golos": [3, 1], "data": "2026-10-11"}, 
-{"j": 5, "casa": "NOG", "fora": "NAV", "golos": [0, 0], "data": "2026-10-11"}, 
-{"j": 5, "casa": "MLV", "fora": "STN", "golos": [0, 0], "data": "2026-10-11"}, 
-{"j": 5, "casa": "MAL", "fora": "FAZ", "golos": [3, 1], "data": "2026-10-11"}, 
-{"j": 5, "casa": "FAT", "fora": "NAZ", "golos": [1, 3], "data": "2026-10-11"}, 
-{"j": 5, "casa": "MOR", "fora": "BCB", "golos": [0, 1], "data": "2026-10-11"}, 
-{"j": 6, "casa": "NAZ", "fora": "OHO", "golos": [1, 1], "data": "2026-10-25"}, 
-{"j": 6, "casa": "STN", "fora": "FAT", "golos": [2, 2], "data": "2026-10-25"}, 
-{"j": 6, "casa": "FAZ", "fora": "MLV", "golos": [1, 2], "data": "2026-10-25"}, 
-{"j": 6, "casa": "USE", "fora": "MAL", "golos": [1, 1], "data": "2026-10-25"}, 
-{"j": 6, "casa": "BCB", "fora": "ELV", "golos": [1, 3], "data": "2026-10-25"}, 
-{"j": 6, "casa": "NAV", "fora": "MOR", "golos": [0, 2], "data": "2026-10-25"}, 
-{"j": 6, "casa": "ALB", "fora": "NOG", "golos": [3, 0], "data": "2026-10-25"}, 
-{"j": 7, "casa": "NAZ", "fora": "STN", "golos": [0, 0], "data": "2026-11-01"}, 
-{"j": 7, "casa": "FAT", "fora": "FAZ", "golos": [6, 1], "data": "2026-11-01"}, 
-{"j": 7, "casa": "MLV", "fora": "USE", "golos": [2, 1], "data": "2026-11-01"}, 
-{"j": 7, "casa": "MAL", "fora": "BCB", "golos": [2, 2], "data": "2026-11-01"}, 
-{"j": 7, "casa": "ELV", "fora": "NAV", "golos": [3, 1], "data": "2026-11-01"}, 
-{"j": 7, "casa": "MOR", "fora": "ALB", "golos": [0, 0], "data": "2026-11-01"}, 
-{"j": 7, "casa": "OHO", "fora": "NOG", "golos": [3, 3], "data": "2026-11-01"}, 
-{"j": 8, "casa": "STN", "fora": "OHO", "golos": [1, 2], "data": "2026-11-08"}, 
-{"j": 8, "casa": "FAZ", "fora": "NAZ", "golos": [2, 3], "data": "2026-11-08"}, 
-{"j": 8, "casa": "USE", "fora": "FAT", "golos": [1, 2], "data": "2026-11-08"}, 
-{"j": 8, "casa": "BCB", "fora": "MLV", "golos": [0, 3], "data": "2026-11-08"}, 
-{"j": 8, "casa": "NAV", "fora": "MAL", "golos": [0, 2], "data": "2026-11-08"}, 
-{"j": 8, "casa": "ALB", "fora": "ELV", "golos": [3, 1], "data": "2026-11-08"}, 
-{"j": 8, "casa": "NOG", "fora": "MOR", "golos": [0, 0], "data": "2026-11-08"}, 
-{"j": 9, "casa": "STN", "fora": "FAZ", "golos": [2, 0], "data": "2026-11-28"}, 
-{"j": 9, "casa": "NAZ", "fora": "USE", "golos": [1, 3], "data": "2026-11-28"}, 
-{"j": 9, "casa": "FAT", "fora": "BCB", "golos": [4, 2], "data": "2026-11-28"}, 
-{"j": 9, "casa": "MLV", "fora": "NAV", "golos": [3, 3], "data": "2026-11-28"}, 
-{"j": 9, "casa": "MAL", "fora": "ALB", "golos": [0, 0], "data": "2026-11-28"}, 
-{"j": 9, "casa": "ELV", "fora": "NOG", "golos": [2, 1], "data": "2026-11-28"}, 
-{"j": 9, "casa": "OHO", "fora": "MOR", "golos": [0, 1], "data": "2026-11-28"}, 
-{"j": 10, "casa": "FAZ", "fora": "OHO", "golos": [2, 2], "data": "2026-12-06"}, 
-{"j": 10, "casa": "USE", "fora": "STN", "golos": [3, 0], "data": "2026-12-06"}, 
-{"j": 10, "casa": "BCB", "fora": "NAZ", "golos": [1, 1], "data": "2026-12-06"}, 
-{"j": 10, "casa": "NAV", "fora": "FAT", "golos": [1, 0], "data": "2026-12-06"}, 
-{"j": 10, "casa": "ALB", "fora": "MLV", "golos": [0, 0], "data": "2026-12-06"}, 
-{"j": 10, "casa": "NOG", "fora": "MAL", "golos": [3, 2], "data": "2026-12-06"}, 
-{"j": 10, "casa": "MOR", "fora": "ELV", "golos": [0, 0], "data": "2026-12-06"}, 
-{"j": 11, "casa": "FAZ", "fora": "USE", "golos": [1, 1], "data": "2026-12-13"}, 
-{"j": 11, "casa": "STN", "fora": "BCB", "golos": [1, 1], "data": "2026-12-13"}, 
-{"j": 11, "casa": "NAZ", "fora": "NAV", "golos": [0, 1], "data": "2026-12-13"}, 
-{"j": 11, "casa": "FAT", "fora": "ALB", "golos": [0, 0], "data": "2026-12-13"}, 
-{"j": 11, "casa": "MLV", "fora": "NOG", "golos": [2, 0], "data": "2026-12-13"}, 
-{"j": 11, "casa": "MAL", "fora": "MOR", "golos": [0, 1], "data": "2026-12-13"}, 
-{"j": 11, "casa": "OHO", "fora": "ELV", "golos": [1, 1], "data": "2026-12-13"}, 
-{"j": 12, "casa": "OHO", "fora": "USE", "golos": [2, 0], "data": "2026-12-20"}, 
-{"j": 12, "casa": "BCB", "fora": "FAZ", "golos": [2, 1], "data": "2026-12-20"}, 
-{"j": 12, "casa": "NAV", "fora": "STN", "golos": [3, 0], "data": "2026-12-20"}, 
-{"j": 12, "casa": "ALB", "fora": "NAZ", "golos": [5, 0], "data": "2026-12-20"}, 
-{"j": 12, "casa": "NOG", "fora": "FAT", "golos": [1, 1], "data": "2026-12-20"}, 
-{"j": 12, "casa": "MOR", "fora": "MLV", "golos": [0, 0], "data": "2026-12-20"}, 
-{"j": 12, "casa": "ELV", "fora": "MAL", "golos": [0, 3], "data": "2026-12-21"}], "marcados": [
-{"j": 13, "casa": "MAL", "fora": "OHO", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "STN", "fora": "ALB", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "USE", "fora": "BCB", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "MLV", "fora": "ELV", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "FAZ", "fora": "NAV", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "FAT", "fora": "MOR", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "NAZ", "fora": "NOG", "data": "2027-01-10", "hora": "15:00"}]}, 
-{"id": "cp4", "liga": false, "serie": "4", "ordem": ["SIN", "IMO", "ALC", "SCB", "REA", "SRP", "JUV", "VFC", "DEZ", "AMO", "LAG", "POR", "LAJ", "ALJ"], "oficial": {"SIN": 22, "IMO": 22, "ALC": 21, "SCB": 20, "REA": 20, "SRP": 18, "JUV": 18, "VFC": 17, "DEZ": 13, "AMO": 12, "LAG": 12, "POR": 11, "LAJ": 10, "ALJ": 6}, "equipas": [
-{"t": "SIN", "nome": "SU Sintrense", "curto": "Sintrense", "cor": "#14408f", "cor2": "#f2d500"}, 
-{"t": "IMO", "nome": "Imortal DC", "curto": "Imortal", "cor": "#a3202a", "cor2": "#ffffff"}, 
-{"t": "ALC", "nome": "GD Alcochetense", "curto": "Alcochetense", "cor": "#0f5f38", "cor2": "#ffffff"}, 
-{"t": "SCB", "nome": "Santa Clara B", "curto": "Santa Clara B", "cor": "#b3141c", "cor2": "#ffffff"}, 
-{"t": "REA", "nome": "Real SC", "curto": "Real Massamá", "cor": "#14507a", "cor2": "#f2d500"}, 
-{"t": "SRP", "nome": "FC Serpa", "curto": "Serpa", "cor": "#7a3018", "cor2": "#1f8a45"}, 
-{"t": "JUV", "nome": "Juventude SC de Évora", "curto": "Juv. Évora", "cor": "#1a3f9c", "cor2": "#f2e000"}, 
-{"t": "VFC", "nome": "Vitória FC", "curto": "Vitória FC", "cor": "#0b6b38", "cor2": "#ffffff"}, 
-{"t": "DEZ", "nome": "SU 1.º Dezembro", "curto": "1.º Dezembro", "cor": "#b3202a", "cor2": "#ffffff"}, 
-{"t": "AMO", "nome": "Amora FC", "curto": "Amora", "cor": "#1424c8", "cor2": "#ffffff"}, 
-{"t": "LAG", "nome": "GD Lagoa", "curto": "Lagoa", "cor": "#3c4a94", "cor2": "#d9232e"}, 
-{"t": "POR", "nome": "GD Portel", "curto": "Portel", "cor": "#151515", "cor2": "#f2d500"}, 
-{"t": "LAJ", "nome": "JD Lajense", "curto": "Juv. Lajense", "cor": "#b5341a", "cor2": "#f2b91b"}, 
-{"t": "ALJ", "nome": "SC Mineiro Aljustrelense", "curto": "Aljustrelense", "cor": "#1a5f9c", "cor2": "#d9232e"}], "resultados": [
-{"j": 1, "casa": "SRP", "fora": "VFC", "golos": [4, 2], "data": "2026-08-16"}, 
-{"j": 1, "casa": "IMO", "fora": "DEZ", "golos": [5, 0], "data": "2026-08-16"}, 
-{"j": 1, "casa": "ALJ", "fora": "LAG", "golos": [1, 1], "data": "2026-08-16"}, 
-{"j": 1, "casa": "POR", "fora": "SIN", "golos": [2, 2], "data": "2026-08-16"}, 
-{"j": 1, "casa": "JUV", "fora": "ALC", "golos": [3, 2], "data": "2026-08-16"}, 
-{"j": 1, "casa": "AMO", "fora": "LAJ", "golos": [1, 0], "data": "2026-09-27"}, 
-{"j": 1, "casa": "SCB", "fora": "REA", "golos": [1, 1], "data": "2026-10-04"}, 
-{"j": 2, "casa": "VFC", "fora": "AMO", "golos": [1, 3], "data": "2026-08-23"}, 
-{"j": 2, "casa": "SIN", "fora": "ALJ", "golos": [4, 0], "data": "2026-08-23"}, 
-{"j": 2, "casa": "ALC", "fora": "POR", "golos": [2, 2], "data": "2026-08-23"}, 
-{"j": 2, "casa": "REA", "fora": "SRP", "golos": [1, 1], "data": "2026-09-26"}, 
-{"j": 2, "casa": "LAJ", "fora": "JUV", "golos": [2, 0], "data": "2026-10-04"}, 
-{"j": 2, "casa": "DEZ", "fora": "SCB", "golos": [1, 4], "data": "2026-11-15"}, 
-{"j": 3, "casa": "LAJ", "fora": "VFC", "golos": [0, 1], "data": "2026-09-06"}, 
-{"j": 3, "casa": "AMO", "fora": "REA", "golos": [0, 1], "data": "2026-09-06"}, 
-{"j": 3, "casa": "SCB", "fora": "LAG", "golos": [1, 2], "data": "2026-09-06"}, 
-{"j": 3, "casa": "SRP", "fora": "DEZ", "golos": [1, 1], "data": "2026-09-06"}, 
-{"j": 3, "casa": "IMO", "fora": "SIN", "golos": [0, 2], "data": "2026-09-06"}, 
-{"j": 3, "casa": "JUV", "fora": "POR", "golos": [1, 1], "data": "2026-09-06"}, 
-{"j": 3, "casa": "ALJ", "fora": "ALC", "golos": [0, 2], "data": "2026-09-27"}, 
-{"j": 4, "casa": "VFC", "fora": "JUV", "golos": [2, 2], "data": "2026-09-13"}, 
-{"j": 4, "casa": "REA", "fora": "LAJ", "golos": [5, 5], "data": "2026-09-13"}, 
-{"j": 4, "casa": "DEZ", "fora": "AMO", "golos": [1, 1], "data": "2026-09-13"}, 
-{"j": 4, "casa": "LAG", "fora": "SRP", "golos": [0, 0], "data": "2026-09-13"}, 
-{"j": 4, "casa": "ALC", "fora": "IMO", "golos": [1, 1], "data": "2026-09-13"}, 
-{"j": 4, "casa": "POR", "fora": "ALJ", "golos": [1, 1], "data": "2026-09-13"}, 
-{"j": 4, "casa": "SIN", "fora": "SCB", "golos": [3, 1], "data": "2026-09-13"}, 
-{"j": 5, "casa": "LAJ", "fora": "DEZ", "golos": [0, 1], "data": "2026-10-11"}, 
-{"j": 5, "casa": "VFC", "fora": "REA", "golos": [1, 1], "data": "2026-10-11"}, 
-{"j": 5, "casa": "AMO", "fora": "LAG", "golos": [1, 1], "data": "2026-10-11"}, 
-{"j": 5, "casa": "SRP", "fora": "SIN", "golos": [2, 0], "data": "2026-10-11"}, 
-{"j": 5, "casa": "SCB", "fora": "ALC", "golos": [2, 0], "data": "2026-10-11"}, 
-{"j": 5, "casa": "IMO", "fora": "POR", "golos": [3, 0], "data": "2026-10-11"}, 
-{"j": 5, "casa": "JUV", "fora": "ALJ", "golos": [3, 0], "data": "2026-10-11"}, 
-{"j": 6, "casa": "REA", "fora": "JUV", "golos": [4, 1], "data": "2026-10-24"}, 
-{"j": 6, "casa": "POR", "fora": "SCB", "golos": [1, 1], "data": "2026-10-24"}, 
-{"j": 6, "casa": "DEZ", "fora": "VFC", "golos": [1, 0], "data": "2026-10-25"}, 
-{"j": 6, "casa": "LAG", "fora": "LAJ", "golos": [1, 2], "data": "2026-10-25"}, 
-{"j": 6, "casa": "SIN", "fora": "AMO", "golos": [2, 1], "data": "2026-10-25"}, 
-{"j": 6, "casa": "ALC", "fora": "SRP", "golos": [3, 1], "data": "2026-10-25"}, 
-{"j": 6, "casa": "ALJ", "fora": "IMO", "golos": [1, 1], "data": "2026-10-25"}, 
-{"j": 7, "casa": "REA", "fora": "DEZ", "golos": [1, 0], "data": "2026-10-31"}, 
-{"j": 7, "casa": "VFC", "fora": "LAG", "golos": [3, 1], "data": "2026-11-01"}, 
-{"j": 7, "casa": "LAJ", "fora": "SIN", "golos": [0, 2], "data": "2026-11-01"}, 
-{"j": 7, "casa": "AMO", "fora": "ALC", "golos": [1, 2], "data": "2026-11-01"}, 
-{"j": 7, "casa": "SRP", "fora": "POR", "golos": [2, 2], "data": "2026-11-01"}, 
-{"j": 7, "casa": "SCB", "fora": "ALJ", "golos": [3, 0], "data": "2026-11-01"}, 
-{"j": 7, "casa": "JUV", "fora": "IMO", "golos": [2, 0], "data": "2026-11-01"}, 
-{"j": 8, "casa": "DEZ", "fora": "JUV", "golos": [2, 1], "data": "2026-11-08"}, 
-{"j": 8, "casa": "LAG", "fora": "REA", "golos": [3, 2], "data": "2026-11-08"}, 
-{"j": 8, "casa": "SIN", "fora": "VFC", "golos": [1, 1], "data": "2026-11-08"}, 
-{"j": 8, "casa": "ALC", "fora": "LAJ", "golos": [3, 0], "data": "2026-11-08"}, 
-{"j": 8, "casa": "POR", "fora": "AMO", "golos": [0, 0], "data": "2026-11-08"}, 
-{"j": 8, "casa": "ALJ", "fora": "SRP", "golos": [0, 4], "data": "2026-11-08"}, 
-{"j": 8, "casa": "IMO", "fora": "SCB", "golos": [3, 2], "data": "2026-11-08"}, 
-{"j": 9, "casa": "LAJ", "fora": "POR", "golos": [2, 1], "data": "2026-10-18"}, 
-{"j": 9, "casa": "DEZ", "fora": "LAG", "golos": [0, 1], "data": "2026-11-28"}, 
-{"j": 9, "casa": "REA", "fora": "SIN", "golos": [1, 1], "data": "2026-11-28"}, 
-{"j": 9, "casa": "VFC", "fora": "ALC", "golos": [1, 0], "data": "2026-11-28"}, 
-{"j": 9, "casa": "AMO", "fora": "ALJ", "golos": [3, 0], "data": "2026-11-28"}, 
-{"j": 9, "casa": "SRP", "fora": "IMO", "golos": [1, 1], "data": "2026-11-28"}, 
-{"j": 10, "casa": "LAG", "fora": "JUV", "golos": [0, 4], "data": "2026-12-06"}, 
-{"j": 10, "casa": "SIN", "fora": "DEZ", "golos": [0, 0], "data": "2026-12-06"}, 
-{"j": 10, "casa": "ALC", "fora": "REA", "golos": [2, 1], "data": "2026-12-06"}, 
-{"j": 10, "casa": "POR", "fora": "VFC", "golos": [0, 0], "data": "2026-12-06"}, 
-{"j": 10, "casa": "ALJ", "fora": "LAJ", "golos": [2, 1], "data": "2026-12-06"}, 
-{"j": 10, "casa": "IMO", "fora": "AMO", "golos": [2, 0], "data": "2026-12-06"}, 
-{"j": 10, "casa": "SCB", "fora": "SRP", "golos": [1, 0], "data": "2026-12-06"}, 
-{"j": 11, "casa": "REA", "fora": "POR", "golos": [4, 1], "data": "2026-12-12"}, 
-{"j": 11, "casa": "LAG", "fora": "SIN", "golos": [0, 1], "data": "2026-12-13"}, 
-{"j": 11, "casa": "DEZ", "fora": "ALC", "golos": [0, 0], "data": "2026-12-13"}, 
-{"j": 11, "casa": "VFC", "fora": "ALJ", "golos": [2, 0], "data": "2026-12-13"}, 
-{"j": 11, "casa": "LAJ", "fora": "IMO", "golos": [0, 2], "data": "2026-12-13"}, 
-{"j": 11, "casa": "AMO", "fora": "SCB", "golos": [0, 1], "data": "2026-12-13"}, 
-{"j": 11, "casa": "JUV", "fora": "SRP", "golos": [2, 2], "data": "2026-12-13"}, 
-{"j": 12, "casa": "JUV", "fora": "SIN", "golos": [1, 0], "data": "2026-12-20"}, 
-{"j": 12, "casa": "ALC", "fora": "LAG", "golos": [1, 0], "data": "2026-12-20"}, 
-{"j": 12, "casa": "POR", "fora": "DEZ", "golos": [2, 1], "data": "2026-12-20"}, 
-{"j": 12, "casa": "ALJ", "fora": "REA", "golos": [0, 1], "data": "2026-12-20"}, 
-{"j": 12, "casa": "IMO", "fora": "VFC", "golos": [1, 1], "data": "2026-12-20"}, 
-{"j": 12, "casa": "SCB", "fora": "LAJ", "golos": [4, 1], "data": "2026-12-20"}, 
-{"j": 12, "casa": "SRP", "fora": "AMO", "golos": [1, 0], "data": "2026-12-20"}, 
-{"j": 15, "casa": "IMO", "fora": "LAG", "golos": [1, 0], "data": "2026-08-23"}], "marcados": [
-{"j": 13, "casa": "SIN", "fora": "ALC", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "VFC", "fora": "SCB", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "REA", "fora": "IMO", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "LAG", "fora": "POR", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "DEZ", "fora": "ALJ", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "AMO", "fora": "JUV", "data": "2027-01-10", "hora": "15:00"}, 
-{"j": 13, "casa": "LAJ", "fora": "SRP", "data": "2027-01-10", "hora": "16:00"}, 
-{"j": 2, "casa": "LAG", "fora": "IMO", "data": "2027-01-24", "hora": null}, 
-{"j": 9, "casa": "JUV", "fora": "SCB", "data": null, "hora": null}]}]}
+{
+ "atualizado": "2026-12-25",
+ "datas": {
+  "liga3": [
+   "2026-08-09",
+   "2026-08-16",
+   "2026-08-23",
+   "2026-09-06",
+   "2026-09-13",
+   "2026-10-11",
+   "2026-10-25",
+   "2026-11-01",
+   "2026-11-08",
+   "2026-11-28",
+   "2026-12-06",
+   "2026-12-13",
+   "2026-12-20",
+   "2027-01-03",
+   "2027-01-10",
+   "2027-01-17",
+   "2027-01-24",
+   "2027-01-30"
+  ],
+  "cp": [
+   "2026-08-16",
+   "2026-08-23",
+   "2026-09-06",
+   "2026-09-13",
+   "2026-10-11",
+   "2026-10-25",
+   "2026-11-01",
+   "2026-11-08",
+   "2026-11-28",
+   "2026-12-06",
+   "2026-12-13",
+   "2026-12-20",
+   "2027-01-10",
+   "2027-01-17",
+   "2027-01-24",
+   "2027-01-30",
+   "2027-02-07",
+   "2027-02-14",
+   "2027-02-21",
+   "2027-02-28",
+   "2027-03-07",
+   "2027-03-14",
+   "2027-03-21",
+   "2027-04-04",
+   "2027-04-11",
+   "2027-04-17"
+  ]
+ },
+ "tecnica": {
+  "PAR": [
+   [
+    "Agostinho Bento",
+    "Treinador"
+   ]
+  ],
+  "LEC": [
+   [
+    "Mika",
+    "Treinador"
+   ]
+  ],
+  "MCO": [
+   [
+    "Milton Mendes",
+    "Treinador"
+   ]
+  ],
+  "VIA": [
+   [
+    "Filipe Mesquita",
+    "Treinador"
+   ]
+  ],
+  "FAF": [
+   [
+    "Mário Ferreira",
+    "Treinador"
+   ]
+  ],
+  "VAR": [
+   [
+    "André Pinto",
+    "Treinador"
+   ]
+  ],
+  "PAC": [
+   [
+    "Vítor Paneira",
+    "Treinador"
+   ]
+  ],
+  "TRO": [
+   [
+    "Ricardo Malafaia",
+    "Treinador"
+   ]
+  ],
+  "VSB": [
+   [
+    "Gil Lameiras",
+    "Treinador"
+   ],
+   [
+    "Sérgio Sampaio",
+    "Treinador-adjunto"
+   ],
+   [
+    "Tito",
+    "Treinador-adjunto"
+   ],
+   [
+    "Pedro Ferraz",
+    "Treinador-adjunto"
+   ],
+   [
+    "Nuno Madureira",
+    "Treinador de guarda-redes"
+   ]
+  ],
+  "BEL": [
+   [
+    "Gonçalo Brandão",
+    "Treinador"
+   ]
+  ],
+  "ATL": [
+   [
+    "Pedro D'Oliveira",
+    "Treinador"
+   ]
+  ],
+  "MAF": [
+   [
+    "Tim Sparv",
+    "Treinador"
+   ]
+  ],
+  "USA": [
+   [
+    "Dimas Teixeira",
+    "Treinador"
+   ]
+  ],
+  "OLI": [
+   [
+    "Pedro Ribeiro",
+    "Treinador"
+   ]
+  ],
+  "LOU": [
+   [
+    "Pedro Russiano",
+    "Treinador"
+   ]
+  ],
+  "LUS": [
+   [
+    "Carlos Fernandes",
+    "Treinador"
+   ]
+  ],
+  "CAL": [
+   [
+    "João Aguiar",
+    "Treinador"
+   ]
+  ],
+  "COV": [
+   [
+    "Dani Matos",
+    "Treinador"
+   ],
+   [
+    "João Caridade",
+    "Treinador-adjunto"
+   ]
+  ],
+  "SER": [
+   [
+    "Natan Costa",
+    "Treinador"
+   ]
+  ],
+  "BRB": [
+   [
+    "Rúben Teles",
+    "Treinador"
+   ],
+   [
+    "Pedro Costa",
+    "Treinador-adjunto"
+   ],
+   [
+    "Tiago Silva",
+    "Treinador-adjunto"
+   ],
+   [
+    "Diogo Silva",
+    "Treinador-adjunto"
+   ]
+  ],
+  "TIR": [
+   [
+    "Marco Louçano",
+    "Treinador"
+   ],
+   [
+    "Jorge Alves",
+    "Treinador-adjunto"
+   ]
+  ],
+  "LIM": [
+   [
+    "Rui Antunes",
+    "Treinador"
+   ]
+  ],
+  "BRG": [
+   [
+    "André Irulegui",
+    "Treinador"
+   ],
+   [
+    "Luís Borges",
+    "Treinador-adjunto"
+   ],
+   [
+    "Bruno Rato",
+    "Treinador de guarda-redes"
+   ]
+  ],
+  "MAI": [
+   [
+    "Bock",
+    "Treinador"
+   ],
+   [
+    "Pedro Monteiro",
+    "Treinador-adjunto"
+   ]
+  ],
+  "CHB": [
+   [
+    "Bruno Batista",
+    "Treinador"
+   ],
+   [
+    "Rodrigo Pian",
+    "Treinador-adjunto"
+   ],
+   [
+    "Rui Valente",
+    "Treinador-adjunto"
+   ],
+   [
+    "José Joaquim",
+    "Treinador de guarda-redes"
+   ],
+   [
+    "Gabriel Sol",
+    "Analista"
+   ]
+  ],
+  "PBA": [
+   [
+    "Fernando Rego",
+    "Treinador"
+   ]
+  ],
+  "MON": [
+   [
+    "José Manuel Viage",
+    "Treinador"
+   ],
+   [
+    "Miguel Carvalho",
+    "Treinador-adjunto"
+   ]
+  ],
+  "CEL": [
+   [
+    "Domingos Barros",
+    "Treinador"
+   ]
+  ],
+  "REB": [
+   [
+    "Eurico Couto",
+    "Treinador"
+   ],
+   [
+    "Rochinha",
+    "Treinador-adjunto"
+   ]
+  ],
+  "BRI": [
+   [
+    "Nélson Almeida",
+    "Treinador"
+   ]
+  ],
+  "MFO": [
+   [
+    "Hugo Xavier",
+    "Treinador"
+   ]
+  ],
+  "VIN": [
+   [
+    "Rafael Pinheiro",
+    "Treinador"
+   ]
+  ],
+  "OVA": [
+   [
+    "Hélder Castro",
+    "Treinador"
+   ]
+  ],
+  "FLO": [
+   [
+    "Fábio Vieira",
+    "Treinador"
+   ]
+  ],
+  "CAM": [
+   [
+    "André Anastácio",
+    "Treinador"
+   ]
+  ],
+  "CAS": [
+   [
+    "João Pica",
+    "Treinador"
+   ],
+   [
+    "Diogo Santos",
+    "Treinador-adjunto"
+   ],
+   [
+    "Tó Oliveira",
+    "Treinador de guarda-redes"
+   ],
+   [
+    "Ana Margarida Loureiro",
+    "Fisioterapeuta"
+   ]
+  ],
+  "MAC": [
+   [
+    "António Oliveira",
+    "Treinador"
+   ],
+   [
+    "Hernâni Tomás",
+    "Treinador-adjunto"
+   ]
+  ],
+  "SAJ": [
+   [
+    "Pedro Hipólito",
+    "Treinador"
+   ],
+   [
+    "Emídio Cobra",
+    "Treinador-adjunto"
+   ],
+   [
+    "Ruben Gomes",
+    "Treinador-adjunto"
+   ]
+  ],
+  "SAL": [
+   [
+    "Rui Eduardo Borges",
+    "Treinador"
+   ]
+  ],
+  "LAM": [
+   [
+    "Tiago Leite",
+    "Treinador"
+   ]
+  ],
+  "ALP": [
+   [
+    "Hélder Pereira",
+    "Treinador"
+   ]
+  ],
+  "CIN": [
+   [
+    "Paulo Mendes",
+    "Treinador"
+   ]
+  ],
+  "ECA": [
+   [
+    "Daniel Ferreira",
+    "Treinador"
+   ]
+  ],
+  "BEI": [
+   [
+    "Fábio Barros (Fabeta)",
+    "Treinador"
+   ],
+   [
+    "Henrique Martins",
+    "Treinador-adjunto"
+   ],
+   [
+    "Rui Santana",
+    "Treinador-adjunto"
+   ],
+   [
+    "José Dias",
+    "Treinador-adjunto"
+   ]
+  ],
+  "SOU": [
+   [
+    "Sérgio Martins",
+    "Treinador"
+   ],
+   [
+    "Francisco Carneiro",
+    "Treinador-adjunto"
+   ]
+  ],
+  "GUA": [
+   [
+    "Rui Ferreira",
+    "Treinador"
+   ],
+   [
+    "João Soares",
+    "Treinador-adjunto"
+   ],
+   [
+    "Igor Rosário",
+    "Treinador de guarda-redes"
+   ],
+   [
+    "Bernardo Pinheiro",
+    "Preparador físico"
+   ],
+   [
+    "Miguel Gonçalo",
+    "Analista"
+   ]
+  ],
+  "MLV": [
+   [
+    "Paulo Silva",
+    "Treinador"
+   ]
+  ],
+  "MOR": [
+   [
+    "Pedro Alegre",
+    "Treinador"
+   ],
+   [
+    "André Vieira",
+    "Treinador-adjunto"
+   ],
+   [
+    "João Silva",
+    "Treinador-adjunto"
+   ],
+   [
+    "Nuno Silva",
+    "Treinador de guarda-redes"
+   ],
+   [
+    "Nuno Borges",
+    "Analista"
+   ]
+  ],
+  "OHO": [
+   [
+    "Nuno Pedro",
+    "Treinador"
+   ]
+  ],
+  "ELV": [
+   [
+    "Ivo Miranda",
+    "Treinador"
+   ]
+  ],
+  "NAV": [
+   [
+    "Pedro Emanuel",
+    "Treinador"
+   ]
+  ],
+  "SIN": [
+   [
+    "Carlos Pinto",
+    "Treinador"
+   ]
+  ],
+  "IMO": [
+   [
+    "Leandro Palma",
+    "Treinador"
+   ]
+  ],
+  "SCB": [
+   [
+    "Danildo Accioly",
+    "Treinador"
+   ],
+   [
+    "Henrique Martins",
+    "Treinador-adjunto"
+   ],
+   [
+    "Elson Botelho",
+    "Treinador-adjunto"
+   ]
+  ],
+  "VFC": [
+   [
+    "João Nívea",
+    "Treinador"
+   ],
+   [
+    "André Coelho",
+    "Treinador-adjunto"
+   ],
+   [
+    "Henrique Cabumba",
+    "Treinador-adjunto"
+   ],
+   [
+    "João Gomes",
+    "Treinador de guarda-redes"
+   ],
+   [
+    "João Fonseca",
+    "Analista"
+   ],
+   [
+    "Pedro Mendes",
+    "Preparador físico"
+   ]
+  ],
+  "AMO": [
+   [
+    "Vítor Gamito",
+    "Treinador"
+   ],
+   [
+    "Mário Palmeira",
+    "Equipa técnica"
+   ],
+   [
+    "Filipe Fernandes",
+    "Analista"
+   ],
+   [
+    "Tomé Rocha",
+    "Treinador de guarda-redes"
+   ]
+  ],
+  "ALC": [
+   [
+    "Toni Pereira",
+    "Treinador"
+   ]
+  ],
+  "FAZ": [
+   [
+    "Diogo Cordeiro",
+    "Treinador interino, anunciado em novembro"
+   ]
+  ],
+  "ALB": [
+   [
+    "Nélson Antunes",
+    "Treinador"
+   ]
+  ],
+  "FAT": [
+   [
+    "Nuno Kata",
+    "Treinador"
+   ]
+  ],
+  "BCB": [
+   [
+    "Nuno Rolão",
+    "Treinador"
+   ]
+  ],
+  "NOG": [
+   [
+    "Filipe Alexandre Salvado",
+    "Treinador"
+   ]
+  ],
+  "SRP": [
+   [
+    "João Daniel Rico",
+    "Treinador"
+   ],
+   [
+    "Rafael Lopes",
+    "Treinador-adjunto"
+   ]
+  ],
+  "LAJ": [
+   [
+    "Nuno Janeiro",
+    "Treinador"
+   ]
+  ],
+  "ALJ": [
+   [
+    "João Nunes",
+    "Treinador"
+   ]
+  ],
+  "STN": [
+   [
+    "Gonçalo Cruz",
+    "Treinador"
+   ],
+   [
+    "André Marques",
+    "Treinador-adjunto"
+   ],
+   [
+    "Paulo Salgado",
+    "Treinador de guarda-redes"
+   ]
+  ]
+ },
+ "notas": {
+  "DEZ": "Em novembro, o Conselho de Disciplina da FPF desclassificou o clube e suspendeu-o por um ano. O tribunal suspendeu a execução dessas sanções (Correio de Sintra, 30/11/2026) e a equipa continua em prova.",
+  "PAR": "Já garantiu um lugar na fase de subida.",
+  "SJV": "O treinador Sandro Raniere saiu em novembro. O sucessor está por confirmar.",
+  "USE": "O treinador Pedro Emanuel saiu para a Naval em novembro. O sucessor está por confirmar."
+ },
+ "series": [
+  {
+   "id": "l3a",
+   "liga": true,
+   "serie": "A",
+   "ordem": [
+    "PAR",
+    "LEC",
+    "MCO",
+    "VIA",
+    "VAR",
+    "FAF",
+    "PAC",
+    "VSB",
+    "TRO",
+    "SJV"
+   ],
+   "oficial": {
+    "PAR": 34,
+    "LEC": 21,
+    "MCO": 19,
+    "VIA": 18,
+    "VAR": 16,
+    "FAF": 16,
+    "PAC": 15,
+    "VSB": 15,
+    "TRO": 12,
+    "SJV": 10
+   },
+   "equipas": [
+    {
+     "t": "PAR",
+     "nome": "USC Paredes",
+     "curto": "Paredes",
+     "cor": "#1f5f8b",
+     "cor2": "#f2c230"
+    },
+    {
+     "t": "LEC",
+     "nome": "Leça FC",
+     "curto": "Leça",
+     "cor": "#0b6b3a",
+     "cor2": "#f2c230"
+    },
+    {
+     "t": "MCO",
+     "nome": "AD Marco 09",
+     "curto": "Marco 09",
+     "cor": "#b3141c",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "VIA",
+     "nome": "SC Vianense",
+     "curto": "Vianense",
+     "cor": "#14538a",
+     "cor2": "#f2c230"
+    },
+    {
+     "t": "VAR",
+     "nome": "Varzim SC",
+     "curto": "Varzim",
+     "cor": "#14345c",
+     "cor2": "#f2c230"
+    },
+    {
+     "t": "FAF",
+     "nome": "AD Fafe",
+     "curto": "Fafe",
+     "cor": "#151515",
+     "cor2": "#f2c500"
+    },
+    {
+     "t": "PAC",
+     "nome": "FC Paços de Ferreira",
+     "curto": "Paços Ferreira",
+     "cor": "#0d6b34",
+     "cor2": "#f2e200"
+    },
+    {
+     "t": "VSB",
+     "nome": "Vitória SC B",
+     "curto": "Vitória SC B",
+     "cor": "#141414",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "TRO",
+     "nome": "CD Trofense",
+     "curto": "Trofense",
+     "cor": "#1a2f5e",
+     "cor2": "#d9232e"
+    },
+    {
+     "t": "SJV",
+     "nome": "SC São João de Ver",
+     "curto": "São João de Ver",
+     "cor": "#b3141c",
+     "cor2": "#ffffff"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "casa": "PAR",
+     "fora": "VSB",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-08-07"
+    },
+    {
+     "j": 1,
+     "casa": "MCO",
+     "fora": "PAC",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-08-09"
+    },
+    {
+     "j": 1,
+     "casa": "TRO",
+     "fora": "VAR",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-08-09"
+    },
+    {
+     "j": 1,
+     "casa": "FAF",
+     "fora": "VIA",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-08-09"
+    },
+    {
+     "j": 1,
+     "casa": "LEC",
+     "fora": "SJV",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-08-09"
+    },
+    {
+     "j": 2,
+     "casa": "VSB",
+     "fora": "LEC",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-08-15"
+    },
+    {
+     "j": 2,
+     "casa": "PAC",
+     "fora": "PAR",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-08-15"
+    },
+    {
+     "j": 2,
+     "casa": "VIA",
+     "fora": "TRO",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-08-15"
+    },
+    {
+     "j": 2,
+     "casa": "SJV",
+     "fora": "FAF",
+     "golos": [
+      1,
+      3
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 2,
+     "casa": "VAR",
+     "fora": "MCO",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 3,
+     "casa": "FAF",
+     "fora": "VSB",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-08-21"
+    },
+    {
+     "j": 3,
+     "casa": "TRO",
+     "fora": "SJV",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-08-22"
+    },
+    {
+     "j": 3,
+     "casa": "PAC",
+     "fora": "VAR",
+     "golos": [
+      1,
+      4
+     ],
+     "data": "2026-08-22"
+    },
+    {
+     "j": 3,
+     "casa": "PAR",
+     "fora": "LEC",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 3,
+     "casa": "MCO",
+     "fora": "VIA",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 4,
+     "casa": "VIA",
+     "fora": "PAC",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-09-05"
+    },
+    {
+     "j": 4,
+     "casa": "VSB",
+     "fora": "TRO",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-09-05"
+    },
+    {
+     "j": 4,
+     "casa": "VAR",
+     "fora": "PAR",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-09-05"
+    },
+    {
+     "j": 4,
+     "casa": "LEC",
+     "fora": "FAF",
+     "golos": [
+      0,
+      3
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 4,
+     "casa": "SJV",
+     "fora": "MCO",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 5,
+     "casa": "VAR",
+     "fora": "VIA",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-09-12"
+    },
+    {
+     "j": 5,
+     "casa": "MCO",
+     "fora": "VSB",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-09-12"
+    },
+    {
+     "j": 5,
+     "casa": "TRO",
+     "fora": "LEC",
+     "golos": [
+      1,
+      4
+     ],
+     "data": "2026-09-12"
+    },
+    {
+     "j": 5,
+     "casa": "PAC",
+     "fora": "SJV",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 5,
+     "casa": "PAR",
+     "fora": "FAF",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 6,
+     "casa": "LEC",
+     "fora": "MCO",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-10-10"
+    },
+    {
+     "j": 6,
+     "casa": "VIA",
+     "fora": "PAR",
+     "golos": [
+      3,
+      3
+     ],
+     "data": "2026-10-10"
+    },
+    {
+     "j": 6,
+     "casa": "VSB",
+     "fora": "PAC",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 6,
+     "casa": "SJV",
+     "fora": "VAR",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 6,
+     "casa": "FAF",
+     "fora": "TRO",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 7,
+     "casa": "PAC",
+     "fora": "LEC",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-10-23"
+    },
+    {
+     "j": 7,
+     "casa": "PAR",
+     "fora": "TRO",
+     "golos": [
+      4,
+      0
+     ],
+     "data": "2026-10-24"
+    },
+    {
+     "j": 7,
+     "casa": "MCO",
+     "fora": "FAF",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 7,
+     "casa": "VIA",
+     "fora": "SJV",
+     "golos": [
+      1,
+      3
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 7,
+     "casa": "VAR",
+     "fora": "VSB",
+     "golos": [
+      2,
+      4
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 8,
+     "casa": "FAF",
+     "fora": "PAC",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-10-30"
+    },
+    {
+     "j": 8,
+     "casa": "LEC",
+     "fora": "VAR",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-10-31"
+    },
+    {
+     "j": 8,
+     "casa": "TRO",
+     "fora": "MCO",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-10-31"
+    },
+    {
+     "j": 8,
+     "casa": "VSB",
+     "fora": "VIA",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 8,
+     "casa": "PAR",
+     "fora": "SJV",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 9,
+     "casa": "SJV",
+     "fora": "VSB",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-11-07"
+    },
+    {
+     "j": 9,
+     "casa": "VIA",
+     "fora": "LEC",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-11-07"
+    },
+    {
+     "j": 9,
+     "casa": "MCO",
+     "fora": "PAR",
+     "golos": [
+      1,
+      3
+     ],
+     "data": "2026-11-07"
+    },
+    {
+     "j": 9,
+     "casa": "VAR",
+     "fora": "FAF",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 9,
+     "casa": "PAC",
+     "fora": "TRO",
+     "golos": [
+      4,
+      3
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 10,
+     "casa": "VAR",
+     "fora": "TRO",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 10,
+     "casa": "PAC",
+     "fora": "MCO",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 10,
+     "casa": "VIA",
+     "fora": "FAF",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-29"
+    },
+    {
+     "j": 10,
+     "casa": "SJV",
+     "fora": "LEC",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-11-29"
+    },
+    {
+     "j": 10,
+     "casa": "VSB",
+     "fora": "PAR",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-11-29"
+    },
+    {
+     "j": 11,
+     "casa": "MCO",
+     "fora": "VAR",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-04"
+    },
+    {
+     "j": 11,
+     "casa": "TRO",
+     "fora": "VIA",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-12-05"
+    },
+    {
+     "j": 11,
+     "casa": "FAF",
+     "fora": "SJV",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-05"
+    },
+    {
+     "j": 11,
+     "casa": "PAR",
+     "fora": "PAC",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-05"
+    },
+    {
+     "j": 11,
+     "casa": "LEC",
+     "fora": "VSB",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 12,
+     "casa": "VIA",
+     "fora": "MCO",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-12-12"
+    },
+    {
+     "j": 12,
+     "casa": "SJV",
+     "fora": "TRO",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-12-12"
+    },
+    {
+     "j": 12,
+     "casa": "LEC",
+     "fora": "PAR",
+     "golos": [
+      2,
+      4
+     ],
+     "data": "2026-12-12"
+    },
+    {
+     "j": 12,
+     "casa": "VAR",
+     "fora": "PAC",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 12,
+     "casa": "VSB",
+     "fora": "FAF",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 13,
+     "casa": "MCO",
+     "fora": "SJV",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-12-19"
+    },
+    {
+     "j": 13,
+     "casa": "TRO",
+     "fora": "VSB",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-19"
+    },
+    {
+     "j": 13,
+     "casa": "FAF",
+     "fora": "LEC",
+     "golos": [
+      0,
+      4
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 13,
+     "casa": "PAC",
+     "fora": "VIA",
+     "golos": [
+      3,
+      2
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 13,
+     "casa": "PAR",
+     "fora": "VAR",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-20"
+    }
+   ],
+   "marcados": [
+    {
+     "j": 14,
+     "casa": "VSB",
+     "fora": "MCO",
+     "data": "2027-01-03",
+     "hora": "11:00"
+    },
+    {
+     "j": 14,
+     "casa": "VIA",
+     "fora": "VAR",
+     "data": "2027-01-03",
+     "hora": "15:00"
+    },
+    {
+     "j": 14,
+     "casa": "LEC",
+     "fora": "TRO",
+     "data": "2027-01-03",
+     "hora": "15:00"
+    },
+    {
+     "j": 14,
+     "casa": "SJV",
+     "fora": "PAC",
+     "data": "2027-01-03",
+     "hora": "15:00"
+    },
+    {
+     "j": 14,
+     "casa": "FAF",
+     "fora": "PAR",
+     "data": "2027-01-04",
+     "hora": "20:30"
+    }
+   ]
+  },
+  {
+   "id": "l3b",
+   "liga": true,
+   "serie": "B",
+   "ordem": [
+    "BEL",
+    "ATL",
+    "USA",
+    "MAF",
+    "OLI",
+    "LOU",
+    "LUS",
+    "CAL",
+    "COV",
+    "SER"
+   ],
+   "oficial": {
+    "BEL": 27,
+    "ATL": 24,
+    "USA": 21,
+    "MAF": 21,
+    "OLI": 18,
+    "LOU": 17,
+    "LUS": 17,
+    "CAL": 13,
+    "COV": 11,
+    "SER": 11
+   },
+   "equipas": [
+    {
+     "t": "BEL",
+     "nome": "CF Os Belenenses",
+     "curto": "Belenenses",
+     "cor": "#0e3a72",
+     "cor2": "#d9232e"
+    },
+    {
+     "t": "ATL",
+     "nome": "Atlético CP",
+     "curto": "Atlético CP",
+     "cor": "#0f3a7d",
+     "cor2": "#f2c500"
+    },
+    {
+     "t": "USA",
+     "nome": "União de Santarém",
+     "curto": "U. Santarém",
+     "cor": "#151515",
+     "cor2": "#f2a900"
+    },
+    {
+     "t": "MAF",
+     "nome": "CD Mafra",
+     "curto": "Mafra",
+     "cor": "#0a6b2f",
+     "cor2": "#f7e600"
+    },
+    {
+     "t": "OLI",
+     "nome": "UD Oliveirense",
+     "curto": "Oliveirense",
+     "cor": "#b5121b",
+     "cor2": "#1b1b1b"
+    },
+    {
+     "t": "LOU",
+     "nome": "Louletano DC",
+     "curto": "Louletano",
+     "cor": "#a3202a",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "LUS",
+     "nome": "Lusitano de Évora",
+     "curto": "Lusitano Évora",
+     "cor": "#0f6b3c",
+     "cor2": "#d9232e"
+    },
+    {
+     "t": "CAL",
+     "nome": "Caldas SC",
+     "curto": "Caldas",
+     "cor": "#111111",
+     "cor2": "#d9232e"
+    },
+    {
+     "t": "COV",
+     "nome": "SC Covilhã",
+     "curto": "Covilhã",
+     "cor": "#0c6b3f",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "SER",
+     "nome": "GD Vitória de Sernache",
+     "curto": "Vit. Sernache",
+     "cor": "#1c1c1c",
+     "cor2": "#f7e000"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "casa": "OLI",
+     "fora": "LOU",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-08-08"
+    },
+    {
+     "j": 1,
+     "casa": "COV",
+     "fora": "USA",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-08-08"
+    },
+    {
+     "j": 1,
+     "casa": "BEL",
+     "fora": "CAL",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-08-08"
+    },
+    {
+     "j": 1,
+     "casa": "MAF",
+     "fora": "SER",
+     "golos": [
+      5,
+      0
+     ],
+     "data": "2026-08-08"
+    },
+    {
+     "j": 1,
+     "casa": "LUS",
+     "fora": "ATL",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-08-08"
+    },
+    {
+     "j": 2,
+     "casa": "USA",
+     "fora": "OLI",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-08-14"
+    },
+    {
+     "j": 2,
+     "casa": "ATL",
+     "fora": "MAF",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-08-15"
+    },
+    {
+     "j": 2,
+     "casa": "LOU",
+     "fora": "BEL",
+     "golos": [
+      1,
+      3
+     ],
+     "data": "2026-08-15"
+    },
+    {
+     "j": 2,
+     "casa": "SER",
+     "fora": "COV",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 2,
+     "casa": "CAL",
+     "fora": "LUS",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 3,
+     "casa": "BEL",
+     "fora": "USA",
+     "golos": [
+      5,
+      0
+     ],
+     "data": "2026-08-22"
+    },
+    {
+     "j": 3,
+     "casa": "LUS",
+     "fora": "MAF",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-08-22"
+    },
+    {
+     "j": 3,
+     "casa": "COV",
+     "fora": "ATL",
+     "golos": [
+      0,
+      3
+     ],
+     "data": "2026-08-22"
+    },
+    {
+     "j": 3,
+     "casa": "CAL",
+     "fora": "LOU",
+     "golos": [
+      2,
+      4
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 3,
+     "casa": "OLI",
+     "fora": "SER",
+     "golos": [
+      3,
+      2
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 4,
+     "casa": "USA",
+     "fora": "CAL",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-09-04"
+    },
+    {
+     "j": 4,
+     "casa": "MAF",
+     "fora": "COV",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-09-05"
+    },
+    {
+     "j": 4,
+     "casa": "SER",
+     "fora": "BEL",
+     "golos": [
+      1,
+      3
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 4,
+     "casa": "ATL",
+     "fora": "OLI",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 4,
+     "casa": "LOU",
+     "fora": "LUS",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 5,
+     "casa": "OLI",
+     "fora": "MAF",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-09-12"
+    },
+    {
+     "j": 5,
+     "casa": "LOU",
+     "fora": "USA",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-09-12"
+    },
+    {
+     "j": 5,
+     "casa": "LUS",
+     "fora": "COV",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-09-12"
+    },
+    {
+     "j": 5,
+     "casa": "BEL",
+     "fora": "ATL",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 5,
+     "casa": "CAL",
+     "fora": "SER",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 6,
+     "casa": "USA",
+     "fora": "LUS",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-10-09"
+    },
+    {
+     "j": 6,
+     "casa": "SER",
+     "fora": "LOU",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-10-10"
+    },
+    {
+     "j": 6,
+     "casa": "COV",
+     "fora": "OLI",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-10-10"
+    },
+    {
+     "j": 6,
+     "casa": "MAF",
+     "fora": "BEL",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 6,
+     "casa": "ATL",
+     "fora": "CAL",
+     "golos": [
+      4,
+      1
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 7,
+     "casa": "CAL",
+     "fora": "MAF",
+     "golos": [
+      3,
+      3
+     ],
+     "data": "2026-10-24"
+    },
+    {
+     "j": 7,
+     "casa": "LUS",
+     "fora": "OLI",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-10-24"
+    },
+    {
+     "j": 7,
+     "casa": "USA",
+     "fora": "SER",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 7,
+     "casa": "LOU",
+     "fora": "ATL",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 7,
+     "casa": "BEL",
+     "fora": "COV",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 8,
+     "casa": "ATL",
+     "fora": "USA",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-10-31"
+    },
+    {
+     "j": 8,
+     "casa": "MAF",
+     "fora": "LOU",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-10-31"
+    },
+    {
+     "j": 8,
+     "casa": "OLI",
+     "fora": "BEL",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-10-31"
+    },
+    {
+     "j": 8,
+     "casa": "LUS",
+     "fora": "SER",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 8,
+     "casa": "COV",
+     "fora": "CAL",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 9,
+     "casa": "USA",
+     "fora": "MAF",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-11-06"
+    },
+    {
+     "j": 9,
+     "casa": "BEL",
+     "fora": "LUS",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-11-06"
+    },
+    {
+     "j": 9,
+     "casa": "CAL",
+     "fora": "OLI",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-11-07"
+    },
+    {
+     "j": 9,
+     "casa": "LOU",
+     "fora": "COV",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 9,
+     "casa": "SER",
+     "fora": "ATL",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 10,
+     "casa": "CAL",
+     "fora": "BEL",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-11-29"
+    },
+    {
+     "j": 10,
+     "casa": "LOU",
+     "fora": "OLI",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-11-29"
+    },
+    {
+     "j": 10,
+     "casa": "SER",
+     "fora": "MAF",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-11-29"
+    },
+    {
+     "j": 10,
+     "casa": "ATL",
+     "fora": "LUS",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-11-29"
+    },
+    {
+     "j": 10,
+     "casa": "USA",
+     "fora": "COV",
+     "golos": [
+      3,
+      2
+     ],
+     "data": "2026-11-29"
+    },
+    {
+     "j": 11,
+     "casa": "LUS",
+     "fora": "CAL",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-12-05"
+    },
+    {
+     "j": 11,
+     "casa": "BEL",
+     "fora": "LOU",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 11,
+     "casa": "COV",
+     "fora": "SER",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 11,
+     "casa": "OLI",
+     "fora": "USA",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 11,
+     "casa": "MAF",
+     "fora": "ATL",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 12,
+     "casa": "MAF",
+     "fora": "LUS",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-12-11"
+    },
+    {
+     "j": 12,
+     "casa": "USA",
+     "fora": "BEL",
+     "golos": [
+      4,
+      2
+     ],
+     "data": "2026-12-12"
+    },
+    {
+     "j": 12,
+     "casa": "ATL",
+     "fora": "COV",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-12-12"
+    },
+    {
+     "j": 12,
+     "casa": "LOU",
+     "fora": "CAL",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 12,
+     "casa": "SER",
+     "fora": "OLI",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 13,
+     "casa": "BEL",
+     "fora": "SER",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-19"
+    },
+    {
+     "j": 13,
+     "casa": "CAL",
+     "fora": "USA",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-12-19"
+    },
+    {
+     "j": 13,
+     "casa": "LUS",
+     "fora": "LOU",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-12-19"
+    },
+    {
+     "j": 13,
+     "casa": "OLI",
+     "fora": "ATL",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 13,
+     "casa": "COV",
+     "fora": "MAF",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 14,
+     "casa": "COV",
+     "fora": "LUS",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-11-21"
+    }
+   ],
+   "marcados": [
+    {
+     "j": 14,
+     "casa": "ATL",
+     "fora": "BEL",
+     "data": "2027-01-03",
+     "hora": "14:00"
+    },
+    {
+     "j": 14,
+     "casa": "SER",
+     "fora": "CAL",
+     "data": "2027-01-03",
+     "hora": "15:00"
+    },
+    {
+     "j": 14,
+     "casa": "USA",
+     "fora": "LOU",
+     "data": "2027-01-03",
+     "hora": "16:00"
+    },
+    {
+     "j": 14,
+     "casa": "MAF",
+     "fora": "OLI",
+     "data": "2027-01-03",
+     "hora": "20:30"
+    }
+   ]
+  },
+  {
+   "id": "cp1",
+   "liga": false,
+   "serie": "1",
+   "ordem": [
+    "BRB",
+    "TIR",
+    "LIM",
+    "BRG",
+    "MAI",
+    "CHB",
+    "PBA",
+    "MON",
+    "CEL",
+    "REB",
+    "VIM",
+    "BRI",
+    "MFO",
+    "VIN"
+   ],
+   "oficial": {
+    "BRB": 26,
+    "TIR": 23,
+    "LIM": 22,
+    "BRG": 22,
+    "MAI": 20,
+    "CHB": 19,
+    "PBA": 17,
+    "MON": 16,
+    "CEL": 16,
+    "REB": 15,
+    "VIM": 15,
+    "BRI": 11,
+    "MFO": 8,
+    "VIN": 0
+   },
+   "equipas": [
+    {
+     "t": "BRB",
+     "nome": "SC Braga B",
+     "curto": "SC Braga B",
+     "cor": "#b5121b",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "TIR",
+     "nome": "FC Tirsense",
+     "curto": "Tirsense",
+     "cor": "#151515",
+     "cor2": "#d9b26a"
+    },
+    {
+     "t": "LIM",
+     "nome": "AD Os Limianos",
+     "curto": "Os Limianos",
+     "cor": "#5a1f6e",
+     "cor2": "#f7e600"
+    },
+    {
+     "t": "BRG",
+     "nome": "GD Bragança",
+     "curto": "Bragança",
+     "cor": "#1a5c96",
+     "cor2": "#f2c500"
+    },
+    {
+     "t": "MAI",
+     "nome": "FC Maia Lidador",
+     "curto": "Maia Lidador",
+     "cor": "#14294f",
+     "cor2": "#d9232e"
+    },
+    {
+     "t": "CHB",
+     "nome": "GD Chaves B",
+     "curto": "Chaves B",
+     "cor": "#1d2f8a",
+     "cor2": "#d9232e"
+    },
+    {
+     "t": "PBA",
+     "nome": "AD Ponte da Barca",
+     "curto": "Ponte da Barca",
+     "cor": "#141414",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "MON",
+     "nome": "CDC Montalegre",
+     "curto": "Montalegre",
+     "cor": "#1a55b0",
+     "cor2": "#f2e200"
+    },
+    {
+     "t": "CEL",
+     "nome": "CD Celoricense",
+     "curto": "Celoricense",
+     "cor": "#111111",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "REB",
+     "nome": "Rebordosa AC",
+     "curto": "Rebordosa",
+     "cor": "#4a3a94",
+     "cor2": "#d9232e"
+    },
+    {
+     "t": "VIM",
+     "nome": "AC Vila Meã",
+     "curto": "Vila Meã",
+     "cor": "#b01c22",
+     "cor2": "#f2d21b"
+    },
+    {
+     "t": "BRI",
+     "nome": "Brito SC",
+     "curto": "Brito",
+     "cor": "#151515",
+     "cor2": "#c9ccd1"
+    },
+    {
+     "t": "MFO",
+     "nome": "SC Maria da Fonte",
+     "curto": "Maria da Fonte",
+     "cor": "#111111",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "VIN",
+     "nome": "FC Vinhais",
+     "curto": "Vinhais",
+     "cor": "#b01c22",
+     "cor2": "#e3e3e3"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "casa": "BRB",
+     "fora": "MAI",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "BRI",
+     "fora": "BRG",
+     "golos": [
+      2,
+      3
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "CEL",
+     "fora": "MON",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "VIN",
+     "fora": "MFO",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "REB",
+     "fora": "TIR",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "LIM",
+     "fora": "CHB",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "PBA",
+     "fora": "VIM",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 2,
+     "casa": "TIR",
+     "fora": "VIN",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "BRG",
+     "fora": "BRB",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "MON",
+     "fora": "BRI",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "MFO",
+     "fora": "CEL",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "CHB",
+     "fora": "REB",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "VIM",
+     "fora": "LIM",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "MAI",
+     "fora": "PBA",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 3,
+     "casa": "BRB",
+     "fora": "MON",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-09-05"
+    },
+    {
+     "j": 3,
+     "casa": "MAI",
+     "fora": "BRG",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "BRI",
+     "fora": "MFO",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "CEL",
+     "fora": "TIR",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "VIN",
+     "fora": "CHB",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "REB",
+     "fora": "VIM",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "PBA",
+     "fora": "LIM",
+     "golos": [
+      2,
+      3
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 4,
+     "casa": "BRG",
+     "fora": "PBA",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "VIM",
+     "fora": "VIN",
+     "golos": [
+      4,
+      0
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "TIR",
+     "fora": "BRI",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "MFO",
+     "fora": "BRB",
+     "golos": [
+      0,
+      4
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "CHB",
+     "fora": "CEL",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "MON",
+     "fora": "MAI",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "LIM",
+     "fora": "REB",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-09-27"
+    },
+    {
+     "j": 5,
+     "casa": "BRG",
+     "fora": "MON",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "BRB",
+     "fora": "TIR",
+     "golos": [
+      3,
+      2
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "PBA",
+     "fora": "REB",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "VIN",
+     "fora": "LIM",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "MAI",
+     "fora": "MFO",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "BRI",
+     "fora": "CHB",
+     "golos": [
+      0,
+      4
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "CEL",
+     "fora": "VIM",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 6,
+     "casa": "MON",
+     "fora": "PBA",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "MFO",
+     "fora": "BRG",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "TIR",
+     "fora": "MAI",
+     "golos": [
+      3,
+      5
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "CHB",
+     "fora": "BRB",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "VIM",
+     "fora": "BRI",
+     "golos": [
+      1,
+      3
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "LIM",
+     "fora": "CEL",
+     "golos": [
+      3,
+      2
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "REB",
+     "fora": "VIN",
+     "golos": [
+      8,
+      0
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 7,
+     "casa": "MON",
+     "fora": "MFO",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "BRG",
+     "fora": "TIR",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "MAI",
+     "fora": "CHB",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "BRB",
+     "fora": "VIM",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "BRI",
+     "fora": "LIM",
+     "golos": [
+      2,
+      4
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "CEL",
+     "fora": "REB",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "PBA",
+     "fora": "VIN",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 8,
+     "casa": "MFO",
+     "fora": "PBA",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "TIR",
+     "fora": "MON",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "CHB",
+     "fora": "BRG",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "VIM",
+     "fora": "MAI",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "LIM",
+     "fora": "BRB",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "REB",
+     "fora": "BRI",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "VIN",
+     "fora": "CEL",
+     "golos": [
+      2,
+      4
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 9,
+     "casa": "MON",
+     "fora": "CHB",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "BRG",
+     "fora": "VIM",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "MAI",
+     "fora": "LIM",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "BRB",
+     "fora": "REB",
+     "golos": [
+      3,
+      3
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "BRI",
+     "fora": "VIN",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-11-29"
+    },
+    {
+     "j": 9,
+     "casa": "PBA",
+     "fora": "CEL",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-11-29"
+    },
+    {
+     "j": 9,
+     "casa": "MFO",
+     "fora": "TIR",
+     "golos": [
+      0,
+      3
+     ],
+     "data": "2026-11-29"
+    },
+    {
+     "j": 10,
+     "casa": "TIR",
+     "fora": "PBA",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "CHB",
+     "fora": "MFO",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "VIM",
+     "fora": "MON",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "LIM",
+     "fora": "BRG",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "REB",
+     "fora": "MAI",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "VIN",
+     "fora": "BRB",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "CEL",
+     "fora": "BRI",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 11,
+     "casa": "BRB",
+     "fora": "CEL",
+     "golos": [
+      4,
+      0
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "MAI",
+     "fora": "VIN",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "PBA",
+     "fora": "BRI",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "TIR",
+     "fora": "CHB",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "MON",
+     "fora": "LIM",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "BRG",
+     "fora": "REB",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "MFO",
+     "fora": "VIM",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 12,
+     "casa": "VIM",
+     "fora": "TIR",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-12-19"
+    },
+    {
+     "j": 12,
+     "casa": "PBA",
+     "fora": "CHB",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "LIM",
+     "fora": "MFO",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "REB",
+     "fora": "MON",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "VIN",
+     "fora": "BRG",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "CEL",
+     "fora": "MAI",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "BRI",
+     "fora": "BRB",
+     "golos": [
+      0,
+      3
+     ],
+     "data": "2026-12-20"
+    }
+   ],
+   "marcados": [
+    {
+     "j": 13,
+     "casa": "BRG",
+     "fora": "CEL",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "MON",
+     "fora": "VIN",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "MFO",
+     "fora": "REB",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "BRB",
+     "fora": "PBA",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "MAI",
+     "fora": "BRI",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "TIR",
+     "fora": "LIM",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "CHB",
+     "fora": "VIM",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    }
+   ]
+  },
+  {
+   "id": "cp2",
+   "liga": false,
+   "serie": "2",
+   "ordem": [
+    "OVA",
+    "FLO",
+    "CAM",
+    "CAS",
+    "MAC",
+    "SAJ",
+    "SAL",
+    "LAM",
+    "ALP",
+    "CIN",
+    "ECA",
+    "BEI",
+    "GUA",
+    "SOU"
+   ],
+   "oficial": {
+    "OVA": 32,
+    "FLO": 19,
+    "CAM": 18,
+    "CAS": 18,
+    "MAC": 17,
+    "SAJ": 17,
+    "SAL": 16,
+    "LAM": 15,
+    "ALP": 14,
+    "CIN": 13,
+    "ECA": 11,
+    "BEI": 9,
+    "GUA": 8,
+    "SOU": 8
+   },
+   "equipas": [
+    {
+     "t": "OVA",
+     "nome": "AD Ovarense",
+     "curto": "Ovarense",
+     "cor": "#1b1b1b",
+     "cor2": "#b5401c"
+    },
+    {
+     "t": "FLO",
+     "nome": "Florgrade FC",
+     "curto": "Florgrade",
+     "cor": "#0d0d0d",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "CAM",
+     "nome": "AD Camacha",
+     "curto": "Camacha",
+     "cor": "#1c4b9b",
+     "cor2": "#f2e200"
+    },
+    {
+     "t": "CAS",
+     "nome": "AD Castro Daire",
+     "curto": "Castro Daire",
+     "cor": "#4f4a00",
+     "cor2": "#f7e600"
+    },
+    {
+     "t": "MAC",
+     "nome": "AD Machico",
+     "curto": "Machico",
+     "cor": "#1a5e8a",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "SAJ",
+     "nome": "AD Sanjoanense",
+     "curto": "Sanjoanense",
+     "cor": "#0d0d0d",
+     "cor2": "#f5b921"
+    },
+    {
+     "t": "SAL",
+     "nome": "SC Salgueiros",
+     "curto": "Salgueiros",
+     "cor": "#b5121b",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "LAM",
+     "nome": "União de Lamas",
+     "curto": "União de Lamas",
+     "cor": "#b5121b",
+     "cor2": "#f2e200"
+    },
+    {
+     "t": "ALP",
+     "nome": "FC Alpendorada",
+     "curto": "Alpendorada",
+     "cor": "#2b2f8f",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "CIN",
+     "nome": "CD Cinfães",
+     "curto": "Cinfães",
+     "cor": "#2b4aa0",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "ECA",
+     "nome": "Estrela da Calheta FC",
+     "curto": "Estr. Calheta",
+     "cor": "#2f5d35",
+     "cor2": "#a87b3a"
+    },
+    {
+     "t": "BEI",
+     "nome": "SC Beira-Mar",
+     "curto": "Beira-Mar",
+     "cor": "#141414",
+     "cor2": "#f7e000"
+    },
+    {
+     "t": "GUA",
+     "nome": "Guarda FC",
+     "curto": "Guarda FC",
+     "cor": "#151515",
+     "cor2": "#c8102e"
+    },
+    {
+     "t": "SOU",
+     "nome": "UD Sousense",
+     "curto": "Sousense",
+     "cor": "#7a5b00",
+     "cor2": "#f7e600"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "casa": "MAC",
+     "fora": "ECA",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-08-15"
+    },
+    {
+     "j": 1,
+     "casa": "CAM",
+     "fora": "SAL",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "GUA",
+     "fora": "ALP",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "CAS",
+     "fora": "OVA",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "CIN",
+     "fora": "SOU",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "SAJ",
+     "fora": "BEI",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "LAM",
+     "fora": "FLO",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 2,
+     "casa": "SOU",
+     "fora": "CAS",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-08-22"
+    },
+    {
+     "j": 2,
+     "casa": "BEI",
+     "fora": "MAC",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "ALP",
+     "fora": "CAM",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "OVA",
+     "fora": "LAM",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "SAL",
+     "fora": "SAJ",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "FLO",
+     "fora": "GUA",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "ECA",
+     "fora": "CIN",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-09-27"
+    },
+    {
+     "j": 3,
+     "casa": "CAM",
+     "fora": "FLO",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "OVA",
+     "fora": "SOU",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "CIN",
+     "fora": "BEI",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "SAJ",
+     "fora": "ALP",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "LAM",
+     "fora": "GUA",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "CAS",
+     "fora": "ECA",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-10-04"
+    },
+    {
+     "j": 4,
+     "casa": "SOU",
+     "fora": "LAM",
+     "golos": [
+      3,
+      3
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "ECA",
+     "fora": "OVA",
+     "golos": [
+      0,
+      3
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "BEI",
+     "fora": "CAS",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "SAL",
+     "fora": "CIN",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "ALP",
+     "fora": "MAC",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "FLO",
+     "fora": "SAJ",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "GUA",
+     "fora": "CAM",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 5,
+     "casa": "MAC",
+     "fora": "FLO",
+     "golos": [
+      4,
+      0
+     ],
+     "data": "2026-10-10"
+    },
+    {
+     "j": 5,
+     "casa": "SAJ",
+     "fora": "GUA",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-10-10"
+    },
+    {
+     "j": 5,
+     "casa": "SOU",
+     "fora": "ECA",
+     "golos": [
+      1,
+      3
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "OVA",
+     "fora": "BEI",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "CAS",
+     "fora": "SAL",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "CIN",
+     "fora": "ALP",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "LAM",
+     "fora": "CAM",
+     "golos": [
+      0,
+      3
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 6,
+     "casa": "ECA",
+     "fora": "LAM",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "GUA",
+     "fora": "MAC",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "BEI",
+     "fora": "SOU",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "SAL",
+     "fora": "OVA",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "ALP",
+     "fora": "CAS",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "FLO",
+     "fora": "CIN",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "CAM",
+     "fora": "SAJ",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 7,
+     "casa": "LAM",
+     "fora": "SAJ",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-10-31"
+    },
+    {
+     "j": 7,
+     "casa": "ECA",
+     "fora": "BEI",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "SOU",
+     "fora": "SAL",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "OVA",
+     "fora": "ALP",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "CAS",
+     "fora": "FLO",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "CIN",
+     "fora": "GUA",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "MAC",
+     "fora": "CAM",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 8,
+     "casa": "BEI",
+     "fora": "LAM",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "SAL",
+     "fora": "ECA",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "FLO",
+     "fora": "OVA",
+     "golos": [
+      1,
+      3
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "GUA",
+     "fora": "CAS",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "SAJ",
+     "fora": "MAC",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "CAM",
+     "fora": "CIN",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-11-21"
+    },
+    {
+     "j": 8,
+     "casa": "ALP",
+     "fora": "SOU",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-11-22"
+    },
+    {
+     "j": 9,
+     "casa": "BEI",
+     "fora": "SAL",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "ECA",
+     "fora": "ALP",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "OVA",
+     "fora": "GUA",
+     "golos": [
+      4,
+      0
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "CAS",
+     "fora": "CAM",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "CIN",
+     "fora": "SAJ",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "LAM",
+     "fora": "MAC",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "SOU",
+     "fora": "FLO",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-11-29"
+    },
+    {
+     "j": 10,
+     "casa": "SAJ",
+     "fora": "CAS",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-12-05"
+    },
+    {
+     "j": 10,
+     "casa": "SAL",
+     "fora": "LAM",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "ALP",
+     "fora": "BEI",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "FLO",
+     "fora": "ECA",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "GUA",
+     "fora": "SOU",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "CAM",
+     "fora": "OVA",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "CIN",
+     "fora": "MAC",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 11,
+     "casa": "ECA",
+     "fora": "GUA",
+     "golos": [
+      3,
+      2
+     ],
+     "data": "2026-12-12"
+    },
+    {
+     "j": 11,
+     "casa": "OVA",
+     "fora": "SAJ",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "CAS",
+     "fora": "MAC",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "SOU",
+     "fora": "CAM",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "SAL",
+     "fora": "ALP",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "BEI",
+     "fora": "FLO",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "LAM",
+     "fora": "CIN",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 12,
+     "casa": "LAM",
+     "fora": "ALP",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "FLO",
+     "fora": "SAL",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "GUA",
+     "fora": "BEI",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "CAM",
+     "fora": "ECA",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "SAJ",
+     "fora": "SOU",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "OVA",
+     "fora": "MAC",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "CIN",
+     "fora": "CAS",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 16,
+     "casa": "SAL",
+     "fora": "MAC",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-09-04"
+    }
+   ],
+   "marcados": [
+    {
+     "j": 13,
+     "casa": "OVA",
+     "fora": "CIN",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "ECA",
+     "fora": "SAJ",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "BEI",
+     "fora": "CAM",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "CAS",
+     "fora": "LAM",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "ALP",
+     "fora": "FLO",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "SOU",
+     "fora": "MAC",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "SAL",
+     "fora": "GUA",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 3,
+     "casa": "MAC",
+     "fora": "SAL",
+     "data": "2027-01-30",
+     "hora": null
+    }
+   ]
+  },
+  {
+   "id": "cp3",
+   "liga": false,
+   "serie": "3",
+   "ordem": [
+    "MLV",
+    "MOR",
+    "OHO",
+    "ELV",
+    "USE",
+    "NAV",
+    "FAT",
+    "ALB",
+    "MAL",
+    "BCB",
+    "NOG",
+    "STN",
+    "NAZ",
+    "FAZ"
+   ],
+   "oficial": {
+    "MLV": 25,
+    "MOR": 23,
+    "OHO": 22,
+    "ELV": 21,
+    "USE": 19,
+    "NAV": 17,
+    "FAT": 16,
+    "ALB": 16,
+    "MAL": 16,
+    "BCB": 15,
+    "NOG": 13,
+    "STN": 9,
+    "NAZ": 9,
+    "FAZ": 3
+   },
+   "equipas": [
+    {
+     "t": "MLV",
+     "nome": "CF Os Marialvas",
+     "curto": "Os Marialvas",
+     "cor": "#8f3b12",
+     "cor2": "#f2c500"
+    },
+    {
+     "t": "MOR",
+     "nome": "Mortágua FC",
+     "curto": "Mortágua",
+     "cor": "#1c5c96",
+     "cor2": "#f2d21b"
+    },
+    {
+     "t": "OHO",
+     "nome": "FC Oliveira do Hospital",
+     "curto": "Oliv. Hospital",
+     "cor": "#2c3a85",
+     "cor2": "#d9232e"
+    },
+    {
+     "t": "ELV",
+     "nome": "O Elvas CAD",
+     "curto": "O Elvas",
+     "cor": "#1c3f8c",
+     "cor2": "#f2c500"
+    },
+    {
+     "t": "USE",
+     "nome": "UD da Serra",
+     "curto": "União da Serra",
+     "cor": "#a3141c",
+     "cor2": "#1b1b1b"
+    },
+    {
+     "t": "NAV",
+     "nome": "Naval 1893",
+     "curto": "Naval 1893",
+     "cor": "#0f6b38",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "FAT",
+     "nome": "CD Fátima",
+     "curto": "Fátima",
+     "cor": "#9c2335",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "ALB",
+     "nome": "FC Alverca B",
+     "curto": "Alverca B",
+     "cor": "#1d3f94",
+     "cor2": "#f2d500"
+    },
+    {
+     "t": "MAL",
+     "nome": "AC Malveira",
+     "curto": "Malveira",
+     "cor": "#1c4f94",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "BCB",
+     "nome": "Benfica e Castelo Branco",
+     "curto": "Benfica C. Branco",
+     "cor": "#b5121b",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "NOG",
+     "nome": "AD Nogueirense",
+     "curto": "Nogueirense",
+     "cor": "#a3201c",
+     "cor2": "#1b1b1b"
+    },
+    {
+     "t": "STN",
+     "nome": "Sertanense FC",
+     "curto": "Sertanense",
+     "cor": "#0d0d0d",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "NAZ",
+     "nome": "GD Os Nazarenos",
+     "curto": "Nazarenos",
+     "cor": "#0f1116",
+     "cor2": "#d9232e"
+    },
+    {
+     "t": "FAZ",
+     "nome": "AD Fazendense",
+     "curto": "Fazendense",
+     "cor": "#151515",
+     "cor2": "#f2a900"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "casa": "MAL",
+     "fora": "MLV",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "ELV",
+     "fora": "FAT",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "MOR",
+     "fora": "NAZ",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "NOG",
+     "fora": "STN",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "NAV",
+     "fora": "USE",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "OHO",
+     "fora": "BCB",
+     "golos": [
+      2,
+      3
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "ALB",
+     "fora": "FAZ",
+     "golos": [
+      5,
+      0
+     ],
+     "data": "2026-09-27"
+    },
+    {
+     "j": 2,
+     "casa": "FAZ",
+     "fora": "NOG",
+     "golos": [
+      3,
+      3
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "FAT",
+     "fora": "MAL",
+     "golos": [
+      5,
+      0
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "BCB",
+     "fora": "NAV",
+     "golos": [
+      1,
+      4
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "NAZ",
+     "fora": "ELV",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "USE",
+     "fora": "ALB",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "STN",
+     "fora": "MOR",
+     "golos": [
+      1,
+      3
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "MLV",
+     "fora": "OHO",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 3,
+     "casa": "MLV",
+     "fora": "FAT",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "MAL",
+     "fora": "NAZ",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "MOR",
+     "fora": "FAZ",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "NOG",
+     "fora": "USE",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "ALB",
+     "fora": "BCB",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "OHO",
+     "fora": "NAV",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "ELV",
+     "fora": "STN",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-09-27"
+    },
+    {
+     "j": 4,
+     "casa": "NAZ",
+     "fora": "MLV",
+     "golos": [
+      0,
+      3
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "FAT",
+     "fora": "OHO",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "NAV",
+     "fora": "ALB",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "BCB",
+     "fora": "NOG",
+     "golos": [
+      2,
+      3
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "FAZ",
+     "fora": "ELV",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "STN",
+     "fora": "MAL",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "USE",
+     "fora": "MOR",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 5,
+     "casa": "ELV",
+     "fora": "USE",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "OHO",
+     "fora": "ALB",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "NOG",
+     "fora": "NAV",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "MLV",
+     "fora": "STN",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "MAL",
+     "fora": "FAZ",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "FAT",
+     "fora": "NAZ",
+     "golos": [
+      1,
+      3
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "MOR",
+     "fora": "BCB",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 6,
+     "casa": "NAZ",
+     "fora": "OHO",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "STN",
+     "fora": "FAT",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "FAZ",
+     "fora": "MLV",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "USE",
+     "fora": "MAL",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "BCB",
+     "fora": "ELV",
+     "golos": [
+      1,
+      3
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "NAV",
+     "fora": "MOR",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "ALB",
+     "fora": "NOG",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 7,
+     "casa": "NAZ",
+     "fora": "STN",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "FAT",
+     "fora": "FAZ",
+     "golos": [
+      6,
+      1
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "MLV",
+     "fora": "USE",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "MAL",
+     "fora": "BCB",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "ELV",
+     "fora": "NAV",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "MOR",
+     "fora": "ALB",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "OHO",
+     "fora": "NOG",
+     "golos": [
+      3,
+      3
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 8,
+     "casa": "STN",
+     "fora": "OHO",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "FAZ",
+     "fora": "NAZ",
+     "golos": [
+      2,
+      3
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "USE",
+     "fora": "FAT",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "BCB",
+     "fora": "MLV",
+     "golos": [
+      0,
+      3
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "NAV",
+     "fora": "MAL",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "ALB",
+     "fora": "ELV",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "NOG",
+     "fora": "MOR",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 9,
+     "casa": "STN",
+     "fora": "FAZ",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "NAZ",
+     "fora": "USE",
+     "golos": [
+      1,
+      3
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "FAT",
+     "fora": "BCB",
+     "golos": [
+      4,
+      2
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "MLV",
+     "fora": "NAV",
+     "golos": [
+      3,
+      3
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "MAL",
+     "fora": "ALB",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "ELV",
+     "fora": "NOG",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "OHO",
+     "fora": "MOR",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 10,
+     "casa": "FAZ",
+     "fora": "OHO",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "USE",
+     "fora": "STN",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "BCB",
+     "fora": "NAZ",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "NAV",
+     "fora": "FAT",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "ALB",
+     "fora": "MLV",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "NOG",
+     "fora": "MAL",
+     "golos": [
+      3,
+      2
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "MOR",
+     "fora": "ELV",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 11,
+     "casa": "FAZ",
+     "fora": "USE",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "STN",
+     "fora": "BCB",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "NAZ",
+     "fora": "NAV",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "FAT",
+     "fora": "ALB",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "MLV",
+     "fora": "NOG",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "MAL",
+     "fora": "MOR",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "OHO",
+     "fora": "ELV",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 12,
+     "casa": "OHO",
+     "fora": "USE",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "BCB",
+     "fora": "FAZ",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "NAV",
+     "fora": "STN",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "ALB",
+     "fora": "NAZ",
+     "golos": [
+      5,
+      0
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "NOG",
+     "fora": "FAT",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "MOR",
+     "fora": "MLV",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "ELV",
+     "fora": "MAL",
+     "golos": [
+      0,
+      3
+     ],
+     "data": "2026-12-21"
+    }
+   ],
+   "marcados": [
+    {
+     "j": 13,
+     "casa": "MAL",
+     "fora": "OHO",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "STN",
+     "fora": "ALB",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "USE",
+     "fora": "BCB",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "MLV",
+     "fora": "ELV",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "FAZ",
+     "fora": "NAV",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "FAT",
+     "fora": "MOR",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "NAZ",
+     "fora": "NOG",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    }
+   ]
+  },
+  {
+   "id": "cp4",
+   "liga": false,
+   "serie": "4",
+   "ordem": [
+    "SIN",
+    "IMO",
+    "ALC",
+    "SCB",
+    "REA",
+    "SRP",
+    "JUV",
+    "VFC",
+    "DEZ",
+    "AMO",
+    "LAG",
+    "POR",
+    "LAJ",
+    "ALJ"
+   ],
+   "oficial": {
+    "SIN": 22,
+    "IMO": 22,
+    "ALC": 21,
+    "SCB": 20,
+    "REA": 20,
+    "SRP": 18,
+    "JUV": 18,
+    "VFC": 17,
+    "DEZ": 13,
+    "AMO": 12,
+    "LAG": 12,
+    "POR": 11,
+    "LAJ": 10,
+    "ALJ": 6
+   },
+   "equipas": [
+    {
+     "t": "SIN",
+     "nome": "SU Sintrense",
+     "curto": "Sintrense",
+     "cor": "#14408f",
+     "cor2": "#f2d500"
+    },
+    {
+     "t": "IMO",
+     "nome": "Imortal DC",
+     "curto": "Imortal",
+     "cor": "#a3202a",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "ALC",
+     "nome": "GD Alcochetense",
+     "curto": "Alcochetense",
+     "cor": "#0f5f38",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "SCB",
+     "nome": "Santa Clara B",
+     "curto": "Santa Clara B",
+     "cor": "#b3141c",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "REA",
+     "nome": "Real SC",
+     "curto": "Real Massamá",
+     "cor": "#14507a",
+     "cor2": "#f2d500"
+    },
+    {
+     "t": "SRP",
+     "nome": "FC Serpa",
+     "curto": "Serpa",
+     "cor": "#7a3018",
+     "cor2": "#1f8a45"
+    },
+    {
+     "t": "JUV",
+     "nome": "Juventude SC de Évora",
+     "curto": "Juv. Évora",
+     "cor": "#1a3f9c",
+     "cor2": "#f2e000"
+    },
+    {
+     "t": "VFC",
+     "nome": "Vitória FC",
+     "curto": "Vitória FC",
+     "cor": "#0b6b38",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "DEZ",
+     "nome": "SU 1.º Dezembro",
+     "curto": "1.º Dezembro",
+     "cor": "#b3202a",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "AMO",
+     "nome": "Amora FC",
+     "curto": "Amora",
+     "cor": "#1424c8",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "LAG",
+     "nome": "GD Lagoa",
+     "curto": "Lagoa",
+     "cor": "#3c4a94",
+     "cor2": "#d9232e"
+    },
+    {
+     "t": "POR",
+     "nome": "GD Portel",
+     "curto": "Portel",
+     "cor": "#151515",
+     "cor2": "#f2d500"
+    },
+    {
+     "t": "LAJ",
+     "nome": "JD Lajense",
+     "curto": "Juv. Lajense",
+     "cor": "#b5341a",
+     "cor2": "#f2b91b"
+    },
+    {
+     "t": "ALJ",
+     "nome": "SC Mineiro Aljustrelense",
+     "curto": "Aljustrelense",
+     "cor": "#1a5f9c",
+     "cor2": "#d9232e"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "casa": "SRP",
+     "fora": "VFC",
+     "golos": [
+      4,
+      2
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "IMO",
+     "fora": "DEZ",
+     "golos": [
+      5,
+      0
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "ALJ",
+     "fora": "LAG",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "POR",
+     "fora": "SIN",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "JUV",
+     "fora": "ALC",
+     "golos": [
+      3,
+      2
+     ],
+     "data": "2026-08-16"
+    },
+    {
+     "j": 1,
+     "casa": "AMO",
+     "fora": "LAJ",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-09-27"
+    },
+    {
+     "j": 1,
+     "casa": "SCB",
+     "fora": "REA",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-10-04"
+    },
+    {
+     "j": 2,
+     "casa": "VFC",
+     "fora": "AMO",
+     "golos": [
+      1,
+      3
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "SIN",
+     "fora": "ALJ",
+     "golos": [
+      4,
+      0
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "ALC",
+     "fora": "POR",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-08-23"
+    },
+    {
+     "j": 2,
+     "casa": "REA",
+     "fora": "SRP",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-09-26"
+    },
+    {
+     "j": 2,
+     "casa": "LAJ",
+     "fora": "JUV",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-10-04"
+    },
+    {
+     "j": 2,
+     "casa": "DEZ",
+     "fora": "SCB",
+     "golos": [
+      1,
+      4
+     ],
+     "data": "2026-11-15"
+    },
+    {
+     "j": 3,
+     "casa": "LAJ",
+     "fora": "VFC",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "AMO",
+     "fora": "REA",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "SCB",
+     "fora": "LAG",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "SRP",
+     "fora": "DEZ",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "IMO",
+     "fora": "SIN",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "JUV",
+     "fora": "POR",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-09-06"
+    },
+    {
+     "j": 3,
+     "casa": "ALJ",
+     "fora": "ALC",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-09-27"
+    },
+    {
+     "j": 4,
+     "casa": "VFC",
+     "fora": "JUV",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "REA",
+     "fora": "LAJ",
+     "golos": [
+      5,
+      5
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "DEZ",
+     "fora": "AMO",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "LAG",
+     "fora": "SRP",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "ALC",
+     "fora": "IMO",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "POR",
+     "fora": "ALJ",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 4,
+     "casa": "SIN",
+     "fora": "SCB",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-09-13"
+    },
+    {
+     "j": 5,
+     "casa": "LAJ",
+     "fora": "DEZ",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "VFC",
+     "fora": "REA",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "AMO",
+     "fora": "LAG",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "SRP",
+     "fora": "SIN",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "SCB",
+     "fora": "ALC",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "IMO",
+     "fora": "POR",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 5,
+     "casa": "JUV",
+     "fora": "ALJ",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-10-11"
+    },
+    {
+     "j": 6,
+     "casa": "REA",
+     "fora": "JUV",
+     "golos": [
+      4,
+      1
+     ],
+     "data": "2026-10-24"
+    },
+    {
+     "j": 6,
+     "casa": "POR",
+     "fora": "SCB",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-10-24"
+    },
+    {
+     "j": 6,
+     "casa": "DEZ",
+     "fora": "VFC",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "LAG",
+     "fora": "LAJ",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "SIN",
+     "fora": "AMO",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "ALC",
+     "fora": "SRP",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 6,
+     "casa": "ALJ",
+     "fora": "IMO",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-10-25"
+    },
+    {
+     "j": 7,
+     "casa": "REA",
+     "fora": "DEZ",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-10-31"
+    },
+    {
+     "j": 7,
+     "casa": "VFC",
+     "fora": "LAG",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "LAJ",
+     "fora": "SIN",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "AMO",
+     "fora": "ALC",
+     "golos": [
+      1,
+      2
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "SRP",
+     "fora": "POR",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "SCB",
+     "fora": "ALJ",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 7,
+     "casa": "JUV",
+     "fora": "IMO",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-11-01"
+    },
+    {
+     "j": 8,
+     "casa": "DEZ",
+     "fora": "JUV",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "LAG",
+     "fora": "REA",
+     "golos": [
+      3,
+      2
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "SIN",
+     "fora": "VFC",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "ALC",
+     "fora": "LAJ",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "POR",
+     "fora": "AMO",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "ALJ",
+     "fora": "SRP",
+     "golos": [
+      0,
+      4
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 8,
+     "casa": "IMO",
+     "fora": "SCB",
+     "golos": [
+      3,
+      2
+     ],
+     "data": "2026-11-08"
+    },
+    {
+     "j": 9,
+     "casa": "LAJ",
+     "fora": "POR",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-10-18"
+    },
+    {
+     "j": 9,
+     "casa": "DEZ",
+     "fora": "LAG",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "REA",
+     "fora": "SIN",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "VFC",
+     "fora": "ALC",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "AMO",
+     "fora": "ALJ",
+     "golos": [
+      3,
+      0
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 9,
+     "casa": "SRP",
+     "fora": "IMO",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-11-28"
+    },
+    {
+     "j": 10,
+     "casa": "LAG",
+     "fora": "JUV",
+     "golos": [
+      0,
+      4
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "SIN",
+     "fora": "DEZ",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "ALC",
+     "fora": "REA",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "POR",
+     "fora": "VFC",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "ALJ",
+     "fora": "LAJ",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "IMO",
+     "fora": "AMO",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 10,
+     "casa": "SCB",
+     "fora": "SRP",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-12-06"
+    },
+    {
+     "j": 11,
+     "casa": "REA",
+     "fora": "POR",
+     "golos": [
+      4,
+      1
+     ],
+     "data": "2026-12-12"
+    },
+    {
+     "j": 11,
+     "casa": "LAG",
+     "fora": "SIN",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "DEZ",
+     "fora": "ALC",
+     "golos": [
+      0,
+      0
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "VFC",
+     "fora": "ALJ",
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "LAJ",
+     "fora": "IMO",
+     "golos": [
+      0,
+      2
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "AMO",
+     "fora": "SCB",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 11,
+     "casa": "JUV",
+     "fora": "SRP",
+     "golos": [
+      2,
+      2
+     ],
+     "data": "2026-12-13"
+    },
+    {
+     "j": 12,
+     "casa": "JUV",
+     "fora": "SIN",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "ALC",
+     "fora": "LAG",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "POR",
+     "fora": "DEZ",
+     "golos": [
+      2,
+      1
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "ALJ",
+     "fora": "REA",
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "IMO",
+     "fora": "VFC",
+     "golos": [
+      1,
+      1
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "SCB",
+     "fora": "LAJ",
+     "golos": [
+      4,
+      1
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 12,
+     "casa": "SRP",
+     "fora": "AMO",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-12-20"
+    },
+    {
+     "j": 15,
+     "casa": "IMO",
+     "fora": "LAG",
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-08-23"
+    }
+   ],
+   "marcados": [
+    {
+     "j": 13,
+     "casa": "SIN",
+     "fora": "ALC",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "VFC",
+     "fora": "SCB",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "REA",
+     "fora": "IMO",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "LAG",
+     "fora": "POR",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "DEZ",
+     "fora": "ALJ",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "AMO",
+     "fora": "JUV",
+     "data": "2027-01-10",
+     "hora": "15:00"
+    },
+    {
+     "j": 13,
+     "casa": "LAJ",
+     "fora": "SRP",
+     "data": "2027-01-10",
+     "hora": "16:00"
+    },
+    {
+     "j": 2,
+     "casa": "LAG",
+     "fora": "IMO",
+     "data": "2027-01-24",
+     "hora": null
+    },
+    {
+     "j": 9,
+     "casa": "JUV",
+     "fora": "SCB",
+     "data": null,
+     "hora": null
+    }
+   ]
+  }
+ ]
+}

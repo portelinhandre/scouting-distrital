@@ -87,4 +87,11 @@ Prova à parte: `base/nacional.json` (dados) → `python3 ferramentas/nacional.p
 - `notas`: uma frase por equipa. DEZ: a desclassificação decidida pelo Conselho de Disciplina está suspensa pelo tribunal; vê se há novidades. Se houver retirada de pontos ou desclassificação efetiva, pára e descreve no resumo.
 - Fim da primeira fase: Liga 3 a 30/1/2027, CP a 17/4/2027. A segunda fase é uma prova nova: pára e descreve no resumo.
 - Se `nacional.py` der ERRO, corrige os dados, nunca o motor. Se não conseguires completar uma jornada, publica o que está confirmado.
-- Os números são só do campeonato. Não há fichas de jogo, marcadores, plantéis nem equipamentos para estas provas.
+- **Plantéis e marcadores** estão em `base/jogadores.json` e atualizam-se antes de `nacional.py`:
+  1. `python3 ferramentas/jogadores.py AAAA-MM-DD --liga3`: plantel, jogos, minutos, golos e cartões das 20 equipas da Liga 3, no Soccerway. Demora cerca de 2 minutos, porque o robots.txt pede 5 segundos entre páginas: corre-o em segundo plano e não tires a pausa.
+  2. `NODE_PATH=$(npm root -g) node ferramentas/marcadores_cp.js /tmp/cp.json` e depois `python3 ferramentas/jogadores.py AAAA-MM-DD --cp /tmp/cp.json`: marcadores das quatro séries do CP, no Flashscore.
+  3. Revê os nomes novos que o programa lista: a fonte põe o apelido primeiro e tira os acentos. Corrige-os em `nomes` (Liga 3) ou `nomes_cp` (CP; o segundo valor é o nome igual no plantel, ou null) e volta a correr. Marcadores sem equipa na fonte não entram.
+  4. `nacional.py` avisa quando os marcadores somam mais golos do que a tabela. STN e SRP têm um a mais na fonte: é conhecido. Se faltarem golos, a página diz quantos (podem ser autogolos).
+- Os plantéis do CP não se atualizam sozinhos: vêm das listas da Taça de Portugal na ESPN (`espndeportes.espn.com/futbol/equipo/plantel/_/id/ID`), dos sites de VFC e CHB, e por pesquisa (ALB, ECA). BEI e BRB são parciais e SCB não tem plantel. **Valida sempre um plantel pelos marcadores desta época**: a ESPN mostra listas antigas como se fossem atuais (aconteceu com VFC, BEI, PAC e TRO). Em janeiro, com o mercado, revê-os.
+- Nestes plantéis não ponhas idades nem outros dados pessoais: só nome, número, posição e números de jogo.
+- Os números são só do campeonato. Não há fichas de jogo, minutos dos golos nem equipamentos para estas provas.
