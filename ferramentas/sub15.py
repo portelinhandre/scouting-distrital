@@ -3,6 +3,7 @@ import json,os,sys
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/sub15.json'),encoding='utf-8'))
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];N=B['tabela_apos'];erros=[]
 pl=lambda n,a,b:f"{n} {a if n==1 else b}"
+KIT=dict(BRA='NAC-BRB',VSC='NAC-VSB',PAC='NAC-PAC',BEL='NAC-BEL',ALV='NAC-ALB',VFC='NAC-VFC') # equipamentos do mesmo clube, já na plataforma
 out=[]
 for S in B['series']:
     L=[t for t,_,_ in S['equipas']];K=lambda t:'S15-'+t;J={}
@@ -63,7 +64,7 @@ for S in B['series']:
         if len(u)==5 and all(q['golos'] for q in u):
             a,b,c=som(u);txt=f"Últimos cinco jogos: {pl(c,'ponto','pontos')}, golos {a}–{b}."
             (F if c>=10 else W if c<=4 else []).append(txt)
-        EQ[K(t)]=dict(sig=t,emblema=os.path.exists(os.path.join(R,'emblemas',K(t)+'.png')),nome=next(n for a,n,_ in S['equipas'] if a==t),curto=next(n for a,_,n in S['equipas'] if a==t),cor='#0c3f48',cor2='#ffc53d',pos=pos,reg={k:x[k] for k in('j','v','e','d','gm','gs','pts')},agora=ag,forma=[q['r'] for q in u] if all(q['golos'] for q in u) else [],fortes=F[:5],vigiar=W[:5],res=feitos,conhecidos=len(con),proximos=px[:3],tecnica=[dict(nome=n,funcao=f) for n,f in B['tecnica'].get(t,{}).get('l',[])])
+        EQ[K(t)]=dict(sig=t,emblema=os.path.exists(os.path.join(R,'emblemas',K(t)+'.png')),nome=next(n for a,n,_ in S['equipas'] if a==t),curto=next(n for a,_,n in S['equipas'] if a==t),cor='#0c3f48',cor2='#ffc53d',pos=pos,reg={k:x[k] for k in('j','v','e','d','gm','gs','pts')},agora=ag,forma=[q['r'] for q in u] if all(q['golos'] for q in u) else [],fortes=F[:5],vigiar=W[:5],res=feitos,conhecidos=len(con),proximos=px[:3],tecnica=[dict(nome=n,funcao=f) for n,f in B['tecnica'].get(t,{}).get('l',[])],**({'kit':KIT[t]} if t in KIT else {}))
     jog=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos']) for (a,b),q in J.items()]
     fut=sorted((q for q in jog if q['data']>hoje),key=lambda q:(q['j'],q['data']));con=sorted((q for q in jog if q['golos']),key=lambda q:(q['data'],q['j']))
     feit=[q for q in jog if q['data']<=hoje]

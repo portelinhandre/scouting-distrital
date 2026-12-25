@@ -76,6 +76,20 @@ Prova à parte, com ficheiros próprios: `base/sub15.json` (dados) → `python3 
 - O regulamento de 2026/27 (quem passa ao apuramento de campeão) está por confirmar. Quando a primeira fase acabar (janeiro de 2027), pára e descreve no resumo: a segunda fase é uma prova nova.
 - Emblemas em `emblemas/S15-XXX.png`: sites oficiais (Feirense, Belenenses, Taboeira), Wikipédia e SeekLogo. Sem ficheiro, a página mostra a sigla; `sub15.py` precisa da pasta `emblemas/` para saber quais existem, por isso descarrega também os S15-*.png.
 
+## Nacional Sub-15, II Divisão (FPF)
+
+Ficheiros próprios: `base/sub15b.json` (dados) → `python3 ferramentas/sub15b.py AAAA-MM-DD` → `sub15b.json` (o que a página lê). Mesmas regras da I Divisão: só pesquisa normal, só dados de equipa, nunca nomes de jogadores, só a época 2026/27.
+
+- **Primeira fase: concluída** (4 séries de 12, uma volta). Não volta a mudar, exceto para completar o que falta: na Série B, ACV-ALC (J7), ALC-SAL (J8) e ACV-SAL (J10). As contas só deixam duas hipóteses: 3-1, 2-1 e 1-6, ou 4-0, 3-0 e 0-7. Basta confirmar um para saber os três. `deduzido` marca os resultados que não têm fonte direta, mas são os únicos possíveis com a tabela; se aparecer uma ficha diferente, vale a ficha.
+- Série C: três resultados têm `oficial`, o que conta na tabela da FPF e difere do resultado encontrado. Falta saber o motivo (parece decisão administrativa, mas não há fonte): se aparecer uma notícia, muda a `nota` da série.
+- **Play-off** (`fase3.playoff`): falta o resultado Casa Pia-Santa Clara de 16/12/2026.
+- **3.ª fase** (`fase3`), a acompanhar todas as semanas a partir de janeiro de 2027. `campeao`: dez equipas já definidas; quando houver calendário, preenche `inicio` (a data) e `jogos`. `manutencao`: começa a 9/1/2027; quando a FPF divulgar as séries, preenche `series` com `[{"nome":"Série 1","equipas":["SIGLA",…]}]` (as 40 equipas, sem repetir) e `jogos`. Cada jogo é `[data, casa, fora, golos]`, por exemplo `["2027-01-09","VAR","BOA",[2,1]]`, com `null` nos golos se ainda não se jogou. O motor calcula as tabelas e põe os jogos na página de cada equipa. Atualiza também os `texto` (número de subidas e descidas, formato) quando houver fonte, e tira o "por confirmar". Não cries uma prova nova: a página #s2f já trata de tudo.
+- Se o desempate da FPF for diferente (o motor usa pontos, diferença de golos e golos marcados), diz no resumo.
+- **Fontes que resultam por pesquisa** (modo "extended"): em russo, com `allowed_domains` `vseprosport.ru` e `1vse-pro-sport.com.ua`: "до 15 лет, Чемпионат Национальный 2 Дивизион 26/27 EQUIPAS результаты" (dá resultados e tabelas; às vezes troca datas); "competitionId=29990 seasonId=106" em `resultados.fpf.pt` (as fichas dão os treinadores principais); fpf.pt "Sub-15 II Divisão 3.ª fase sorteada"; mdb.pt (Mirandela), magazineserrano.pt (Celoricense), cdnacional.pt, diadejogo.pt (Moreirense). Confere sempre com as somas das equipas.
+- Equipas técnicas conhecidas: Mirandela, Vizela, AVS, Moreirense, Olhanense e União Sport. As outras estão por confirmar.
+- Sem emblema (mostram a sigla): Celoricense, Vieirense, Amiense, Odiáxere, Despertar, EFBO, D. João I e Colégio Atlântico. Emblemas em `emblemas/S2-XXX.png`.
+- **Equipamentos**: `KIT`, em `sub15.py` e `sub15b.py`, liga a equipa sub-15 à equipa sénior do mesmo clube. A página copia de lá os equipamentos: não os repitas.
+
 ## Liga 3 e Campeonato de Portugal (FPF, seniores)
 
 Prova à parte: `base/nacional.json` (dados) → `python3 ferramentas/nacional.py AAAA-MM-DD` → `nacional.json` (o que a página lê). Seis séries: `l3a`, `l3b`, `cp1` a `cp4`. `constroi.py` e `sub15.py` não lhe tocam.
