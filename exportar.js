@@ -43,6 +43,8 @@ function diapositivos(c,{G,D,t,camisas,emb}){
  const barra=(tit,x,y,w)=>{c.texto(tit,x,y,w,.36,{t:1,s:18,v:'m',uma:1})};
  const lista=(L,x,y,w,h,f,max=.44)=>{const a=Math.min(max,h/Math.max(1,L.length));L.forEach((v,i)=>{const Y=y+i*a;f(v,x,Y,w,a,i);c.caixa(x,Y+a-.008,w,.008,LIN)});return y+L.length*a};
 
+ const equip=()=>{pag('Equipamentos','Marca: '+(e.marca||PC));const q=e.equipamentos.slice(0,4),w=LW/4;q.forEach((k,i)=>{const x=LX+i*w;c.img(camisas[i],x,1.75,2.25,3.26);c.texto(k.tipo,x,5.12,w-.25,.32,{b:1,s:15,uma:1});c.texto(k.desc,x,5.45,w-.25,.85,{s:13})});
+ c.texto((e.equip_nota||'')+' Ilustrações só das cores; a tracejado, o que falta confirmar.',LX,6.42,LW,.66,{s:12,c:MUT})};
  if(D.simples)return simples();
  /* Sub-15: sem nomes de jogadores */
  function simples(){
@@ -64,6 +66,7 @@ function diapositivos(c,{G,D,t,camisas,emb}){
  const u=e.res.slice(-5),q=(LW-.8)/5;u.forEach((x,i)=>{const X=LX+i*(q+.2);c.caixa(X,5.7,q,1.2,ALT);c.caixa(X,5.7,.09,1.2,COR[x.r]);c.img(emb[x.adv],X+.22,5.82,.5,.5);c.texto(x.golos.join('–'),X+.8,5.8,.85,.54,{t:1,s:22,v:'m'});vd(X+q-.4,5.93,x.r,.28);c.texto(`${E[x.adv].curto} (${x.casa?'casa':'fora'})`,X+.22,6.42,q-.32,.36,{s:13,v:'m',uma:1})})}
  {pag('Resultados jogo a jogo',D.nac?'Por ordem de data':`Conhecem-se ${e.conhecidos} de ${e.res.length} resultados`);const h=Math.ceil(e.res.length/2),w=(LW-.6)/2;[e.res.slice(0,h),e.res.slice(h)].forEach((L,i)=>lista(L,LX+i*(w+.6),1.7,w,4.9,(x,X,Y,W,A)=>{c.texto('J'+x.j,X,Y,.45,A,{s:12,c:MUT,v:'m'});c.texto(dt(x.data),X+.5,Y,.85,A,{s:12,c:MUT,v:'m',uma:1});c.img(emb[x.adv],X+1.4,Y+(A-.32)/2,.32,.32);c.texto(E[x.adv].curto,X+1.85,Y,W-3.9,A,{s:14,b:1,v:'m',uma:1});c.texto(x.casa?'casa':'fora',X+W-2,Y,.55,A,{s:12,c:MUT,v:'m'});if(x.golos){c.texto(x.golos.join('–'),X+W-1.35,Y,.8,A,{t:1,s:17,v:'m',a:'c'});vd(X+W-.32,Y+(A-.28)/2,x.r,.28)}else c.texto('por confirmar',X+W-1.35,Y,1.35,A,{s:12,c:MUT,v:'m',a:'r',uma:1})},.55));
  if(!D.nac)c.texto('Nos jogos por confirmar, a data é a de referência da jornada.',LX,6.8,LW,.3,{s:12,c:MUT})}
+ if(D.nac)equip();
  if(D.nac){const m=e.plantel.some(x=>x.j!=null),w=(LW-.9)/4,M=e.marcadores,q=(LW-.6)/2,h=Math.ceil(M.length/2),mx=M[0]?.[1]||1;
  pag('Plantel',!e.plantel.length?'':m?`Jogadores utilizados na Liga 3, com jogos e minutos. Dados de ${dl(D.data_jog)}.`:`Fonte: ${e.plantel_fonte}. ${e.parcial?'Lista parcial: faltam jogadores.':'Pode haver entradas e saídas mais recentes.'}`);
  if(!e.plantel.length)c.texto('Plantel por confirmar.',LX,1.7,LW,.4,{s:18});else[['GR','Guarda-redes'],['DEF','Defesas'],['MED','Médios'],['AVA','Avançados']].forEach(([k,n],i)=>{const X=LX+i*(w+.3),L=e.plantel.filter(x=>x.setor===k);barra(n,X,1.7,w);if(!L.length)return c.texto(PC,X,2.2,w,.35,{s:14,c:MUT});lista(L,X,2.15,w,4.75,(x,X,Y,W,a)=>{const s=Math.min(14,a*40),r=m?`${x.j} j, ${x.min}'`:x.g?pl(x.g,'golo','golos'):'',z=m?.95:.65;if(x.num!=null)c.texto(x.num,X,Y,.35,a,{s:Math.min(12,s),v:'m',c:MUT});const d=x.num!=null?.38:0;c.texto(x.nome,X+d,Y,W-d-(r?z:0),a,{s,v:'m',uma:1});if(r)c.texto(r,X+W-z,Y,z,a,{s:Math.min(12,s),v:'m',a:'r',c:MUT,uma:1})},.4)});
@@ -80,8 +83,7 @@ function diapositivos(c,{G,D,t,camisas,emb}){
  c.texto('Dados atualizados a '+dl(G.atualizado),LX,6.75,7.8,.3,{s:12,c:'#9fb4b6'});
 
  /* 2. Equipamentos */
- {pag('Equipamentos','Marca: '+(e.marca||PC));const q=e.equipamentos.slice(0,4),w=LW/4;q.forEach((k,i)=>{const x=LX+i*w;c.img(camisas[i],x,1.75,2.25,3.26);c.texto(k.tipo,x,5.12,w-.25,.32,{b:1,s:15,uma:1});c.texto(k.desc,x,5.45,w-.25,.85,{s:13})});
- c.texto((e.equip_nota||'')+' Ilustrações só das cores; a tracejado, o que falta confirmar.',LX,6.42,LW,.66,{s:12,c:MUT})}
+ equip();
 
  /* 3. Equipa técnica */
  if(e.tecnica.length){pag('Equipa técnica de '+e.treinador);const w=(LW-.6)/3,n=Math.ceil(e.tecnica.length/3),h=Math.min(1.5,(5.3-.25*(n-1))/n);e.tecnica.forEach((x,i)=>{const X=LX+(i%3)*(w+.3),Y=1.85+Math.floor(i/3)*(h+.25);c.caixa(X,Y,w,h,ALT);c.texto(x.nome,X+.25,Y+.15,w-.5,h/2-.1,{b:1,s:20,v:'b',uma:1});c.texto(x.funcao,X+.25,Y+h/2+.08,w-.5,h/2-.15,{s:14,c:MUT})})}

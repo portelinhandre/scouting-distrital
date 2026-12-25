@@ -2,6 +2,7 @@
 import json,os,sys
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/nacional.json'),encoding='utf-8'))
 JG=json.load(open(os.path.join(R,'base/jogadores.json'),encoding='utf-8'))   # plantéis e marcadores: ver jogadores.py
+QP=json.load(open(os.path.join(R,'base/equipamentos_nac.json'),encoding='utf-8'))   # equipamentos por sigla
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];avisos=[];out=[];K=lambda t:'NAC-'+t
 pl=lambda n,a,b:f"{n} {a if n==1 else b}"
 F3=dict(nome='Liga 3',curto='Liga 3',apuram=4,linhas=[4],zona='Do 1.º ao 4.º: fase de subida à II Liga, que começa com zero pontos. Do 5.º ao 10.º: fase de permanência.')
@@ -95,7 +96,7 @@ for S in B['series']:
         em=os.path.exists(os.path.join(R,'emblemas',K(t)+'.png'))
         if not em: er(f'falta o emblema de {t}')
         EQ[K(t)]=dict(sig=t,emblema=em,**{k:info[t][k] for k in('nome','curto','cor','cor2')},pos=i,reg=x,agora=None,casa=C,fora=O,zeros=z,branco=br,ratq=AT[t],rdef=DF[t],top4=top,u5=U,distancia=' '.join(d),forma=[q['r'] for q in u],fortes=P[:6],vigiar=W[:6],nota=' '.join(nota),
-          res=[lim(q) for q in f],conhecidos=len(f),plantel=[dict(zip(CA,z)) for z in sorted(pq.get('j',[]),key=lambda z:-(z[4] or 0))],plantel_fonte=pq.get('fonte',''),parcial=bool(pq.get('parcial')),marcadores=mk,sem_autor=x['gm']-sg,proximos=[dict(lim(q),hora=q['hora']) for q in px[:3]],tecnica=[dict(nome=a,funcao=b) for a,b in B['tecnica'].get(t,[])])
+          res=[lim(q) for q in f],conhecidos=len(f),plantel=[dict(zip(CA,z)) for z in sorted(pq.get('j',[]),key=lambda z:-(z[4] or 0))],plantel_fonte=pq.get('fonte',''),parcial=bool(pq.get('parcial')),marcadores=mk,sem_autor=x['gm']-sg,proximos=[dict(lim(q),hora=q['hora']) for q in px[:3]],tecnica=[dict(nome=a,funcao=b) for a,b in B['tecnica'].get(t,[])],**(QP.get(t) or dict(equipamentos=[],marca='',equip_nota='')))
     jog=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos'],hora=q['hora']) for (a,b),q in J.items()]
     rec=sorted((q for q in jog if q['j']==N and q['golos']),key=lambda q:q['data']);nx=[q for q in jog if q['j']==N+1];px=sorted((q for q in nx if not q['golos'] and q['data']),key=lambda q:(q['data'],q['hora'] or ''))
     C_=lambda k:EQ[k]['curto'];av=[]

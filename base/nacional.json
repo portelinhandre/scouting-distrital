@@ -215,8 +215,24 @@
   ],
   "LIM": [
    [
-    "Rui Antunes",
+    "Rui Carvalhal",
     "Treinador"
+   ],
+   [
+    "Nuno Mota",
+    "Treinador-adjunto"
+   ],
+   [
+    "João Sousa",
+    "Treinador-adjunto"
+   ],
+   [
+    "Filipe Martins",
+    "Treinador-adjunto"
+   ],
+   [
+    "Pedro Salgueiro",
+    "Treinador de guarda-redes"
    ]
   ],
   "BRG": [
@@ -269,6 +285,10 @@
    [
     "Fernando Rego",
     "Treinador"
+   ],
+   [
+    "Beto",
+    "Treinador-adjunto"
    ]
   ],
   "MON": [
@@ -641,6 +661,30 @@
    [
     "Paulo Salgado",
     "Treinador de guarda-redes"
+   ]
+  ],
+  "JUV": [
+   [
+    "Pedro Caneco",
+    "Treinador"
+   ]
+  ],
+  "REA": [
+   [
+    "Daniel Serrador",
+    "Treinador"
+   ]
+  ],
+  "LAG": [
+   [
+    "Roberto Alberto",
+    "Treinador"
+   ]
+  ],
+  "DEZ": [
+   [
+    "Bruno Álvares",
+    "Treinador"
    ]
   ]
  },
