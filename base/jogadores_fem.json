@@ -3645,6 +3645,2212 @@ null,
 "golos_omitidos": 0,
 "parcial": true,
 "fonte": "pesquisa nas páginas do zerozero, 2026/27"
+},
+"ACA": {
+"j": [
+[
+"Ruana Macedo",
+1,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Lara Dias",
+77,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Valentina Bártolo",
+2,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Maria Teixeira",
+3,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Raquel Varajão",
+4,
+"DEF",
+null,
+null,
+3,
+0,
+0
+],
+[
+"Luana Barata",
+8,
+"MED",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Mariana Jesus",
+10,
+"MED",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Beatriz Oliveira",
+14,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Malva",
+20,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Laura Pereira",
+27,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Raquel Tomás",
+90,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Daniela Cruz",
+5,
+"AVA",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Sónia Costa",
+7,
+"AVA",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Bárbara Campos",
+16,
+"AVA",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Filipa Fernandes",
+18,
+"AVA",
+null,
+null,
+5,
+0,
+0
+]
+],
+"omitidos": 7,
+"golos_omitidos": 1,
+"parcial": false,
+"fonte": "fichas de jogo da época 2026/27"
+},
+"AMO": {
+"j": [
+[
+"Beatriz Painço",
+1,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Sara Pinto",
+3,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Carolina Chrystello",
+4,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Catarina Mota",
+5,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Carolina Ribeiro",
+29,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Rita Simão",
+30,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Silva",
+38,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Rita Proença",
+6,
+"MED",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Margarida Cruz",
+8,
+"MED",
+null,
+null,
+4,
+0,
+0
+],
+[
+"Leonor Romero",
+13,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Olivia Tehrani",
+14,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Alexandra Crudu",
+7,
+"AVA",
+null,
+null,
+3,
+0,
+0
+],
+[
+"Daniela Azevedo",
+9,
+"AVA",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Maria Pinto",
+10,
+"AVA",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Débora Santos",
+11,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Rocha",
+18,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Carolina Chainho",
+20,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 8,
+"golos_omitidos": 0,
+"parcial": false,
+"fonte": "fichas de jogo da época 2026/27"
+},
+"FEI": {
+"j": [
+[
+"Palmira Marques",
+12,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Tânia Pires",
+99,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Lara Santos",
+3,
+"DEF",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Mara Barbosa",
+7,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Débora Costa",
+8,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Patrícia Sá",
+17,
+"DEF",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Inês Azevedo",
+20,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Azevedo",
+10,
+"MED",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Rayssa Garcia",
+14,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Leandra Gregório",
+18,
+"MED",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Juliana Rodrigues",
+19,
+"MED",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Érica Sousa",
+4,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Marta Oliveira",
+16,
+"AVA",
+null,
+null,
+1,
+0,
+0
+]
+],
+"omitidos": 8,
+"golos_omitidos": 1,
+"parcial": false,
+"fonte": "fichas de jogo da época 2026/27"
+},
+"EST": {
+"j": [
+[
+"Margarida Costa",
+1,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Diana Silva",
+12,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Madalena Ventura",
+3,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Lara Tomás",
+4,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Matilde Varanda",
+15,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Cristiana Olivença",
+2,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Correia",
+5,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Carolina Teixeira",
+7,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Fatema Urfani",
+8,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Filipa Rodrigues",
+11,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Geiza Gomes",
+14,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Luana Borges",
+16,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Bárbara Santos",
+18,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Catarina Soares",
+19,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Maria Ferreira",
+20,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Exposto",
+6,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Sofia Correia",
+9,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Maria Brás",
+10,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Fereshta Qasemi",
+13,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Mariana Basílio",
+17,
+"AVA",
+null,
+null,
+1,
+0,
+0
+]
+],
+"omitidos": 2,
+"golos_omitidos": 0,
+"parcial": false,
+"fonte": "fichas de jogo da época 2026/27"
+},
+"FER": {
+"j": [
+[
+"Solange Lança",
+12,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Beatriz Faleiro",
+4,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Beatriz Guerreiro",
+5,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Edna Travessa",
+8,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Iara Pica",
+15,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Carolina Gomes",
+18,
+"DEF",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Jéssica Pimenta",
+25,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Maria Alves",
+6,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Constança Fernandes",
+10,
+"MED",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Ana Santos",
+14,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Catarina Carmo",
+16,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Cristiana Rosa",
+20,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Raposo",
+21,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Isabella Rozier",
+22,
+"MED",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Filipa Neto",
+23,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Coelho",
+3,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Joana Rocha",
+7,
+"AVA",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Patrícia Teixeira",
+9,
+"AVA",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Maria Ortega",
+19,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 7,
+"golos_omitidos": 0,
+"parcial": false,
+"fonte": "site do FC Ferreiras, 2026/27"
+},
+"FCPB": {
+"j": [
+[
+"Tatiana Beleza",
+1,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Margarida Ferreira",
+12,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Joana Ferreira",
+3,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Marta Rodrigues",
+4,
+"DEF",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Lara Filipe",
+5,
+"DEF",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Ana Martins",
+13,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Bruna Gomes",
+13,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Rita Martins",
+14,
+"DEF",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Rita Monteiro",
+14,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Mariana Frazão",
+6,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Renata Correia",
+8,
+"MED",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Mariana Castanheira",
+10,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Lara Ribeiro",
+15,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Joana Senra",
+16,
+"MED",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Catarina Pinto",
+7,
+"AVA",
+null,
+null,
+3,
+0,
+0
+],
+[
+"Lina Jamaï",
+9,
+"AVA",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Mafalda Pereira",
+17,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Matilde Ferreira",
+18,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Íris Van Dalfsen",
+18,
+"AVA",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Margarida Teixeira",
+19,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Beatriz Ribeiro",
+20,
+"AVA",
+null,
+null,
+2,
+0,
+0
+]
+],
+"omitidos": 5,
+"golos_omitidos": 2,
+"parcial": false,
+"fonte": "fichas de jogo da época 2026/27"
+},
+"ROM": {
+"j": [
+[
+"Patrícia Zeferino",
+16,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Fátima Rocha",
+4,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Anabela Moreira",
+5,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Moura",
+17,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Fernanda Alves",
+28,
+"DEF",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Joana Aguiar",
+10,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Isabel Silva",
+11,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Sara Correia",
+22,
+"MED",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Maria Neto",
+7,
+"AVA",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Ana Rita Ribeiro",
+52,
+"AVA",
+null,
+null,
+4,
+0,
+0
+]
+],
+"omitidos": 12,
+"golos_omitidos": 6,
+"parcial": false,
+"fonte": "fichas de jogo da época 2026/27"
+},
+"TIR": {
+"j": [
+[
+"Beatriz Pinto",
+17,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Sofia Barroso",
+58,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Joana Lopez",
+2,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Bárbara Teixeira",
+5,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Diana Almeida",
+6,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Rita Freitas",
+12,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Laura Campos",
+13,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Cristiana Azevedo",
+15,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Rita Afonso",
+22,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Matilde Faria",
+23,
+"DEF",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Beatriz Ferreira",
+90,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Celina Cruz",
+3,
+"MED",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Tânia Costa",
+19,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Maria Cibrão",
+20,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Brandão",
+10,
+"AVA",
+null,
+null,
+4,
+0,
+0
+],
+[
+"Daniela Mendes",
+11,
+"AVA",
+null,
+null,
+3,
+0,
+0
+],
+[
+"Eduarda Torres",
+21,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Beatriz Costa",
+25,
+"AVA",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Margarida Araújo",
+87,
+"AVA",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Érica Almeida",
+91,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 5,
+"golos_omitidos": 11,
+"parcial": false,
+"fonte": "fichas de jogo da época 2026/27"
+},
+"ALN": {
+"j": [
+[
+"Ana Maia",
+1,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Silva",
+99,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Mara Ferreira",
+2,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Rita Ramalhão",
+4,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Diana Fumega",
+5,
+"DEF",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Matilde Borges",
+6,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Botelho",
+10,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Marta Ribeiro",
+13,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Daniela Leitão",
+16,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Reis",
+19,
+"DEF",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Inês Sousa",
+21,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Almeida",
+24,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Carolina Almeida",
+3,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Juliana Vieira",
+8,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Soares",
+15,
+"MED",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Érica Valentim",
+17,
+"MED",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Filipa Ramos",
+23,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Patrícia Soares",
+9,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Catarina Monteiro",
+11,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Glenda Falcão",
+14,
+"AVA",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Sara Ferreira",
+28,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Duda Coelho",
+36,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Catarina Pereira",
+74,
+"AVA",
+null,
+null,
+1,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": false,
+"fonte": "fichas de jogo da época 2026/27"
+},
+"GUI": {
+"j": [
+[
+"Ana Amado",
+1,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Diana Condeço",
+3,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Mafalda Pereira",
+5,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Daniella Way",
+7,
+"DEF",
+null,
+null,
+5,
+0,
+0
+],
+[
+"Patrícia Pires",
+23,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Joana Lucas",
+88,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Adama Mané",
+14,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Tchaloda Man",
+19,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 12,
+"golos_omitidos": 1,
+"parcial": false,
+"fonte": "fichas de jogo da época 2026/27"
+},
+"LXS": {
+"j": [
+[
+"Sara Oliveira",
+1,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Sara Sousa",
+31,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Luana Vieira",
+3,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Ribeiro",
+4,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Rita Leite",
+14,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Morgan Davy",
+16,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Sara Silva",
+22,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Beatriz Duarte",
+23,
+"DEF",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Beatriz Pinto",
+24,
+"DEF",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Joana Gomes",
+6,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Flora Faria",
+9,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Beatriz Proença",
+15,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Maria Santos",
+18,
+"MED",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Ana Pais",
+19,
+"MED",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Joana Moreira",
+21,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Marisa Mendes",
+7,
+"AVA",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Vera Pinto",
+10,
+"AVA",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Michelle Gonçalves",
+11,
+"AVA",
+null,
+null,
+5,
+0,
+0
+],
+[
+"Rute Silva",
+13,
+"AVA",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Carolina Brito",
+17,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Margarida Almeida",
+20,
+"AVA",
+null,
+null,
+6,
+0,
+0
+],
+[
+"Marine Julian",
+26,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Madalena Brion",
+27,
+"AVA",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Fabiana Pereira",
+29,
+"AVA",
+null,
+null,
+1,
+0,
+0
+]
+],
+"omitidos": 3,
+"golos_omitidos": 0,
+"parcial": false,
+"fonte": "fichas de jogo da época 2026/27"
+},
+"LEI": {
+"j": [
+[
+"Beatriz Lisboa",
+12,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ariana Figueiredo",
+29,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Alexia da Silva",
+2,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Filipa Maísa",
+3,
+"DEF",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Beatriz Lopes",
+10,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Paulinha Ferreira",
+16,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Diva Meira",
+18,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Cláudia Mendinhas",
+21,
+"DEF",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Nicole Filipe",
+27,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Eleia Vieira",
+30,
+"DEF",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Lara Rafaela",
+6,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Carolina Ferreira",
+7,
+"MED",
+null,
+null,
+5,
+0,
+0
+],
+[
+"Renata Catarino",
+8,
+"MED",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Daniela Pereira",
+11,
+"MED",
+null,
+null,
+2,
+0,
+0
+],
+[
+"Madalina Tatar",
+26,
+"MED",
+null,
+null,
+3,
+0,
+0
+],
+[
+"Carol Lage",
+28,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Matilde Botas",
+5,
+"AVA",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Raiza Cante",
+9,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Cristiana Duarte",
+14,
+"AVA",
+null,
+null,
+3,
+0,
+0
+],
+[
+"Laura Rosa",
+20,
+"AVA",
+null,
+null,
+1,
+0,
+0
+],
+[
+"Daniela Damázio",
+22,
+"AVA",
+null,
+null,
+1,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": false,
+"fonte": "site da UD Leiria e fichas de jogo da época 2026/27"
 }
 },
 "marcadores": {
@@ -3955,6 +6161,318 @@ null,
 "GIL": [],
 "BRAB": [],
 "RTI": [],
-"JUV": []
+"JUV": [],
+"ACA": [
+[
+"Filipa Fernandes",
+5
+],
+[
+"Raquel Varajão",
+3
+],
+[
+"Mariana Jesus",
+2
+],
+[
+"Daniela Cruz",
+2
+],
+[
+"Sónia Costa",
+2
+],
+[
+"Luana Barata",
+1
+],
+[
+"Bárbara Campos",
+1
+]
+],
+"AMO": [
+[
+"Margarida Cruz",
+4
+],
+[
+"Alexandra Crudu",
+3
+],
+[
+"Rita Proença",
+2
+],
+[
+"Daniela Azevedo",
+1
+],
+[
+"Maria Pinto",
+1
+]
+],
+"FEI": [
+[
+"Patrícia Sá",
+2
+],
+[
+"Lara Santos",
+1
+],
+[
+"Inês Azevedo",
+1
+],
+[
+"Leandra Gregório",
+1
+],
+[
+"Juliana Rodrigues",
+1
+],
+[
+"Marta Oliveira",
+1
+]
+],
+"EST": [
+[
+"Mariana Basílio",
+1
+]
+],
+"FER": [
+[
+"Constança Fernandes",
+2
+],
+[
+"Carolina Gomes",
+1
+],
+[
+"Isabella Rozier",
+1
+],
+[
+"Joana Rocha",
+1
+],
+[
+"Patrícia Teixeira",
+1
+]
+],
+"FCPB": [
+[
+"Catarina Pinto",
+3
+],
+[
+"Marta Rodrigues",
+2
+],
+[
+"Renata Correia",
+2
+],
+[
+"Joana Senra",
+2
+],
+[
+"Íris Van Dalfsen",
+2
+],
+[
+"Beatriz Ribeiro",
+2
+],
+[
+"Lara Filipe",
+1
+],
+[
+"Rita Martins",
+1
+],
+[
+"Lina Jamaï",
+1
+]
+],
+"ROM": [
+[
+"Ana Rita Ribeiro",
+4
+],
+[
+"Fernanda Alves",
+2
+],
+[
+"Maria Neto",
+2
+],
+[
+"Sara Correia",
+1
+]
+],
+"TIR": [
+[
+"Ana Brandão",
+4
+],
+[
+"Daniela Mendes",
+3
+],
+[
+"Celina Cruz",
+2
+],
+[
+"Matilde Faria",
+1
+],
+[
+"Beatriz Costa",
+1
+],
+[
+"Margarida Araújo",
+1
+]
+],
+"ALN": [
+[
+"Érica Valentim",
+2
+],
+[
+"Diana Fumega",
+1
+],
+[
+"Inês Reis",
+1
+],
+[
+"Inês Soares",
+1
+],
+[
+"Glenda Falcão",
+1
+],
+[
+"Catarina Pereira",
+1
+]
+],
+"GUI": [
+[
+"Daniella Way",
+5
+]
+],
+"LXS": [
+[
+"Margarida Almeida",
+6
+],
+[
+"Michelle Gonçalves",
+5
+],
+[
+"Maria Santos",
+2
+],
+[
+"Marisa Mendes",
+2
+],
+[
+"Rute Silva",
+2
+],
+[
+"Beatriz Duarte",
+1
+],
+[
+"Beatriz Pinto",
+1
+],
+[
+"Ana Pais",
+1
+],
+[
+"Vera Pinto",
+1
+],
+[
+"Madalena Brion",
+1
+],
+[
+"Fabiana Pereira",
+1
+]
+],
+"LEI": [
+[
+"Carolina Ferreira",
+5
+],
+[
+"Madalina Tatar",
+3
+],
+[
+"Cristiana Duarte",
+3
+],
+[
+"Filipa Maísa",
+2
+],
+[
+"Eleia Vieira",
+2
+],
+[
+"Daniela Pereira",
+2
+],
+[
+"Cláudia Mendinhas",
+1
+],
+[
+"Renata Catarino",
+1
+],
+[
+"Matilde Botas",
+1
+],
+[
+"Laura Rosa",
+1
+],
+[
+"Daniela Damázio",
+1
+]
+]
 }
 }

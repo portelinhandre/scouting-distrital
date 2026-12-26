@@ -188,18 +188,137 @@
     "Sandra Fernandes",
     "Treinadora"
    ]
+  ],
+  "TIR": [
+   [
+    "Renato Lobo",
+    "Treinador"
+   ]
+  ],
+  "FCPB": [
+   [
+    "José Moreira",
+    "Treinador"
+   ]
+  ],
+  "ROM": [
+   [
+    "Nuno Pereira",
+    "Treinador"
+   ]
+  ],
+  "LXS": [
+   [
+    "Rui Filipe Magalhães",
+    "Treinador"
+   ]
+  ],
+  "ALN": [
+   [
+    "Flávio Silva",
+    "Treinador"
+   ]
+  ],
+  "FEI": [
+   [
+    "Paulo Valente",
+    "Treinador"
+   ],
+   [
+    "Diogo Ferreira",
+    "Treinador-adjunto"
+   ],
+   [
+    "João Soares",
+    "Treinador-adjunto"
+   ]
+  ],
+  "LEI": [
+   [
+    "Beatriz Cavaco",
+    "Treinadora"
+   ],
+   [
+    "Daniela Pereira",
+    "Treinadora-adjunta"
+   ],
+   [
+    "Rodrigo Sousa",
+    "Preparador físico"
+   ],
+   [
+    "Afonso Aguiar",
+    "Analista"
+   ],
+   [
+    "Érica Mendes",
+    "Fisioterapeuta"
+   ]
+  ],
+  "ACA": [
+   [
+    "Alexandre Machado",
+    "Treinador"
+   ]
+  ],
+  "GUI": [
+   [
+    "António Seromenho",
+    "Treinador"
+   ]
+  ],
+  "FER": [
+   [
+    "Diogo Rosado",
+    "Treinador"
+   ],
+   [
+    "Ana Pita",
+    "Treinadora-adjunta"
+   ],
+   [
+    "Pedro Cabrita",
+    "Treinador de guarda-redes"
+   ],
+   [
+    "Rubén Lourenço",
+    "Preparador físico"
+   ],
+   [
+    "Ana Fernandes",
+    "Fisioterapeuta"
+   ],
+   [
+    "Vera Silva",
+    "Team manager"
+   ],
+   [
+    "Paulo Martins",
+    "Treinador estagiário"
+   ]
+  ],
+  "AMO": [
+   [
+    "Fábio Rodrigues",
+    "Treinador"
+   ]
+  ],
+  "EST": [
+   [
+    "Daniel Costa",
+    "Treinador"
+   ]
   ]
  },
  "notas": {
   "MAR": "Sporting e Marítimo trocaram a ordem das duas voltas: o jogo da 11.ª jornada, em casa do Sporting, já se disputou em setembro.",
   "SCP": "Sporting e Marítimo trocaram a ordem das duas voltas: o jogo da 11.ª jornada, em casa do Sporting, já se disputou em setembro.",
-  "REAL": "O jogo da 6.ª jornada com o Sporting B foi interrompido a 21 de novembro e concluído a 8 de dezembro. Resultado deduzido dos pontos e golos das tabelas, por confirmar em ficha: Real 7–0 EFF Setúbal (3.ª jornada).",
-  "SCPB": "O jogo da 6.ª jornada com o Real foi interrompido a 21 de novembro e concluído a 8 de dezembro. Resultado deduzido dos pontos e golos das tabelas, por confirmar em ficha: Sporting B 4–1 Fut. Benfica (3.ª jornada).",
-  "FUT": "Resultado deduzido dos pontos e golos das tabelas, por confirmar em ficha: Sporting B 4–1 Fut. Benfica (3.ª jornada) e Fut. Benfica 0–0 Benfica B (6.ª).",
-  "SLBB": "Resultado deduzido dos pontos e golos das tabelas, por confirmar em ficha: Fut. Benfica 0–0 Benfica B (6.ª jornada).",
-  "SET": "Resultado deduzido dos pontos e golos das tabelas, por confirmar em ficha: Real 7–0 EFF Setúbal (3.ª jornada). O clube entrou na prova pela desistência do Damaiense.",
+  "REAL": "O jogo da 6.ª jornada com o Sporting B foi interrompido a 21 de novembro e concluído a 8 de dezembro.",
+  "SCPB": "O jogo da 6.ª jornada com o Real foi interrompido a 21 de novembro e concluído a 8 de dezembro.",
+  "SET": "O clube entrou na prova pela desistência do Damaiense.",
   "FAM": "O jogo da 5.ª jornada com a JuveForce está com 8–0, como no site do clube e nas tabelas; um jornal local noticiou 3–0.",
-  "JUV": "O jogo da 5.ª jornada em Famalicão está com 8–0, como no site do Famalicão e nas tabelas; um jornal local noticiou 3–0."
+  "JUV": "O jogo da 5.ª jornada em Famalicão está com 8–0, como no site do Famalicão e nas tabelas; um jornal local noticiou 3–0.",
+  "FCPB": "O jogo da 4.ª jornada com o Feirense jogou-se no campo do FC Porto B; o da 9.ª está marcado para o campo do Feirense."
  },
  "series": [
   {
@@ -1515,6 +1634,776 @@
      "data": "2027-01-09",
      "casa": "FUT",
      "fora": "SCPB",
+     "hora": "15h00"
+    }
+   ]
+  },
+  {
+   "id": "fiii-n",
+   "nivel": "III Divisão",
+   "nome": "III Divisão feminina, Série Norte",
+   "curto": "III Divisão, Norte",
+   "fase": true,
+   "aviso": "Marcadoras: lista parcial, sem as jogadoras que têm a idade por confirmar.",
+   "ordem": [
+    "TIR",
+    "FCPB",
+    "ROM",
+    "LXS",
+    "ALN",
+    "FEI"
+   ],
+   "oficial": {
+    "TIR": 17,
+    "FCPB": 15,
+    "ROM": 14,
+    "LXS": 14,
+    "ALN": 7,
+    "FEI": 0
+   },
+   "golos": {
+    "TIR": [
+     23,
+     7
+    ],
+    "FCPB": [
+     18,
+     9
+    ],
+    "ROM": [
+     16,
+     6
+    ],
+    "LXS": [
+     23,
+     16
+    ],
+    "ALN": [
+     8,
+     15
+    ],
+    "FEI": [
+     8,
+     43
+    ]
+   },
+   "datas": [
+    "2026-09-26",
+    "2026-10-10",
+    "2026-10-17",
+    "2026-10-31",
+    "2026-11-07",
+    "2026-11-22",
+    "2026-12-05",
+    "2026-12-19",
+    "2027-01-10",
+    "2027-01-16"
+   ],
+   "linhas": [
+    3
+   ],
+   "apuram": 3,
+   "topo": "zona da fase de subida",
+   "artigo": "na",
+   "zona": "Do 1.º ao 3.º: fase de subida. Do 4.º ao 6.º: fase de manutenção e descida. O vencedor da fase de subida sobe à II Divisão; o 2.º e o 3.º jogam um play-off com equipas da II.",
+   "equipas": [
+    {
+     "t": "TIR",
+     "nome": "FC Tirsense",
+     "curto": "Tirsense",
+     "cor": "#151515",
+     "cor2": "#d9b26a"
+    },
+    {
+     "t": "FCPB",
+     "nome": "FC Porto B",
+     "curto": "FC Porto B",
+     "cor": "#12306e",
+     "cor2": "#7db4ea"
+    },
+    {
+     "t": "ROM",
+     "nome": "FC Romariz",
+     "curto": "Romariz",
+     "cor": "#2c3370",
+     "cor2": "#f2d32a"
+    },
+    {
+     "t": "LXS",
+     "nome": "Leixões SC",
+     "curto": "Leixões",
+     "cor": "#a81a20",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "ALN",
+     "nome": "GD Aldeia Nova",
+     "curto": "Aldeia Nova",
+     "cor": "#54407a",
+     "cor2": "#fbe80c"
+    },
+    {
+     "t": "FEI",
+     "nome": "CD Feirense",
+     "curto": "Feirense",
+     "cor": "#1c2f6e",
+     "cor2": "#f2c230"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "ROM",
+     "fora": "FCPB",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "TIR",
+     "fora": "LXS",
+     "golos": [
+      3,
+      1
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "FEI",
+     "fora": "ALN",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "FCPB",
+     "fora": "TIR",
+     "golos": [
+      2,
+      2
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-11",
+     "casa": "LXS",
+     "fora": "FEI",
+     "golos": [
+      5,
+      1
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "ALN",
+     "fora": "ROM",
+     "golos": [
+      0,
+      2
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-17",
+     "casa": "LXS",
+     "fora": "FCPB",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-17",
+     "casa": "FEI",
+     "fora": "ROM",
+     "golos": [
+      2,
+      4
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-17",
+     "casa": "TIR",
+     "fora": "ALN",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-31",
+     "casa": "FCPB",
+     "fora": "FEI",
+     "golos": [
+      6,
+      2
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-31",
+     "casa": "ALN",
+     "fora": "LXS",
+     "golos": [
+      3,
+      6
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-31",
+     "casa": "ROM",
+     "fora": "TIR",
+     "golos": [
+      0,
+      0
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-07",
+     "casa": "FCPB",
+     "fora": "ALN",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-07",
+     "casa": "LXS",
+     "fora": "ROM",
+     "golos": [
+      0,
+      0
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-07",
+     "casa": "TIR",
+     "fora": "FEI",
+     "golos": [
+      11,
+      1
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "FCPB",
+     "fora": "ROM",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "ALN",
+     "fora": "FEI",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "LXS",
+     "fora": "TIR",
+     "golos": [
+      3,
+      2
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-05",
+     "casa": "TIR",
+     "fora": "FCPB",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-05",
+     "casa": "FEI",
+     "fora": "LXS",
+     "golos": [
+      1,
+      6
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-05",
+     "casa": "ROM",
+     "fora": "ALN",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-12-19",
+     "casa": "FCPB",
+     "fora": "LXS",
+     "golos": [
+      5,
+      1
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-12-19",
+     "casa": "ALN",
+     "fora": "TIR",
+     "golos": [
+      0,
+      2
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-12-19",
+     "casa": "ROM",
+     "fora": "FEI",
+     "golos": [
+      7,
+      1
+     ]
+    }
+   ],
+   "marcados": [
+    {
+     "j": 9,
+     "data": "2027-01-10",
+     "casa": "FEI",
+     "fora": "FCPB",
+     "hora": "17h00"
+    },
+    {
+     "j": 10,
+     "data": "2027-01-16",
+     "casa": "ALN",
+     "fora": "FCPB",
+     "hora": "15h00"
+    }
+   ]
+  },
+  {
+   "id": "fiii-s",
+   "nivel": "III Divisão",
+   "nome": "III Divisão feminina, Série Sul",
+   "curto": "III Divisão, Sul",
+   "fase": true,
+   "aviso": "Marcadoras: lista parcial, sem as jogadoras que têm a idade por confirmar.",
+   "ordem": [
+    "LEI",
+    "ACA",
+    "GUI",
+    "FER",
+    "AMO",
+    "EST"
+   ],
+   "oficial": {
+    "LEI": 24,
+    "ACA": 13,
+    "GUI": 12,
+    "FER": 12,
+    "AMO": 10,
+    "EST": 0
+   },
+   "golos": {
+    "LEI": [
+     36,
+     6
+    ],
+    "ACA": [
+     19,
+     12
+    ],
+    "GUI": [
+     18,
+     6
+    ],
+    "FER": [
+     17,
+     21
+    ],
+    "AMO": [
+     12,
+     14
+    ],
+    "EST": [
+     4,
+     47
+    ]
+   },
+   "datas": [
+    "2026-09-26",
+    "2026-10-10",
+    "2026-10-17",
+    "2026-10-31",
+    "2026-11-07",
+    "2026-11-22",
+    "2026-12-05",
+    "2026-12-19",
+    "2027-01-10",
+    "2027-01-16"
+   ],
+   "linhas": [
+    3
+   ],
+   "apuram": 3,
+   "topo": "zona da fase de subida",
+   "artigo": "na",
+   "zona": "Do 1.º ao 3.º: fase de subida. Do 4.º ao 6.º: fase de manutenção e descida. O vencedor da fase de subida sobe à II Divisão; o 2.º e o 3.º jogam um play-off com equipas da II.",
+   "equipas": [
+    {
+     "t": "LEI",
+     "nome": "UD Leiria",
+     "curto": "UD Leiria",
+     "cor": "#a3121c",
+     "cor2": "#f2c230"
+    },
+    {
+     "t": "ACA",
+     "nome": "Académica OAF",
+     "curto": "Académica",
+     "cor": "#17181a",
+     "cor2": "#d9dcdf"
+    },
+    {
+     "t": "GUI",
+     "nome": "Guia FC",
+     "curto": "Guia",
+     "cor": "#0b6b3a",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "FER",
+     "nome": "FC Ferreiras",
+     "curto": "Ferreiras",
+     "cor": "#17448c",
+     "cor2": "#f0dc1e"
+    },
+    {
+     "t": "AMO",
+     "nome": "Amora FC",
+     "curto": "Amora",
+     "cor": "#1424c8",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "EST",
+     "nome": "GD Estoril Praia",
+     "curto": "Estoril Praia",
+     "cor": "#17548f",
+     "cor2": "#f5c81e"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "AMO",
+     "fora": "ACA",
+     "golos": [
+      2,
+      1
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "LEI",
+     "fora": "FER",
+     "golos": [
+      6,
+      1
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "EST",
+     "fora": "GUI",
+     "golos": [
+      0,
+      7
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "ACA",
+     "fora": "LEI",
+     "golos": [
+      1,
+      4
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "GUI",
+     "fora": "AMO",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "FER",
+     "fora": "EST",
+     "golos": [
+      8,
+      2
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-17",
+     "casa": "AMO",
+     "fora": "LEI",
+     "golos": [
+      0,
+      3
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-17",
+     "casa": "EST",
+     "fora": "ACA",
+     "golos": [
+      1,
+      6
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-17",
+     "casa": "GUI",
+     "fora": "FER",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-31",
+     "casa": "EST",
+     "fora": "LEI",
+     "golos": [
+      0,
+      6
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-31",
+     "casa": "AMO",
+     "fora": "FER",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-31",
+     "casa": "ACA",
+     "fora": "GUI",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-07",
+     "casa": "GUI",
+     "fora": "LEI",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-07",
+     "casa": "FER",
+     "fora": "ACA",
+     "golos": [
+      0,
+      2
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-07",
+     "casa": "EST",
+     "fora": "AMO",
+     "golos": [
+      1,
+      5
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-21",
+     "casa": "FER",
+     "fora": "LEI",
+     "golos": [
+      1,
+      8
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "GUI",
+     "fora": "EST",
+     "golos": [
+      5,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "ACA",
+     "fora": "AMO",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-05",
+     "casa": "LEI",
+     "fora": "ACA",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-05",
+     "casa": "EST",
+     "fora": "FER",
+     "golos": [
+      0,
+      4
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-05",
+     "casa": "AMO",
+     "fora": "GUI",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-12-19",
+     "casa": "LEI",
+     "fora": "AMO",
+     "golos": [
+      3,
+      2
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-12-19",
+     "casa": "ACA",
+     "fora": "EST",
+     "golos": [
+      6,
+      0
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-12-19",
+     "casa": "FER",
+     "fora": "GUI",
+     "golos": [
+      0,
+      2
+     ]
+    }
+   ],
+   "marcados": [
+    {
+     "j": 9,
+     "data": "2027-01-09",
+     "casa": "GUI",
+     "fora": "ACA",
+     "hora": "15h00"
+    },
+    {
+     "j": 9,
+     "data": "2027-01-10",
+     "casa": "FER",
+     "fora": "AMO",
+     "hora": "15h00"
+    },
+    {
+     "j": 9,
+     "data": "2027-01-10",
+     "casa": "LEI",
+     "fora": "EST",
+     "hora": "15h00"
+    },
+    {
+     "j": 10,
+     "data": "2027-01-16",
+     "casa": "ACA",
+     "fora": "FER",
+     "hora": "15h00"
+    },
+    {
+     "j": 10,
+     "data": "2027-01-16",
+     "casa": "LEI",
+     "fora": "GUI",
+     "hora": "15h00"
+    },
+    {
+     "j": 10,
+     "data": "2027-01-16",
+     "casa": "AMO",
+     "fora": "EST",
      "hora": "15h00"
     }
    ]
