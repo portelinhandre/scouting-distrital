@@ -222,3 +222,9 @@ Onde se acharam mais resultados: a API de notícias da Rádio Cova da Beira (`ht
 - **Equipamentos, por esta ordem:** (1) reaproveita os do mesmo clube noutro escalão, com `kit`; o `femjovem.py` já herda sozinho os da equipa sénior feminina; (2) nos clubes do Porto, a ficha `https://afporto.pt/clubes/<clube>/` abre com curl e tem as cores do principal e do secundário (lista em `sp_team-sitemap.xml`). Não indica época nem desenho, e isso fica escrito em `equip_nota`. A mesma sigla ou um nome parecido não chega: confirma que é o mesmo clube.
 
 Sites cujo robots.txt exclui o Claude, a não abrir por nenhum meio: jornaldascaldas.pt, campeaoprovincias.pt e tvguadiana.pt (esta também responde 403). Esta regra prevalece sobre as referências ao Jornal das Caldas mais acima. Antes de usar um site novo, ler o robots.txt. Site aberto útil: futebol.portimonense.pt, com /jogos/ e /equipa/ de cada escalão (Sub-17 e Sub-19).
+
+## Visual da página da equipa
+
+- `index.html`: `topo`, `resumo`, `percurso`, `lista` e `cartoes` desenham a página de todas as provas. Os golos aparecem com a equipa primeiro (`gp`): no distrital o `res` já vem assim; nas outras provas vem casa–fora.
+- `cores.json` (`{sigla: [cor, cor2]}`) dá as cores às equipas jovens. É escrito por `python3 ferramentas/cores.py`, a correr só quando entra uma equipa nova.
+- A tarefa semanal segue `ferramentas/SEGUNDA-FEIRA.md`, com este repositório como fonte e destino.
