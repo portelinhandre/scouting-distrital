@@ -1354,6 +1354,16 @@
      "casa": "SEI",
      "fora": "BRA",
      "golos": null
+    },
+    {
+     "j": 1,
+     "data": null,
+     "casa": "AMO",
+     "fora": "SEI",
+     "golos": [
+      2,
+      0
+     ]
     }
    ],
    "tabela": {
@@ -1486,6 +1496,22 @@
    },
    "jogos": [
     {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "GIL",
+     "fora": "AGN",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "OL2",
+     "fora": "RON",
+     "golos": null,
+     "des": "D"
+    },
+    {
      "j": 2,
      "data": "2026-10-03",
      "casa": "MIR",
@@ -1494,6 +1520,14 @@
       1,
       2
      ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "VSCB",
+     "fora": "BRAB",
+     "golos": null,
+     "des": "D"
     },
     {
      "j": 3,
@@ -1506,6 +1540,38 @@
      ]
     },
     {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "OL2",
+     "fora": "VSCB",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "GIL",
+     "fora": "RON",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "BRAB",
+     "fora": "OL2",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "RON",
+     "fora": "AGN",
+     "golos": null,
+     "des": "D"
+    },
+    {
      "j": 5,
      "data": "2026-10-24",
      "casa": "MIR",
@@ -1514,6 +1580,30 @@
       4,
       0
      ]
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "GIL",
+     "fora": "VSCB",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "BRAB",
+     "fora": "GIL",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "VSCB",
+     "fora": "AGN",
+     "golos": null,
+     "des": "V"
     },
     {
      "j": 7,
@@ -1526,6 +1616,22 @@
      ]
     },
     {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "AGN",
+     "fora": "BRAB",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "GIL",
+     "fora": "OL2",
+     "golos": null,
+     "des": "V"
+    },
+    {
      "j": 8,
      "data": "2026-11-14",
      "casa": "BRAB",
@@ -1534,6 +1640,22 @@
       4,
       0
      ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "VSCB",
+     "fora": "RON",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "OL2",
+     "fora": "AGN",
+     "golos": null,
+     "des": "D"
     },
     {
      "j": 9,
@@ -1644,7 +1766,7 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "O FC Ferreirense desistiu, por isso cada equipa fez sete jogos. A tabela é a publicada no fim da 1.ª fase; dos jogos só se conhece uma parte.",
+   "aviso": "O FC Ferreirense desistiu, por isso cada equipa fez sete jogos. Conhecem-se 7 dos 28 resultados; de mais 14 sabe-se quem ganhou ou se houve empate, mas falta o marcador. Os 7 jogos da EF Fintas não têm data nem campo conhecidos. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "GIL": "Segue para a Taça Nacional Feminina Sub-19.",
     "MIR": "Segue para a Taça Nacional Feminina Sub-19.",
@@ -1737,14 +1859,66 @@
    },
    "jogos": [
     {
-     "j": 3,
-     "data": "2026-10-13",
-     "casa": "ERM",
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "LXS",
      "fora": "RIO",
-     "golos": [
-      0,
-      4
-     ]
+     "golos": null,
+     "des": "E"
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "PAC",
+     "fora": "NOG",
+     "golos": null
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "FAMB",
+     "fora": "SRO",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "ERM",
+     "fora": "ALF",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "RIO",
+     "fora": "PAC",
+     "golos": null,
+     "des": "E"
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "SRO",
+     "fora": "LXS",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "NOG",
+     "fora": "ERM",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "ALN",
+     "fora": "FAMB",
+     "golos": null
     },
     {
      "j": 3,
@@ -1754,6 +1928,30 @@
      "golos": [
       5,
       0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "PAC",
+     "fora": "SRO",
+     "golos": null
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "ALF",
+     "fora": "NOG",
+     "golos": null
+    },
+    {
+     "j": 3,
+     "data": "2026-10-13",
+     "casa": "ERM",
+     "fora": "RIO",
+     "golos": [
+      0,
+      4
      ]
     },
     {
@@ -1777,6 +1975,21 @@
      ]
     },
     {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "ALN",
+     "fora": "PAC",
+     "golos": null
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "SRO",
+     "fora": "ERM",
+     "golos": null,
+     "des": "D"
+    },
+    {
      "j": 5,
      "data": "2026-10-24",
      "casa": "NOG",
@@ -1787,14 +2000,26 @@
      ]
     },
     {
-     "j": 6,
-     "data": "2026-11-01",
-     "casa": "LXS",
-     "fora": "PAC",
-     "golos": [
-      2,
-      1
-     ]
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "PAC",
+     "fora": "FAMB",
+     "golos": null
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "ERM",
+     "fora": "ALN",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "ALF",
+     "fora": "SRO",
+     "golos": null
     },
     {
      "j": 6,
@@ -1804,6 +2029,31 @@
      "golos": [
       1,
       2
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "SRO",
+     "fora": "NOG",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "ALN",
+     "fora": "ALF",
+     "golos": null
+    },
+    {
+     "j": 6,
+     "data": "2026-11-01",
+     "casa": "LXS",
+     "fora": "PAC",
+     "golos": [
+      2,
+      1
      ]
     },
     {
@@ -1825,6 +2075,20 @@
       0,
       2
      ]
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "NOG",
+     "fora": "ALN",
+     "golos": null
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "ALF",
+     "fora": "FAMB",
+     "golos": null
     },
     {
      "j": 8,
@@ -1855,6 +2119,13 @@
       5,
       1
      ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "FAMB",
+     "fora": "NOG",
+     "golos": null
     },
     {
      "j": 9,
@@ -1995,7 +2266,7 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "A tabela é a publicada no fim da 1.ª fase; dos jogos só se conhece uma parte.",
+   "aviso": "Conhecem-se 16 dos 36 resultados; de mais 9 sabe-se quem ganhou ou se houve empate, mas falta o marcador, e de 11 não se sabe o desfecho. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "PAC": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Ermesinde, fora, a 9 de janeiro.",
     "NOG": "Segue para a Taça Nacional Feminina Sub-19.",
@@ -2093,6 +2364,68 @@
    },
    "jogos": [
     {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "SAM",
+     "fora": "VAL",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "BOA",
+     "fora": "HER",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "ARG",
+     "fora": "TER",
+     "golos": null
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "SAJ",
+     "fora": "OLI",
+     "golos": null
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "HER",
+     "fora": "SAJ",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "ALBB",
+     "fora": "ARG",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "OLI",
+     "fora": "SAM",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "TER",
+     "fora": "BOA",
+     "golos": null,
+     "des": "D"
+    },
+    {
      "j": 3,
      "data": "2026-10-11",
      "casa": "SAM",
@@ -2101,6 +2434,29 @@
       0,
       6
      ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "VAL",
+     "fora": "OLI",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "BOA",
+     "fora": "ALBB",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "SAJ",
+     "fora": "TER",
+     "golos": null
     },
     {
      "j": 4,
@@ -2113,6 +2469,30 @@
      ]
     },
     {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "HER",
+     "fora": "VAL",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "ALBB",
+     "fora": "SAJ",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "ARG",
+     "fora": "BOA",
+     "golos": null,
+     "des": "D"
+    },
+    {
      "j": 5,
      "data": "2026-10-24",
      "casa": "SAM",
@@ -2121,6 +2501,29 @@
       0,
       1
      ]
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "VAL",
+     "fora": "TER",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "OLI",
+     "fora": "HER",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "SAJ",
+     "fora": "ARG",
+     "golos": null
     },
     {
      "j": 6,
@@ -2143,6 +2546,21 @@
      ]
     },
     {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "BOA",
+     "fora": "SAJ",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "TER",
+     "fora": "OLI",
+     "golos": null
+    },
+    {
      "j": 7,
      "data": "2026-11-07",
      "casa": "SAM",
@@ -2151,6 +2569,22 @@
       4,
       0
      ]
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "VAL",
+     "fora": "ARG",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "HER",
+     "fora": "TER",
+     "golos": null,
+     "des": "V"
     },
     {
      "j": 7,
@@ -2171,6 +2605,29 @@
       0,
       6
      ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "BOA",
+     "fora": "VAL",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "ALBB",
+     "fora": "HER",
+     "golos": null,
+     "des": "E"
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "ARG",
+     "fora": "OLI",
+     "golos": null
     },
     {
      "j": 9,
@@ -2311,7 +2768,7 @@
     }
    },
    "zona": "A linha separa as três equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "A tabela é a publicada no fim da 1.ª fase; dos jogos só se conhece uma parte.",
+   "aviso": "Conhecem-se 12 dos 36 resultados; de mais 18 sabe-se quem ganhou ou se houve empate, mas falta o marcador, e de 6 não se sabe o desfecho. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "SAM": "Segue para a Taça Nacional Feminina Sub-19.",
     "BOA": "Segue para a Taça Nacional Feminina Sub-19.",
@@ -2417,12 +2874,126 @@
    },
    "jogos": [
     {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "ACA",
+     "fora": "NAV",
+     "golos": [
+      2,
+      2
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "CAD",
+     "fora": "NEG",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "TON",
+     "fora": "ACV",
+     "golos": [
+      1,
+      0
+     ],
+     "ded": true
+    },
+    {
+     "j": 1,
+     "data": "2026-10-08",
+     "casa": "BEM",
+     "fora": "UNI",
+     "golos": [
+      7,
+      1
+     ],
+     "ded": true
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "NAV",
+     "fora": "CAD",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "ACV",
+     "fora": "ACA",
+     "golos": [
+      3,
+      4
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "JUV",
+     "fora": "TON",
+     "golos": [
+      0,
+      1
+     ],
+     "ded": true
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "NEG",
+     "fora": "BEM",
+     "golos": [
+      0,
+      4
+     ],
+     "ded": true
+    },
+    {
      "j": 3,
      "data": "2026-10-11",
      "casa": "CAD",
      "fora": "ACV",
      "golos": [
       0,
+      1
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "ACA",
+     "fora": "JUV",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "UNI",
+     "fora": "NEG",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "BEM",
+     "fora": "NAV",
+     "golos": [
+      2,
       1
      ]
     },
@@ -2447,6 +3018,27 @@
      ]
     },
     {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "JUV",
+     "fora": "CAD",
+     "golos": [
+      2,
+      1
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "TON",
+     "fora": "ACA",
+     "golos": [
+      2,
+      1
+     ],
+     "ded": true
+    },
+    {
      "j": 5,
      "data": "2026-10-24",
      "casa": "BEM",
@@ -2464,6 +3056,16 @@
      "golos": [
       0,
       4
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "CAD",
+     "fora": "TON",
+     "golos": [
+      0,
+      7
      ]
     },
     {
@@ -2487,6 +3089,37 @@
      ]
     },
     {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "ACA",
+     "fora": "CAD",
+     "golos": [
+      0,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "JUV",
+     "fora": "UNI",
+     "golos": [
+      3,
+      1
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "ACV",
+     "fora": "NEG",
+     "golos": [
+      4,
+      1
+     ],
+     "ded": true
+    },
+    {
      "j": 7,
      "data": "2026-11-07",
      "casa": "BEM",
@@ -2508,7 +3141,18 @@
     },
     {
      "j": 7,
-     "data": null,
+     "data": "2026-11-07",
+     "casa": "NEG",
+     "fora": "JUV",
+     "golos": [
+      0,
+      1
+     ],
+     "ded": true
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
      "casa": "UNI",
      "fora": "TON",
      "golos": [
@@ -2547,6 +3191,16 @@
      ]
     },
     {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "ACA",
+     "fora": "UNI",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
      "j": 9,
      "data": "2026-11-21",
      "casa": "NEG",
@@ -2577,7 +3231,7 @@
      ]
     },
     {
-     "j": null,
+     "j": 9,
      "data": "2026-11-28",
      "casa": "ACV",
      "fora": "JUV",
@@ -2685,7 +3339,7 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "A tabela é a publicada no fim da 1.ª fase; dos jogos só se conhece uma parte.",
+   "aviso": "Conhecem-se os 36 resultados. 7 marcadores saíram das contas da tabela, sem notícia direta.",
    "notas": {
     "ACV": "Segue para a Taça Nacional Feminina Sub-19.",
     "NAV": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Bairro do Valongo, a 31 de janeiro.",
@@ -2801,6 +3455,234 @@
    "kit": {},
    "jogos": [
     {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "CCM",
+     "fora": "BVA",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "VGF",
+     "fora": "VID",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "OUR",
+     "fora": "ALM",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "CDE",
+     "fora": "ILH",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "BVA",
+     "fora": "VGF",
+     "golos": [
+      5,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "VID",
+     "fora": "OUR",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "ADF",
+     "fora": "CDE",
+     "golos": [
+      0,
+      10
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "ILH",
+     "fora": "CCM",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "CCM",
+     "fora": "ADF",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "ALM",
+     "fora": "VID",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "OUR",
+     "fora": "BVA",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "VGF",
+     "fora": "ILH",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "CDE",
+     "fora": "CCM",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "ILH",
+     "fora": "OUR",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "BVA",
+     "fora": "ALM",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "ADF",
+     "fora": "VGF",
+     "golos": null
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "VID",
+     "fora": "BVA",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "OUR",
+     "fora": "ADF",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "VGF",
+     "fora": "CDE",
+     "golos": null
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "ALM",
+     "fora": "ILH",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "CCM",
+     "fora": "VGF",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "ILH",
+     "fora": "VID",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "CDE",
+     "fora": "OUR",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "ADF",
+     "fora": "ALM",
+     "golos": null
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "BVA",
+     "fora": "ILH",
+     "golos": [
+      5,
+      2
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "OUR",
+     "fora": "CCM",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "VID",
+     "fora": "ADF",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "ALM",
+     "fora": "CDE",
+     "golos": null
+    },
+    {
      "j": 8,
      "data": "2026-11-14",
      "casa": "ADF",
@@ -2809,6 +3691,30 @@
       0,
       5
      ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "CCM",
+     "fora": "ALM",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "CDE",
+     "fora": "VID",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "VGF",
+     "fora": "OUR",
+     "golos": null,
+     "des": "D"
     },
     {
      "j": 9,
@@ -2949,7 +3855,7 @@
     }
    },
    "zona": "A linha separa as três equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "A tabela é a publicada no fim da 1.ª fase; dos jogos só se conhece uma parte.",
+   "aviso": "Conhecem-se 9 dos 36 resultados; de mais 23 sabe-se quem ganhou ou se houve empate, mas falta o marcador, e de 4 não se sabe o desfecho. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "BVA": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com a Naval 1893, a 31 de janeiro.",
     "VGF": "Segue para a Taça Nacional Feminina Sub-19.",
@@ -3045,6 +3951,22 @@
      ]
     },
     {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "SIN",
+     "fora": "REAL",
+     "golos": null,
+     "des": "E"
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "NGR",
+     "fora": "LPS",
+     "golos": null,
+     "des": "D"
+    },
+    {
      "j": 2,
      "data": "2026-10-03",
      "casa": "CPI",
@@ -3053,6 +3975,50 @@
       14,
       0
      ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "REAL",
+     "fora": "ALV",
+     "golos": [
+      2,
+      4
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "XAV",
+     "fora": "SIN",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "ALV",
+     "fora": "XAV",
+     "golos": [
+      3,
+      1
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "NGR",
+     "fora": "REAL",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "SMC",
+     "fora": "LPS",
+     "golos": null,
+     "des": "E"
     },
     {
      "j": 4,
@@ -3065,6 +4031,24 @@
      ]
     },
     {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "SIN",
+     "fora": "ALV",
+     "golos": [
+      2,
+      3
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "XAV",
+     "fora": "NGR",
+     "golos": null,
+     "des": "V"
+    },
+    {
      "j": 5,
      "data": "2026-10-24",
      "casa": "LPS",
@@ -3075,6 +4059,22 @@
      ]
     },
     {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "SMC",
+     "fora": "REAL",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "NGR",
+     "fora": "SIN",
+     "golos": null,
+     "des": "D"
+    },
+    {
      "j": 6,
      "data": "2026-10-31",
      "casa": "REAL",
@@ -3083,6 +4083,24 @@
       2,
       0
      ]
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "ALV",
+     "fora": "NGR",
+     "golos": [
+      17,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "XAV",
+     "fora": "SMC",
+     "golos": null,
+     "des": "V"
     },
     {
      "j": 7,
@@ -3105,10 +4123,10 @@
      ]
     },
     {
-     "j": 8,
-     "data": "2026-11-15",
-     "casa": "XAV",
-     "fora": "CPI",
+     "j": 7,
+     "data": "2026-11-28",
+     "casa": "LPS",
+     "fora": "XAV",
      "golos": [
       1,
       4
@@ -3122,6 +4140,27 @@
      "golos": [
       0,
       1
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "ALV",
+     "fora": "SMC",
+     "golos": [
+      15,
+      0
+     ],
+     "ded": true
+    },
+    {
+     "j": 8,
+     "data": "2026-11-15",
+     "casa": "XAV",
+     "fora": "CPI",
+     "golos": [
+      1,
+      4
      ]
     },
     {
@@ -3162,16 +4201,6 @@
      "golos": [
       7,
       0
-     ]
-    },
-    {
-     "j": null,
-     "data": "2026-11-28",
-     "casa": "LPS",
-     "fora": "XAV",
-     "golos": [
-      1,
-      4
      ]
     }
    ],
@@ -3263,7 +4292,7 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "O Calipolense desistiu, por isso cada equipa fez sete jogos. A tabela é a publicada no fim da 1.ª fase; dos jogos só se conhece uma parte.",
+   "aviso": "O Calipolense desistiu, por isso cada equipa fez sete jogos. Conhecem-se 19 dos 28 resultados; de mais 9 sabe-se quem ganhou ou se houve empate, mas falta o marcador. 1 marcador saiu das contas da tabela, sem notícia direta. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "XAV": "Segue para a Taça Nacional Feminina Sub-19.",
     "REAL": "Segue para a Taça Nacional Feminina Sub-19.",
@@ -3357,6 +4386,70 @@
    },
    "jogos": [
     {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "FER",
+     "fora": "BEJ",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "EST",
+     "fora": "ARM",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "ESA",
+     "fora": "SEI",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "MOI",
+     "fora": "GUI",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "AMO",
+     "fora": "FER",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "GUI",
+     "fora": "EST",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "BEJ",
+     "fora": "ESA",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "SEI",
+     "fora": "MOI",
+     "golos": null,
+     "des": "V"
+    },
+    {
      "j": 3,
      "data": "2026-10-11",
      "casa": "ARM",
@@ -3365,6 +4458,30 @@
       3,
       1
      ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "ESA",
+     "fora": "AMO",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "EST",
+     "fora": "SEI",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "MOI",
+     "fora": "BEJ",
+     "golos": null,
+     "des": "D"
     },
     {
      "j": 4,
@@ -3387,6 +4504,22 @@
      ]
     },
     {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "AMO",
+     "fora": "MOI",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "SEI",
+     "fora": "ARM",
+     "golos": null,
+     "des": "V"
+    },
+    {
      "j": 5,
      "data": "2026-10-24",
      "casa": "EST",
@@ -3405,6 +4538,22 @@
       1,
       4
      ]
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "MOI",
+     "fora": "FER",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "ARM",
+     "fora": "BEJ",
+     "golos": null,
+     "des": "D"
     },
     {
      "j": 6,
@@ -3427,14 +4576,20 @@
      ]
     },
     {
-     "j": 7,
-     "data": "2026-11-08",
-     "casa": "GUI",
-     "fora": "AMO",
-     "golos": [
-      0,
-      5
-     ]
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "AMO",
+     "fora": "ARM",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "ESA",
+     "fora": "MOI",
+     "golos": null,
+     "des": "V"
     },
     {
      "j": 7,
@@ -3454,6 +4609,24 @@
      "golos": [
       2,
       2
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "ARM",
+     "fora": "FER",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 7,
+     "data": "2026-11-08",
+     "casa": "GUI",
+     "fora": "AMO",
+     "golos": [
+      0,
+      5
      ]
     },
     {
@@ -3485,6 +4658,14 @@
       0,
       8
      ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "ESA",
+     "fora": "ARM",
+     "golos": null,
+     "des": "D"
     },
     {
      "j": 9,
@@ -3625,7 +4806,7 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "A tabela é a publicada no fim da 1.ª fase; dos jogos só se conhece uma parte.",
+   "aviso": "Conhecem-se 17 dos 36 resultados; de mais 19 sabe-se quem ganhou ou se houve empate, mas falta o marcador. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "EST": "Segue para a Taça Nacional Feminina Sub-19.",
     "BEJ": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Seixal 1925, em casa, a 9 de janeiro.",
@@ -3887,7 +5068,10 @@
     "2026-12-05",
     "ALV",
     "OUR",
-    null,
+    [
+     1,
+     2
+    ],
     1
    ],
    [
@@ -3901,10 +5085,27 @@
     2
    ],
    [
+    "2026-12-12",
+    "OUR",
+    "CPI",
+    null,
+    2
+   ],
+   [
     "2026-12-19",
     "CCM",
     "TON",
     null,
+    3
+   ],
+   [
+    "2026-12-19",
+    "ALV",
+    "FER",
+    [
+     0,
+     5
+    ],
     3
    ],
    [

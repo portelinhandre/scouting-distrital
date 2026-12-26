@@ -56,7 +56,7 @@ for S in B['provas']:
             r=None
             if g['golos']: m,s=g['golos'] if c else g['golos'][::-1];r='V' if m>s else 'E' if m==s else 'D'
             elif g.get('des'): r=g['des'] if c else {'V':'D','D':'V','E':'E'}[g['des']]
-            H[t].append(dict(j=g['j'],data=g['data'],casa=c,adv=K(a),golos=g['golos'],r=r))
+            H[t].append(dict(j=g['j'],data=g['data'],casa=c,adv=K(a),golos=g['golos'],r=r,**(dict(ded=1) if g.get('ded') else {})))
     if not P:
         if len(G)!=n*(n-1)//2 or len({frozenset((g['casa'],g['fora'])) for g in G})!=len(G): erros.append('calendário incompleto '+S['id'])
         for j in range(1,S['jornadas']+1):
@@ -108,5 +108,5 @@ if F2:
     f3.append(dict(id=F2['id'],fem=True,nivel='Formação',escalao='Sub-19',nome=F2['nome'],curto='Sub-19 II, 2.ª fase',titulo='II Divisão Feminina Sub-19: 2.ª\u00a0fase',lead='As duas primeiras de cada série e as duas melhores terceiras, em duas séries de oito.',tc='Série Norte',tm='Série Sul',resumo='Séries Norte e Sul, 16 equipas',
       eq={K(t):dict(nome=e['nome'],curto=e['curto'],sig=t,emblema=e['emblema'],serie=o['id'][-1].upper(),leg=f"{e['pos']}.º na Série {o['id'][-1].upper()}") for t,(o,e) in W.items()},
       campeao=dict(texto='Oito equipas, a duas voltas, em 14 jornadas, desde 5 de dezembro. Dos 12 jogos das três primeiras jornadas conhecem-se oito resultados: o Valadares Gaia ganhou os dois jogos de que se sabe o marcador e o Rio Ave perdeu os três. Como faltam resultados, ainda não há tabela.',inicio='2026-12-05',tabela=[],equipas=[K(t) for t in F2['campeao']],jogos=[jg(q) for q in F2['jc']]),
-      manutencao=dict(texto='Oito equipas, a duas voltas, em 14 jornadas, desde 5 de dezembro. Os Vidreiros e o Atlético Ouriense ganharam na 1.ª jornada, por resultados que faltam confirmar. O Tondela empatou 1–1 com o Casa Pia e ganhou 2–0 ao Amora. Como faltam resultados, ainda não há tabela.',inicio='2026-12-05',equipas=[K(t) for t in F2['manutencao']],series=[],jogos=[jg(q) for q in F2['jm']])))
+      manutencao=dict(texto='Oito equipas, a duas voltas, em 14 jornadas, desde 5 de dezembro. Na 1.ª jornada, o Atlético Ouriense ganhou 2–1 em Alverca, o Tondela empatou 1–1 com o Casa Pia e os Vidreiros ganharam por um resultado que falta confirmar. Depois, o Tondela ganhou 2–0 ao Amora e o Ferreiras 5–0 em Alverca. Como faltam resultados, ainda não há tabela.',inicio='2026-12-05',equipas=[K(t) for t in F2['manutencao']],series=[],jogos=[jg(q) for q in F2['jm']])))
 json.dump(dict(atualizado=hoje,provas=out,fase3=f3),open(os.path.join(R,'femjovem.json'),'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'));print('escrito')
