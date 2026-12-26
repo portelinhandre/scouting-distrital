@@ -308,6 +308,120 @@
     "Daniel Costa",
     "Treinador"
    ]
+  ],
+  "MOR": [
+   [
+    "Roger Pinheiro",
+    "Treinador"
+   ],
+   [
+    "José Paulo Silva",
+    "Treinador-adjunto"
+   ]
+  ],
+  "MRC": [
+   [
+    "João Santos",
+    "Treinador"
+   ]
+  ],
+  "PAC": [
+   [
+    "João Ferreira",
+    "Treinador"
+   ],
+   [
+    "Cláudio Moreira",
+    "Treinador-adjunto"
+   ],
+   [
+    "António Coelho",
+    "Treinador de guarda-redes"
+   ]
+  ],
+  "NOG": [
+   [
+    "Helder de Castro",
+    "Treinador"
+   ],
+   [
+    "Márcio Monteiro",
+    "Treinador-adjunto"
+   ],
+   [
+    "Domingos Garcia",
+    "Treinador-adjunto"
+   ]
+  ],
+  "ARO": [
+   [
+    "Hugo Xavier",
+    "Treinador"
+   ],
+   [
+    "Joaquim Pereira",
+    "Treinador-adjunto"
+   ]
+  ],
+  "LOU": [
+   [
+    "Paulo Campino",
+    "Treinador"
+   ]
+  ],
+  "CAD": [
+   [
+    "Beatriz Valente Almeida",
+    "Treinadora"
+   ]
+  ],
+  "BEL": [
+   [
+    "Bruno Francisco",
+    "Treinador"
+   ],
+   [
+    "Pedro Boletas",
+    "Treinador-adjunto"
+   ],
+   [
+    "Ruben Sanches",
+    "Treinador-adjunto"
+   ]
+  ],
+  "ALV": [
+   [
+    "João Amaral",
+    "Treinador"
+   ],
+   [
+    "António Pinto",
+    "Treinador-adjunto"
+   ],
+   [
+    "Leonor Sal",
+    "Treinadora-adjunta"
+   ],
+   [
+    "Luís Silva",
+    "Treinador de guarda-redes"
+   ]
+  ],
+  "STC": [
+   [
+    "Paulo Amaral",
+    "Treinador"
+   ],
+   [
+    "João Goulart",
+    "Preparador físico"
+   ]
+  ],
+  "CPI": [
+   [
+    "João Frazão",
+    "Treinador-adjunto"
+   ]
   ]
  },
  "notas": {
@@ -318,7 +432,16 @@
   "SET": "O clube entrou na prova pela desistência do Damaiense.",
   "FAM": "O jogo da 5.ª jornada com a JuveForce está com 8–0, como no site do clube e nas tabelas; um jornal local noticiou 3–0.",
   "JUV": "O jogo da 5.ª jornada em Famalicão está com 8–0, como no site do Famalicão e nas tabelas; um jornal local noticiou 3–0.",
-  "FCPB": "O jogo da 4.ª jornada com o Feirense jogou-se no campo do FC Porto B; o da 9.ª está marcado para o campo do Feirense."
+  "FCPB": "O jogo da 4.ª jornada com o Feirense jogou-se no campo do FC Porto B; o da 9.ª está marcado para o campo do Feirense.",
+  "FRZ": "O Regadinhas Freiriz 4–1 Melgacense, da 2.ª jornada, foi deduzido da classificação. O dia é o da jornada e a casa foi tirada do calendário.",
+  "MEG": "O Regadinhas Freiriz 4–1 Melgacense, da 2.ª jornada, foi deduzido da classificação. O dia é o da jornada e a casa foi tirada do calendário.",
+  "FRE": "O Freamunde 1–4 Castêlo da Maia, da 2.ª jornada, foi deduzido da classificação. O dia é o da jornada e a casa foi tirada do calendário.",
+  "CMA": "O Freamunde 1–4 Castêlo da Maia, da 2.ª jornada, foi deduzido da classificação. O dia é o da jornada e a casa foi tirada do calendário.",
+  "RPB": "O Racing Power B 8–0 Seixal 1925, da 1.ª jornada, foi deduzido da classificação.",
+  "SEI": "O Lusitano de Évora–Seixal 1925 aparece com 5–0 na lista de jogos, mas a classificação só bate certo com 6–0, que é o que está aqui.",
+  "ROR": "O Roriz–Moreirense aparece com 0–3 na lista de jogos, mas a classificação só bate certo com 0–5, que é o que está aqui.",
+  "MOR": "O Roriz–Moreirense aparece com 0–3 na lista de jogos, mas a classificação só bate certo com 0–5, que é o que está aqui.",
+  "LGC": "O Lusitano de Évora–Seixal 1925 aparece com 5–0 na lista de jogos, mas a classificação só bate certo com 6–0, que é o que está aqui."
  },
  "series": [
   {
@@ -2407,6 +2530,3756 @@
      "hora": "15h00"
     }
    ]
+  },
+  {
+   "id": "fiv-a",
+   "nivel": "IV Divisão",
+   "nome": "IV Divisão feminina, Série A",
+   "curto": "IV Divisão, Série A",
+   "fase": true,
+   "volta": 1,
+   "fim": true,
+   "f3": "fiv2",
+   "aviso": "Plantéis e marcadoras: listas parciais ou por confirmar.",
+   "ordem": [
+    "ESP",
+    "PDA",
+    "FRZ",
+    "MEG",
+    "CER",
+    "CRE",
+    "MER",
+    "ICA"
+   ],
+   "oficial": {
+    "ESP": 21,
+    "PDA": 16,
+    "FRZ": 13,
+    "MEG": 13,
+    "CER": 10,
+    "CRE": 6,
+    "MER": 3,
+    "ICA": 0
+   },
+   "golos": {
+    "ESP": [
+     63,
+     2
+    ],
+    "PDA": [
+     23,
+     9
+    ],
+    "FRZ": [
+     18,
+     12
+    ],
+    "MEG": [
+     22,
+     16
+    ],
+    "CER": [
+     24,
+     20
+    ],
+    "CRE": [
+     13,
+     24
+    ],
+    "MER": [
+     7,
+     36
+    ],
+    "ICA": [
+     1,
+     52
+    ]
+   },
+   "datas": [
+    "2026-09-27",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-22",
+    "2026-12-06"
+   ],
+   "linhas": [
+    1
+   ],
+   "apuram": 1,
+   "topo": "zona da 2.ª fase",
+   "artigo": "na",
+   "zona": "O 1.º de cada série e os sete melhores 2.os vão à 2.ª fase. As outras equipas do continente seguem para a Taça Nacional Feminina de Promoção.",
+   "equipas": [
+    {
+     "t": "ESP",
+     "nome": "AD Esposende",
+     "curto": "AD Esposende",
+     "cor": "#a3161d",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "PDA",
+     "nome": "GD Porto d'Ave",
+     "curto": "Porto d'Ave",
+     "cor": "#1b1b1d",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "FRZ",
+     "nome": "Os Regadinhas de Freiriz",
+     "curto": "Regadinhas Freiriz",
+     "cor": "#1d3a86",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "MEG",
+     "nome": "SC Melgacense",
+     "curto": "Melgacense",
+     "cor": "#1c2f63",
+     "cor2": "#c8323a"
+    },
+    {
+     "t": "CER",
+     "nome": "CD Cerveira",
+     "curto": "Cerveira",
+     "cor": "#0c5f3a",
+     "cor2": "#f4d21c"
+    },
+    {
+     "t": "CRE",
+     "nome": "ACRD Arsenal de Crespos",
+     "curto": "Arsenal Crespos",
+     "cor": "#a51f22",
+     "cor2": "#f0d02a"
+    },
+    {
+     "t": "MER",
+     "nome": "Merelinense FC",
+     "curto": "Merelinense",
+     "cor": "#a5191f",
+     "cor2": "#3fa9dc"
+    },
+    {
+     "t": "ICA",
+     "nome": "Ilustre Caminha",
+     "curto": "Ilustre Caminha",
+     "cor": "#6b1d24",
+     "cor2": "#e0aa62"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "MEG",
+     "fora": "PDA",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "CER",
+     "fora": "FRZ",
+     "golos": [
+      2,
+      2
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "MER",
+     "fora": "ESP",
+     "golos": [
+      0,
+      10
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "CRE",
+     "fora": "ICA",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "ESP",
+     "fora": "CER",
+     "golos": [
+      10,
+      1
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "PDA",
+     "fora": "CRE",
+     "golos": [
+      3,
+      2
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "ICA",
+     "fora": "MER",
+     "golos": [
+      1,
+      3
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-11",
+     "casa": "FRZ",
+     "fora": "MEG",
+     "golos": [
+      4,
+      1
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "CRE",
+     "fora": "FRZ",
+     "golos": [
+      0,
+      2
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "MEG",
+     "fora": "ESP",
+     "golos": [
+      0,
+      6
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "ICA",
+     "fora": "PDA",
+     "golos": [
+      0,
+      7
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "MER",
+     "fora": "CER",
+     "golos": [
+      2,
+      7
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-31",
+     "casa": "ESP",
+     "fora": "CRE",
+     "golos": [
+      10,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "PDA",
+     "fora": "MER",
+     "golos": [
+      6,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-28",
+     "casa": "FRZ",
+     "fora": "ICA",
+     "golos": [
+      6,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-28",
+     "casa": "CER",
+     "fora": "MEG",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "CRE",
+     "fora": "CER",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "MER",
+     "fora": "MEG",
+     "golos": [
+      2,
+      5
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-25",
+     "casa": "ICA",
+     "fora": "ESP",
+     "golos": [
+      0,
+      17
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-12-01",
+     "casa": "PDA",
+     "fora": "FRZ",
+     "golos": [
+      2,
+      1
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-21",
+     "casa": "CER",
+     "fora": "ICA",
+     "golos": [
+      10,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-21",
+     "casa": "MEG",
+     "fora": "CRE",
+     "golos": [
+      8,
+      2
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "MER",
+     "fora": "FRZ",
+     "golos": [
+      0,
+      2
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "ESP",
+     "fora": "PDA",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "ICA",
+     "fora": "MEG",
+     "golos": [
+      0,
+      5
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "FRZ",
+     "fora": "ESP",
+     "golos": [
+      1,
+      7
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "CRE",
+     "fora": "MER",
+     "golos": [
+      5,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "PDA",
+     "fora": "CER",
+     "golos": [
+      4,
+      2
+     ]
+    }
+   ],
+   "marcados": []
+  },
+  {
+   "id": "fiv-b",
+   "nivel": "IV Divisão",
+   "nome": "IV Divisão feminina, Série B",
+   "curto": "IV Divisão, Série B",
+   "fase": true,
+   "volta": 1,
+   "fim": true,
+   "f3": "fiv2",
+   "aviso": "Plantéis e marcadoras: listas parciais ou por confirmar.",
+   "ordem": [
+    "MOR",
+    "AGN",
+    "DAV",
+    "RAB",
+    "FRR",
+    "ROR",
+    "VZE",
+    "TAD"
+   ],
+   "oficial": {
+    "MOR": 19,
+    "AGN": 16,
+    "DAV": 13,
+    "RAB": 13,
+    "FRR": 12,
+    "ROR": 6,
+    "VZE": 3,
+    "TAD": 0
+   },
+   "golos": {
+    "MOR": [
+     42,
+     2
+    ],
+    "AGN": [
+     34,
+     12
+    ],
+    "DAV": [
+     11,
+     7
+    ],
+    "RAB": [
+     28,
+     8
+    ],
+    "FRR": [
+     19,
+     19
+    ],
+    "ROR": [
+     8,
+     20
+    ],
+    "VZE": [
+     5,
+     39
+    ],
+    "TAD": [
+     1,
+     41
+    ]
+   },
+   "datas": [
+    "2026-09-27",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-22",
+    "2026-12-06"
+   ],
+   "linhas": [
+    1
+   ],
+   "apuram": 1,
+   "topo": "zona da 2.ª fase",
+   "artigo": "na",
+   "zona": "O 1.º de cada série e os sete melhores 2.os vão à 2.ª fase. As outras equipas do continente seguem para a Taça Nacional Feminina de Promoção.",
+   "equipas": [
+    {
+     "t": "MOR",
+     "nome": "Moreirense FC",
+     "curto": "Moreirense",
+     "cor": "#11653a",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "AGN",
+     "nome": "GCD Águias Negras de Tabuadelo",
+     "curto": "Águias Negras",
+     "cor": "#1c1a14",
+     "cor2": "#e0a72a"
+    },
+    {
+     "t": "DAV",
+     "nome": "Destreza e Aventura",
+     "curto": "Destreza Aventura",
+     "cor": "#a81c30",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "RAB",
+     "nome": "Rio Ave FC B",
+     "curto": "Rio Ave B",
+     "cor": "#0f5b36",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "FRR",
+     "nome": "FC Ferreirense",
+     "curto": "Ferreirense",
+     "cor": "#9c1f1f",
+     "cor2": "#58b4dd"
+    },
+    {
+     "t": "ROR",
+     "nome": "UDS Roriz",
+     "curto": "Roriz",
+     "cor": "#7d3513",
+     "cor2": "#e9ad2c"
+    },
+    {
+     "t": "VZE",
+     "nome": "AD Várzea FC",
+     "curto": "AD Várzea",
+     "cor": "#1c3f86",
+     "cor2": "#f3d02d"
+    },
+    {
+     "t": "TAD",
+     "nome": "FC Tadim",
+     "curto": "Tadim",
+     "cor": "#17171a",
+     "cor2": "#e4b93a"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "AGN",
+     "fora": "TAD",
+     "golos": [
+      9,
+      0
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "MOR",
+     "fora": "DAV",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "FRR",
+     "fora": "VZE",
+     "golos": [
+      5,
+      1
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-11-29",
+     "casa": "RAB",
+     "fora": "ROR",
+     "golos": [
+      6,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "TAD",
+     "fora": "RAB",
+     "golos": [
+      1,
+      7
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "VZE",
+     "fora": "AGN",
+     "golos": [
+      0,
+      11
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "ROR",
+     "fora": "MOR",
+     "golos": [
+      0,
+      5
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-11",
+     "casa": "DAV",
+     "fora": "FRR",
+     "golos": [
+      0,
+      2
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "MOR",
+     "fora": "TAD",
+     "golos": [
+      9,
+      0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "AGN",
+     "fora": "RAB",
+     "golos": [
+      3,
+      2
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "FRR",
+     "fora": "ROR",
+     "golos": [
+      4,
+      2
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "VZE",
+     "fora": "DAV",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-31",
+     "casa": "TAD",
+     "fora": "FRR",
+     "golos": [
+      0,
+      6
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "DAV",
+     "fora": "AGN",
+     "golos": [
+      2,
+      2
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "RAB",
+     "fora": "MOR",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "ROR",
+     "fora": "VZE",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "VZE",
+     "fora": "TAD",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "AGN",
+     "fora": "MOR",
+     "golos": [
+      1,
+      6
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "FRR",
+     "fora": "RAB",
+     "golos": [
+      1,
+      4
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "DAV",
+     "fora": "ROR",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "TAD",
+     "fora": "DAV",
+     "golos": [
+      0,
+      3
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "AGN",
+     "fora": "ROR",
+     "golos": [
+      3,
+      1
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "RAB",
+     "fora": "VZE",
+     "golos": [
+      8,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "MOR",
+     "fora": "FRR",
+     "golos": [
+      7,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "VZE",
+     "fora": "MOR",
+     "golos": [
+      0,
+      12
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "FRR",
+     "fora": "AGN",
+     "golos": [
+      1,
+      5
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "ROR",
+     "fora": "TAD",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "DAV",
+     "fora": "RAB",
+     "golos": [
+      2,
+      0
+     ]
+    }
+   ],
+   "marcados": []
+  },
+  {
+   "id": "fiv-c",
+   "nivel": "IV Divisão",
+   "nome": "IV Divisão feminina, Série C",
+   "curto": "IV Divisão, Série C",
+   "fase": true,
+   "volta": 1,
+   "fim": true,
+   "f3": "fiv2",
+   "aviso": "Plantéis e marcadoras: listas parciais ou por confirmar.",
+   "ordem": [
+    "PAC",
+    "SRO",
+    "LAV",
+    "NOG",
+    "ROMB",
+    "ERM",
+    "CMA",
+    "FRE"
+   ],
+   "oficial": {
+    "PAC": 21,
+    "SRO": 13,
+    "LAV": 13,
+    "NOG": 12,
+    "ROMB": 8,
+    "ERM": 7,
+    "CMA": 7,
+    "FRE": 0
+   },
+   "golos": {
+    "PAC": [
+     26,
+     2
+    ],
+    "SRO": [
+     23,
+     8
+    ],
+    "LAV": [
+     25,
+     9
+    ],
+    "NOG": [
+     24,
+     9
+    ],
+    "ROMB": [
+     16,
+     12
+    ],
+    "ERM": [
+     10,
+     14
+    ],
+    "CMA": [
+     11,
+     21
+    ],
+    "FRE": [
+     1,
+     61
+    ]
+   },
+   "datas": [
+    "2026-09-27",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-22",
+    "2026-12-06"
+   ],
+   "linhas": [
+    1
+   ],
+   "apuram": 1,
+   "topo": "zona da 2.ª fase",
+   "artigo": "na",
+   "zona": "O 1.º de cada série e os sete melhores 2.os vão à 2.ª fase. As outras equipas do continente seguem para a Taça Nacional Feminina de Promoção.",
+   "equipas": [
+    {
+     "t": "PAC",
+     "nome": "FC Paços de Ferreira",
+     "curto": "Paços de Ferreira",
+     "cor": "#0d6638",
+     "cor2": "#f5d51d"
+    },
+    {
+     "t": "SRO",
+     "nome": "FC São Romão",
+     "curto": "São Romão",
+     "cor": "#a81a1f",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "LAV",
+     "nome": "UD Lavrense",
+     "curto": "Lavrense",
+     "cor": "#a01c1f",
+     "cor2": "#f3d325"
+    },
+    {
+     "t": "NOG",
+     "nome": "União Nogueirense FC",
+     "curto": "U. Nogueirense",
+     "cor": "#1b2f7c",
+     "cor2": "#d02c36"
+    },
+    {
+     "t": "ROMB",
+     "nome": "FC Romariz B",
+     "curto": "Romariz B",
+     "cor": "#2c3370",
+     "cor2": "#f2d32a"
+    },
+    {
+     "t": "ERM",
+     "nome": "Ermesinde SC 1936",
+     "curto": "Ermesinde",
+     "cor": "#0f6a41",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "CMA",
+     "nome": "SC Castêlo da Maia",
+     "curto": "Castêlo da Maia",
+     "cor": "#21408e",
+     "cor2": "#f3cf2b"
+    },
+    {
+     "t": "FRE",
+     "nome": "SC Freamunde",
+     "curto": "Freamunde",
+     "cor": "#1d479c",
+     "cor2": "#e6b43a"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "CMA",
+     "fora": "ROMB",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "ERM",
+     "fora": "NOG",
+     "golos": [
+      0,
+      2
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "PAC",
+     "fora": "LAV",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-10-25",
+     "casa": "SRO",
+     "fora": "FRE",
+     "golos": [
+      11,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "ROMB",
+     "fora": "ERM",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "NOG",
+     "fora": "PAC",
+     "golos": [
+      1,
+      3
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-11",
+     "casa": "LAV",
+     "fora": "SRO",
+     "golos": [
+      2,
+      3
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-11",
+     "casa": "FRE",
+     "fora": "CMA",
+     "golos": [
+      1,
+      4
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "PAC",
+     "fora": "ROMB",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "CMA",
+     "fora": "ERM",
+     "golos": [
+      1,
+      3
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "SRO",
+     "fora": "NOG",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "FRE",
+     "fora": "LAV",
+     "golos": [
+      0,
+      8
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "ROMB",
+     "fora": "SRO",
+     "golos": [
+      2,
+      3
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "LAV",
+     "fora": "CMA",
+     "golos": [
+      7,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "NOG",
+     "fora": "FRE",
+     "golos": [
+      13,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-15",
+     "casa": "ERM",
+     "fora": "PAC",
+     "golos": [
+      0,
+      3
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "FRE",
+     "fora": "ROMB",
+     "golos": [
+      0,
+      10
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "SRO",
+     "fora": "ERM",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "CMA",
+     "fora": "PAC",
+     "golos": [
+      1,
+      5
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "LAV",
+     "fora": "NOG",
+     "golos": [
+      3,
+      2
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "ROMB",
+     "fora": "LAV",
+     "golos": [
+      2,
+      2
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "ERM",
+     "fora": "FRE",
+     "golos": [
+      6,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "CMA",
+     "fora": "NOG",
+     "golos": [
+      1,
+      4
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "PAC",
+     "fora": "SRO",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "FRE",
+     "fora": "PAC",
+     "golos": [
+      0,
+      9
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "SRO",
+     "fora": "CMA",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "NOG",
+     "fora": "ROMB",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "LAV",
+     "fora": "ERM",
+     "golos": [
+      3,
+      0
+     ]
+    }
+   ],
+   "marcados": []
+  },
+  {
+   "id": "fiv-d",
+   "nivel": "IV Divisão",
+   "nome": "IV Divisão feminina, Série D",
+   "curto": "IV Divisão, Série D",
+   "fase": true,
+   "volta": 1,
+   "fim": true,
+   "f3": "fiv2",
+   "aviso": "Plantéis e marcadoras: listas parciais ou por confirmar.",
+   "ordem": [
+    "MRC",
+    "PEN",
+    "BAI",
+    "CRU",
+    "PER",
+    "PRD",
+    "BOA",
+    "SMT"
+   ],
+   "oficial": {
+    "MRC": 21,
+    "PEN": 18,
+    "BAI": 12,
+    "CRU": 10,
+    "PER": 8,
+    "PRD": 7,
+    "BOA": 6,
+    "SMT": 0
+   },
+   "golos": {
+    "MRC": [
+     37,
+     6
+    ],
+    "PEN": [
+     44,
+     6
+    ],
+    "BAI": [
+     15,
+     17
+    ],
+    "CRU": [
+     19,
+     18
+    ],
+    "PER": [
+     12,
+     22
+    ],
+    "PRD": [
+     15,
+     14
+    ],
+    "BOA": [
+     11,
+     20
+    ],
+    "SMT": [
+     5,
+     55
+    ]
+   },
+   "datas": [
+    "2026-09-27",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-22",
+    "2026-12-06"
+   ],
+   "linhas": [
+    1
+   ],
+   "apuram": 1,
+   "topo": "zona da 2.ª fase",
+   "artigo": "na",
+   "zona": "O 1.º de cada série e os sete melhores 2.os vão à 2.ª fase. As outras equipas do continente seguem para a Taça Nacional Feminina de Promoção.",
+   "equipas": [
+    {
+     "t": "MRC",
+     "nome": "AD Marco 09",
+     "curto": "Marco 09",
+     "cor": "#b01c26",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "PEN",
+     "nome": "FC Penafiel",
+     "curto": "Penafiel",
+     "cor": "#8c1c1c",
+     "cor2": "#e6b43a"
+    },
+    {
+     "t": "BAI",
+     "nome": "AD Baião",
+     "curto": "Baião",
+     "cor": "#22357e",
+     "cor2": "#a9c2e8"
+    },
+    {
+     "t": "CRU",
+     "nome": "SC da Cruz",
+     "curto": "Sp. Cruz",
+     "cor": "#0d6339",
+     "cor2": "#f0bd2b"
+    },
+    {
+     "t": "PER",
+     "nome": "CF Perosinho",
+     "curto": "Perosinho",
+     "cor": "#16398a",
+     "cor2": "#f1d02b"
+    },
+    {
+     "t": "PRD",
+     "nome": "FC Parada",
+     "curto": "Parada",
+     "cor": "#1b4f98",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "BOA",
+     "nome": "Boavista FC",
+     "curto": "Boavista",
+     "cor": "#17171a",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "SMT",
+     "nome": "CCR São Martinho",
+     "curto": "São Martinho",
+     "cor": "#176b2f",
+     "cor2": "#f3d828"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "BOA",
+     "fora": "CRU",
+     "golos": [
+      0,
+      3
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "PRD",
+     "fora": "MRC",
+     "golos": [
+      0,
+      2
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "PEN",
+     "fora": "PER",
+     "golos": [
+      9,
+      0
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-10-25",
+     "casa": "BAI",
+     "fora": "SMT",
+     "golos": [
+      5,
+      1
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "PER",
+     "fora": "BOA",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "MRC",
+     "fora": "BAI",
+     "golos": [
+      5,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-11",
+     "casa": "CRU",
+     "fora": "PRD",
+     "golos": [
+      2,
+      1
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-11",
+     "casa": "SMT",
+     "fora": "PEN",
+     "golos": [
+      0,
+      12
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "BOA",
+     "fora": "PRD",
+     "golos": [
+      1,
+      6
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "BAI",
+     "fora": "CRU",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "PEN",
+     "fora": "MRC",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "PER",
+     "fora": "SMT",
+     "golos": [
+      4,
+      1
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "SMT",
+     "fora": "BOA",
+     "golos": [
+      1,
+      8
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "CRU",
+     "fora": "PEN",
+     "golos": [
+      1,
+      7
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "MRC",
+     "fora": "PER",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "PRD",
+     "fora": "BAI",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "BOA",
+     "fora": "BAI",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "PER",
+     "fora": "CRU",
+     "golos": [
+      3,
+      3
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "SMT",
+     "fora": "MRC",
+     "golos": [
+      1,
+      15
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "PEN",
+     "fora": "PRD",
+     "golos": [
+      6,
+      1
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-15",
+     "casa": "BAI",
+     "fora": "PEN",
+     "golos": [
+      2,
+      5
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "BOA",
+     "fora": "MRC",
+     "golos": [
+      0,
+      4
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "CRU",
+     "fora": "SMT",
+     "golos": [
+      6,
+      1
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-28",
+     "casa": "PRD",
+     "fora": "PER",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "PEN",
+     "fora": "BOA",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "MRC",
+     "fora": "CRU",
+     "golos": [
+      5,
+      4
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "SMT",
+     "fora": "PRD",
+     "golos": [
+      0,
+      5
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "PER",
+     "fora": "BAI",
+     "golos": [
+      4,
+      3
+     ]
+    }
+   ],
+   "marcados": []
+  },
+  {
+   "id": "fiv-e",
+   "nivel": "IV Divisão",
+   "nome": "IV Divisão feminina, Série E",
+   "curto": "IV Divisão, Série E",
+   "fase": true,
+   "volta": 1,
+   "fim": true,
+   "f3": "fiv2",
+   "aviso": "Plantéis e marcadoras: listas parciais ou por confirmar.",
+   "ordem": [
+    "LOB",
+    "LOU",
+    "ARG",
+    "LRO",
+    "PBR",
+    "ARO",
+    "RMA",
+    "CUC"
+   ],
+   "oficial": {
+    "LOB": 21,
+    "LOU": 16,
+    "ARG": 15,
+    "LRO": 10,
+    "PBR": 8,
+    "ARO": 7,
+    "RMA": 3,
+    "CUC": 1
+   },
+   "golos": {
+    "LOB": [
+     39,
+     3
+    ],
+    "LOU": [
+     40,
+     8
+    ],
+    "ARG": [
+     25,
+     8
+    ],
+    "LRO": [
+     11,
+     21
+    ],
+    "PBR": [
+     15,
+     15
+    ],
+    "ARO": [
+     8,
+     13
+    ],
+    "RMA": [
+     3,
+     37
+    ],
+    "CUC": [
+     5,
+     41
+    ]
+   },
+   "datas": [
+    "2026-09-27",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-22",
+    "2026-12-06"
+   ],
+   "linhas": [
+    1
+   ],
+   "apuram": 1,
+   "topo": "zona da 2.ª fase",
+   "artigo": "na",
+   "zona": "O 1.º de cada série e os sete melhores 2.os vão à 2.ª fase. As outras equipas do continente seguem para a Taça Nacional Feminina de Promoção.",
+   "equipas": [
+    {
+     "t": "LOB",
+     "nome": "ADC Lobão",
+     "curto": "Lobão",
+     "cor": "#1d2f78",
+     "cor2": "#d3222c"
+    },
+    {
+     "t": "LOU",
+     "nome": "Lusitânia FC Lourosa",
+     "curto": "Lusitânia Lourosa",
+     "cor": "#17171a",
+     "cor2": "#f5d31f"
+    },
+    {
+     "t": "ARG",
+     "nome": "AD Argoncilhe",
+     "curto": "Argoncilhe",
+     "cor": "#17171a",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "LRO",
+     "nome": "CD Loureiro",
+     "curto": "Loureiro",
+     "cor": "#0d5b39",
+     "cor2": "#cf2a2f"
+    },
+    {
+     "t": "PBR",
+     "nome": "CD Paços de Brandão",
+     "curto": "Paços de Brandão",
+     "cor": "#0e7038",
+     "cor2": "#f2d22c"
+    },
+    {
+     "t": "ARO",
+     "nome": "FC Arouca",
+     "curto": "Arouca",
+     "cor": "#1d4a8f",
+     "cor2": "#f4d91f"
+    },
+    {
+     "t": "RMA",
+     "nome": "Rio Mau FC",
+     "curto": "Rio Mau",
+     "cor": "#2b5a27",
+     "cor2": "#d9c22b"
+    },
+    {
+     "t": "CUC",
+     "nome": "AC Cucujães",
+     "curto": "Cucujães",
+     "cor": "#0f5a3a",
+     "cor2": "#c93036"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "LOU",
+     "fora": "CUC",
+     "golos": [
+      13,
+      1
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "ARG",
+     "fora": "LOB",
+     "golos": [
+      1,
+      4
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "LRO",
+     "fora": "ARO",
+     "golos": [
+      2,
+      1
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-11-15",
+     "casa": "PBR",
+     "fora": "RMA",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "ARO",
+     "fora": "LOU",
+     "golos": [
+      0,
+      3
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "LOB",
+     "fora": "PBR",
+     "golos": [
+      5,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "RMA",
+     "fora": "LRO",
+     "golos": [
+      1,
+      5
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-11",
+     "casa": "CUC",
+     "fora": "ARG",
+     "golos": [
+      0,
+      6
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "CUC",
+     "fora": "ARO",
+     "golos": [
+      0,
+      5
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "LOU",
+     "fora": "RMA",
+     "golos": [
+      9,
+      0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "ARG",
+     "fora": "PBR",
+     "golos": [
+      4,
+      1
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "LRO",
+     "fora": "LOB",
+     "golos": [
+      0,
+      5
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "RMA",
+     "fora": "CUC",
+     "golos": [
+      2,
+      1
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "LOB",
+     "fora": "LOU",
+     "golos": [
+      3,
+      1
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "ARO",
+     "fora": "ARG",
+     "golos": [
+      0,
+      4
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-12-01",
+     "casa": "PBR",
+     "fora": "LRO",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "CUC",
+     "fora": "LOB",
+     "golos": [
+      1,
+      7
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "LOU",
+     "fora": "PBR",
+     "golos": [
+      3,
+      3
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "ARG",
+     "fora": "LRO",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-29",
+     "casa": "ARO",
+     "fora": "RMA",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "PBR",
+     "fora": "CUC",
+     "golos": [
+      6,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "LRO",
+     "fora": "LOU",
+     "golos": [
+      0,
+      8
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "ARG",
+     "fora": "RMA",
+     "golos": [
+      6,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "LOB",
+     "fora": "ARO",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "ARO",
+     "fora": "PBR",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "LOU",
+     "fora": "ARG",
+     "golos": [
+      3,
+      1
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "CUC",
+     "fora": "LRO",
+     "golos": [
+      2,
+      2
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "RMA",
+     "fora": "LOB",
+     "golos": [
+      0,
+      12
+     ]
+    }
+   ],
+   "marcados": []
+  },
+  {
+   "id": "fiv-f",
+   "nivel": "IV Divisão",
+   "nome": "IV Divisão feminina, Série F",
+   "curto": "IV Divisão, Série F",
+   "fase": true,
+   "volta": 1,
+   "fim": true,
+   "f3": "fiv2",
+   "aviso": "Plantéis e marcadoras: listas parciais ou por confirmar.",
+   "ordem": [
+    "ILH",
+    "CAD",
+    "VGF",
+    "ADE",
+    "ACV",
+    "TUR",
+    "NEG",
+    "GOU"
+   ],
+   "oficial": {
+    "ILH": 17,
+    "CAD": 17,
+    "VGF": 15,
+    "ADE": 12,
+    "ACV": 10,
+    "TUR": 4,
+    "NEG": 3,
+    "GOU": 1
+   },
+   "golos": {
+    "ILH": [
+     22,
+     4
+    ],
+    "CAD": [
+     21,
+     3
+    ],
+    "VGF": [
+     21,
+     4
+    ],
+    "ADE": [
+     17,
+     8
+    ],
+    "ACV": [
+     15,
+     9
+    ],
+    "TUR": [
+     5,
+     19
+    ],
+    "NEG": [
+     9,
+     30
+    ],
+    "GOU": [
+     3,
+     36
+    ]
+   },
+   "datas": [
+    "2026-09-27",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-22",
+    "2026-12-06"
+   ],
+   "linhas": [
+    1
+   ],
+   "apuram": 1,
+   "topo": "zona da 2.ª fase",
+   "artigo": "na",
+   "zona": "O 1.º de cada série e os sete melhores 2.os vão à 2.ª fase. As outras equipas do continente seguem para a Taça Nacional Feminina de Promoção.",
+   "equipas": [
+    {
+     "t": "ILH",
+     "nome": "GD Ilha",
+     "curto": "GD Ilha",
+     "cor": "#0f6d9f",
+     "cor2": "#e6289a"
+    },
+    {
+     "t": "CAD",
+     "nome": "UR Cadima",
+     "curto": "Cadima",
+     "cor": "#174a8e",
+     "cor2": "#f3cf3a"
+    },
+    {
+     "t": "VGF",
+     "nome": "ADRC Vasco da Gama",
+     "curto": "Vasco da Gama (Fátima)",
+     "cor": "#17171a",
+     "cor2": "#d03038"
+    },
+    {
+     "t": "ADE",
+     "nome": "AD Estação",
+     "curto": "AD Estação",
+     "cor": "#0c7a45",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "ACV",
+     "nome": "Académico de Viseu FC",
+     "curto": "Académico Viseu",
+     "cor": "#17171a",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "TUR",
+     "nome": "UD Turquel",
+     "curto": "Turquel",
+     "cor": "#1c62a5",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "NEG",
+     "nome": "NEGE",
+     "curto": "NEGE",
+     "cor": "#2d5a86",
+     "cor2": "#f0dc2d"
+    },
+    {
+     "t": "GOU",
+     "nome": "CD Gouveia",
+     "curto": "Gouveia",
+     "cor": "#4e2768",
+     "cor2": "#d9bd6a"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "ILH",
+     "fora": "TUR",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "ADE",
+     "fora": "NEG",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "VGF",
+     "fora": "CAD",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "GOU",
+     "fora": "ACV",
+     "golos": [
+      1,
+      7
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "CAD",
+     "fora": "ILH",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "NEG",
+     "fora": "GOU",
+     "golos": [
+      5,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "ACV",
+     "fora": "VGF",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-11",
+     "casa": "TUR",
+     "fora": "ADE",
+     "golos": [
+      1,
+      3
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "VGF",
+     "fora": "ILH",
+     "golos": [
+      0,
+      0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "GOU",
+     "fora": "TUR",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "ACV",
+     "fora": "NEG",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "ADE",
+     "fora": "CAD",
+     "golos": [
+      0,
+      2
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "ILH",
+     "fora": "ADE",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "TUR",
+     "fora": "ACV",
+     "golos": [
+      1,
+      3
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "NEG",
+     "fora": "VGF",
+     "golos": [
+      1,
+      9
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-29",
+     "casa": "CAD",
+     "fora": "GOU",
+     "golos": [
+      8,
+      1
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "GOU",
+     "fora": "ILH",
+     "golos": [
+      0,
+      6
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "NEG",
+     "fora": "TUR",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "VGF",
+     "fora": "ADE",
+     "golos": [
+      3,
+      1
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "ACV",
+     "fora": "CAD",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "ILH",
+     "fora": "ACV",
+     "golos": [
+      2,
+      1
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "VGF",
+     "fora": "TUR",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "CAD",
+     "fora": "NEG",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "ADE",
+     "fora": "GOU",
+     "golos": [
+      6,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "GOU",
+     "fora": "VGF",
+     "golos": [
+      0,
+      3
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "TUR",
+     "fora": "CAD",
+     "golos": [
+      0,
+      4
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "ACV",
+     "fora": "ADE",
+     "golos": [
+      1,
+      3
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "NEG",
+     "fora": "ILH",
+     "golos": [
+      2,
+      9
+     ]
+    }
+   ],
+   "marcados": []
+  },
+  {
+   "id": "fiv-g",
+   "nivel": "IV Divisão",
+   "nome": "IV Divisão feminina, Série G",
+   "curto": "IV Divisão, Série G",
+   "fase": true,
+   "volta": 1,
+   "fim": true,
+   "f3": "fiv2",
+   "aviso": "O Rio Maior estava na série mas desistiu: os jogos dele foram cancelados e não contam. Plantéis e marcadoras: listas parciais ou por confirmar.",
+   "ordem": [
+    "ADF",
+    "VPI",
+    "SPE",
+    "MAL",
+    "OUQ",
+    "PAL",
+    "MOC"
+   ],
+   "oficial": {
+    "ADF": 15,
+    "VPI": 12,
+    "SPE": 12,
+    "MAL": 12,
+    "OUQ": 9,
+    "PAL": 3,
+    "MOC": 0
+   },
+   "golos": {
+    "ADF": [
+     29,
+     4
+    ],
+    "VPI": [
+     27,
+     5
+    ],
+    "SPE": [
+     21,
+     12
+    ],
+    "MAL": [
+     17,
+     11
+    ],
+    "OUQ": [
+     11,
+     13
+    ],
+    "PAL": [
+     8,
+     35
+    ],
+    "MOC": [
+     1,
+     34
+    ]
+   },
+   "datas": [
+    "2026-09-27",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-22",
+    "2026-12-06"
+   ],
+   "linhas": [
+    1
+   ],
+   "apuram": 1,
+   "topo": "zona da 2.ª fase",
+   "artigo": "na",
+   "zona": "O 1.º de cada série e os sete melhores 2.os vão à 2.ª fase. As outras equipas do continente seguem para a Taça Nacional Feminina de Promoção.",
+   "equipas": [
+    {
+     "t": "ADF",
+     "nome": "GDC A-dos-Francos",
+     "curto": "A-dos-Francos",
+     "cor": "#17171a",
+     "cor2": "#e2702a"
+    },
+    {
+     "t": "VPI",
+     "nome": "CD Venda do Pinheiro",
+     "curto": "Venda do Pinheiro",
+     "cor": "#1f4f9c",
+     "cor2": "#f5d92b"
+    },
+    {
+     "t": "SPE",
+     "nome": "São Pedro",
+     "curto": "São Pedro",
+     "cor": "#17171a",
+     "cor2": "#5a68b0"
+    },
+    {
+     "t": "MAL",
+     "nome": "AC Malveira",
+     "curto": "Atlético Malveira",
+     "cor": "#1b4a93",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "OUQ",
+     "nome": "Ouriquense",
+     "curto": "Ouriquense",
+     "cor": "#a7191f",
+     "cor2": "#f4d62c"
+    },
+    {
+     "t": "PAL",
+     "nome": "AREPA Porto Alto",
+     "curto": "Porto Alto",
+     "cor": "#8f1f1f",
+     "cor2": "#f1d72b"
+    },
+    {
+     "t": "MOC",
+     "nome": "CCRD Moçarriense",
+     "curto": "Moçarriense",
+     "cor": "#17171a",
+     "cor2": "#f3d42a"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "MOC",
+     "fora": "MAL",
+     "golos": [
+      0,
+      2
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "SPE",
+     "fora": "ADF",
+     "golos": [
+      2,
+      3
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "OUQ",
+     "fora": "VPI",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "VPI",
+     "fora": "PAL",
+     "golos": [
+      7,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-11",
+     "casa": "MAL",
+     "fora": "SPE",
+     "golos": [
+      2,
+      3
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-11",
+     "casa": "ADF",
+     "fora": "OUQ",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "PAL",
+     "fora": "ADF",
+     "golos": [
+      0,
+      11
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "OUQ",
+     "fora": "MAL",
+     "golos": [
+      2,
+      4
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "MOC",
+     "fora": "SPE",
+     "golos": [
+      0,
+      6
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "MAL",
+     "fora": "PAL",
+     "golos": [
+      7,
+      1
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "VPI",
+     "fora": "MOC",
+     "golos": [
+      10,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "SPE",
+     "fora": "OUQ",
+     "golos": [
+      4,
+      1
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "PAL",
+     "fora": "SPE",
+     "golos": [
+      2,
+      6
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "MOC",
+     "fora": "OUQ",
+     "golos": [
+      0,
+      4
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "VPI",
+     "fora": "ADF",
+     "golos": [
+      1,
+      3
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "OUQ",
+     "fora": "PAL",
+     "golos": [
+      3,
+      1
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "MAL",
+     "fora": "VPI",
+     "golos": [
+      1,
+      5
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "MOC",
+     "fora": "ADF",
+     "golos": [
+      0,
+      8
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "ADF",
+     "fora": "MAL",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "VPI",
+     "fora": "SPE",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "PAL",
+     "fora": "MOC",
+     "golos": [
+      4,
+      1
+     ]
+    }
+   ],
+   "marcados": []
+  },
+  {
+   "id": "fiv-h",
+   "nivel": "IV Divisão",
+   "nome": "IV Divisão feminina, Série H",
+   "curto": "IV Divisão, Série H",
+   "fase": true,
+   "volta": 1,
+   "fim": true,
+   "f3": "fiv2",
+   "aviso": "Plantéis e marcadoras: listas parciais ou por confirmar.",
+   "ordem": [
+    "CPI",
+    "LPS",
+    "AMA",
+    "ALV",
+    "VPP",
+    "SAC",
+    "STC",
+    "CAC"
+   ],
+   "oficial": {
+    "CPI": 21,
+    "LPS": 15,
+    "AMA": 13,
+    "ALV": 13,
+    "VPP": 7,
+    "SAC": 7,
+    "STC": 4,
+    "CAC": 1
+   },
+   "golos": {
+    "CPI": [
+     40,
+     1
+    ],
+    "LPS": [
+     25,
+     15
+    ],
+    "AMA": [
+     13,
+     7
+    ],
+    "ALV": [
+     11,
+     11
+    ],
+    "VPP": [
+     11,
+     9
+    ],
+    "SAC": [
+     14,
+     26
+    ],
+    "STC": [
+     9,
+     32
+    ],
+    "CAC": [
+     6,
+     28
+    ]
+   },
+   "datas": [
+    "2026-09-27",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-22",
+    "2026-12-06"
+   ],
+   "linhas": [
+    1
+   ],
+   "apuram": 1,
+   "topo": "zona da 2.ª fase",
+   "artigo": "na",
+   "zona": "O 1.º de cada série e os sete melhores 2.os vão à 2.ª fase. As outras equipas do continente seguem para a Taça Nacional Feminina de Promoção.",
+   "equipas": [
+    {
+     "t": "CPI",
+     "nome": "Casa Pia AC",
+     "curto": "Casa Pia",
+     "cor": "#17171a",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "LPS",
+     "nome": "CR Leões de Porto Salvo",
+     "curto": "Leões Porto Salvo",
+     "cor": "#0f7a3c",
+     "cor2": "#f2cf2b"
+    },
+    {
+     "t": "AMA",
+     "nome": "CF Estrela da Amadora",
+     "curto": "Estrela da Amadora",
+     "cor": "#a5232b",
+     "cor2": "#137a45"
+    },
+    {
+     "t": "ALV",
+     "nome": "FC Alverca",
+     "curto": "Alverca",
+     "cor": "#1c3a80",
+     "cor2": "#d62c33"
+    },
+    {
+     "t": "VPP",
+     "nome": "Vitória Clube do Pico da Pedra",
+     "curto": "Vitória Pico da Pedra",
+     "cor": "#176c2c",
+     "cor2": "#f0d42c"
+    },
+    {
+     "t": "SAC",
+     "nome": "SG Sacavenense",
+     "curto": "Sacavenense",
+     "cor": "#7f1a26",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "STC",
+     "nome": "CD Santa Clara",
+     "curto": "Santa Clara",
+     "cor": "#a8161e",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "CAC",
+     "nome": "CAC da Pontinha",
+     "curto": "CAC Pontinha",
+     "cor": "#1b4fa3",
+     "cor2": "#f7ee25"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "VPP",
+     "fora": "SAC",
+     "golos": [
+      5,
+      2
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "CPI",
+     "fora": "ALV",
+     "golos": [
+      5,
+      0
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "CAC",
+     "fora": "STC",
+     "golos": [
+      2,
+      3
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "LPS",
+     "fora": "AMA",
+     "golos": [
+      1,
+      3
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "SAC",
+     "fora": "CAC",
+     "golos": [
+      3,
+      2
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "ALV",
+     "fora": "LPS",
+     "golos": [
+      1,
+      3
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-10",
+     "casa": "STC",
+     "fora": "CPI",
+     "golos": [
+      0,
+      10
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-11",
+     "casa": "AMA",
+     "fora": "VPP",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "CPI",
+     "fora": "SAC",
+     "golos": [
+      8,
+      1
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "VPP",
+     "fora": "CAC",
+     "golos": [
+      0,
+      0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "AMA",
+     "fora": "ALV",
+     "golos": [
+      0,
+      0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "LPS",
+     "fora": "STC",
+     "golos": [
+      7,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "SAC",
+     "fora": "LPS",
+     "golos": [
+      2,
+      5
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "ALV",
+     "fora": "VPP",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "CAC",
+     "fora": "CPI",
+     "golos": [
+      0,
+      9
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "STC",
+     "fora": "AMA",
+     "golos": [
+      1,
+      3
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "AMA",
+     "fora": "SAC",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "VPP",
+     "fora": "CPI",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "ALV",
+     "fora": "STC",
+     "golos": [
+      4,
+      2
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "LPS",
+     "fora": "CAC",
+     "golos": [
+      5,
+      2
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "SAC",
+     "fora": "ALV",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "CPI",
+     "fora": "LPS",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "CAC",
+     "fora": "AMA",
+     "golos": [
+      0,
+      5
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-29",
+     "casa": "VPP",
+     "fora": "STC",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "STC",
+     "fora": "SAC",
+     "golos": [
+      3,
+      3
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "ALV",
+     "fora": "CAC",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "LPS",
+     "fora": "VPP",
+     "golos": [
+      4,
+      3
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "AMA",
+     "fora": "CPI",
+     "golos": [
+      0,
+      3
+     ]
+    }
+   ],
+   "marcados": []
+  },
+  {
+   "id": "fiv-i",
+   "nivel": "IV Divisão",
+   "nome": "IV Divisão feminina, Série I",
+   "curto": "IV Divisão, Série I",
+   "fase": true,
+   "volta": 1,
+   "fim": true,
+   "f3": "fiv2",
+   "aviso": "Plantéis e marcadoras: listas parciais ou por confirmar.",
+   "ordem": [
+    "RPB",
+    "BEL",
+    "LGC",
+    "SEI",
+    "BAR",
+    "GUS",
+    "MTJ"
+   ],
+   "oficial": {
+    "RPB": 18,
+    "BEL": 15,
+    "LGC": 10,
+    "SEI": 7,
+    "BAR": 7,
+    "GUS": 4,
+    "MTJ": 0
+   },
+   "golos": {
+    "RPB": [
+     38,
+     2
+    ],
+    "BEL": [
+     51,
+     4
+    ],
+    "LGC": [
+     14,
+     9
+    ],
+    "SEI": [
+     9,
+     26
+    ],
+    "BAR": [
+     4,
+     21
+    ],
+    "GUS": [
+     7,
+     19
+    ],
+    "MTJ": [
+     4,
+     46
+    ]
+   },
+   "datas": [
+    "2026-09-27",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-22",
+    "2026-12-06"
+   ],
+   "linhas": [
+    1
+   ],
+   "apuram": 1,
+   "topo": "zona da 2.ª fase",
+   "artigo": "na",
+   "zona": "O 1.º de cada série e os sete melhores 2.os vão à 2.ª fase. As outras equipas do continente seguem para a Taça Nacional Feminina de Promoção.",
+   "equipas": [
+    {
+     "t": "RPB",
+     "nome": "Racing Power FC B",
+     "curto": "Racing Power B",
+     "cor": "#17171a",
+     "cor2": "#e8622c"
+    },
+    {
+     "t": "BEL",
+     "nome": "CF Os Belenenses",
+     "curto": "Belenenses",
+     "cor": "#123f8c",
+     "cor2": "#d5202a"
+    },
+    {
+     "t": "LGC",
+     "nome": "Lusitano GC",
+     "curto": "Lusitano de Évora",
+     "cor": "#0d6a3a",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "SEI",
+     "nome": "Seixal Clube 1925",
+     "curto": "Seixal 1925",
+     "cor": "#1c2f78",
+     "cor2": "#d2262d"
+    },
+    {
+     "t": "BAR",
+     "nome": "FC Barreirense",
+     "curto": "Barreirense",
+     "cor": "#a5161d",
+     "cor2": "#ffffff"
+    },
+    {
+     "t": "GUS",
+     "nome": "Grupo União Sport",
+     "curto": "União Sport",
+     "cor": "#17171a",
+     "cor2": "#e3bf3d"
+    },
+    {
+     "t": "MTJ",
+     "nome": "CO Montijo",
+     "curto": "Olímpico do Montijo",
+     "cor": "#17171a",
+     "cor2": "#f3d02b"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "GUS",
+     "fora": "MTJ",
+     "golos": [
+      4,
+      1
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-27",
+     "casa": "BEL",
+     "fora": "LGC",
+     "golos": [
+      7,
+      0
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-11-15",
+     "casa": "RPB",
+     "fora": "SEI",
+     "golos": [
+      8,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-11",
+     "casa": "MTJ",
+     "fora": "RPB",
+     "golos": [
+      1,
+      10
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-11",
+     "casa": "SEI",
+     "fora": "BEL",
+     "golos": [
+      0,
+      7
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-11-15",
+     "casa": "BAR",
+     "fora": "GUS",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-17",
+     "casa": "BEL",
+     "fora": "MTJ",
+     "golos": [
+      22,
+      0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "LGC",
+     "fora": "SEI",
+     "golos": [
+      6,
+      0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "RPB",
+     "fora": "BAR",
+     "golos": [
+      8,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "GUS",
+     "fora": "RPB",
+     "golos": [
+      1,
+      7
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-01",
+     "casa": "BAR",
+     "fora": "BEL",
+     "golos": [
+      0,
+      8
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-11-29",
+     "casa": "MTJ",
+     "fora": "LGC",
+     "golos": [
+      1,
+      5
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-07",
+     "casa": "BEL",
+     "fora": "GUS",
+     "golos": [
+      7,
+      0
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "LGC",
+     "fora": "BAR",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "SEI",
+     "fora": "MTJ",
+     "golos": [
+      4,
+      1
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "GUS",
+     "fora": "LGC",
+     "golos": [
+      0,
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "BAR",
+     "fora": "SEI",
+     "golos": [
+      2,
+      2
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-22",
+     "casa": "RPB",
+     "fora": "BEL",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "MTJ",
+     "fora": "BAR",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "SEI",
+     "fora": "GUS",
+     "golos": [
+      3,
+      2
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-06",
+     "casa": "LGC",
+     "fora": "RPB",
+     "golos": [
+      0,
+      1
+     ]
+    }
+   ],
+   "marcados": []
   }
- ]
+ ],
+ "fase3": {
+  "id": "fiv2",
+  "nivel": "IV Divisão",
+  "norte": {
+   "equipas": [
+    "ESP",
+    "PDA",
+    "MOR",
+    "AGN",
+    "PAC",
+    "MRC",
+    "PEN",
+    "LOB"
+   ],
+   "jogos": [
+    [
+     "2026-12-20",
+     "LOB",
+     "PAC",
+     [
+      1,
+      3
+     ],
+     1
+    ],
+    [
+     "2026-12-20",
+     "MRC",
+     "PDA",
+     [
+      2,
+      1
+     ],
+     1
+    ],
+    [
+     "2026-12-20",
+     "AGN",
+     "ESP",
+     [
+      0,
+      2
+     ],
+     1
+    ],
+    [
+     "2026-12-20",
+     "PEN",
+     "MOR",
+     [
+      1,
+      4
+     ],
+     1
+    ],
+    [
+     "2027-01-09",
+     "ESP",
+     "MRC",
+     null,
+     2
+    ]
+   ],
+   "texto": "Série Norte: oito equipas, a partir de 20 de dezembro. O vencedor vai à final com o da Série Sul, que decide o campeão. O número de voltas e o calendário completo estão por confirmar."
+  },
+  "sul": {
+   "equipas": [
+    "LOU",
+    "ILH",
+    "CAD",
+    "CPI",
+    "LPS",
+    "BEL",
+    "ADF",
+    "RPB"
+   ],
+   "jogos": [
+    [
+     "2026-12-20",
+     "BEL",
+     "CPI",
+     [
+      3,
+      0
+     ],
+     1
+    ],
+    [
+     "2026-12-20",
+     "CAD",
+     "ILH",
+     [
+      1,
+      0
+     ],
+     1
+    ],
+    [
+     "2026-12-20",
+     "LOU",
+     "LPS",
+     [
+      0,
+      1
+     ],
+     1
+    ],
+    [
+     "2027-01-24",
+     "ADF",
+     "RPB",
+     null,
+     1
+    ]
+   ],
+   "texto": "Série Sul: oito equipas, a partir de 20 de dezembro. O vencedor vai à final com o da Série Norte, que decide o campeão. O número de voltas e o calendário completo estão por confirmar."
+  }
+ }
 }

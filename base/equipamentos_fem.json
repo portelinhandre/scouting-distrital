@@ -904,5 +904,62 @@
   ],
   "marca": "DK Sportswear",
   "equip_nota": "Fonte: fotografia da equipa feminina no site do clube, novembro de 2026."
+ },
+ "MOR": {
+  "kit": "S23-MOR"
+ },
+ "RAB": {
+  "kit": "S23-RIO"
+ },
+ "PAC": {
+  "kit": "NAC-PAC"
+ },
+ "FRE": {
+  "kit": "S29-FRE"
+ },
+ "MRC": {
+  "kit": "NAC-MCO"
+ },
+ "PEN": {
+  "kit": "S23-PEN"
+ },
+ "BOA": {
+  "kit": "S27-BOA"
+ },
+ "LOU": {
+  "kit": "S29-LOU"
+ },
+ "ACV": {
+  "kit": "S23-ACV"
+ },
+ "MAL": {
+  "kit": "NAC-MAL"
+ },
+ "CPI": {
+  "kit": "S19-CPI"
+ },
+ "AMA": {
+  "kit": "S23-AMA"
+ },
+ "BEL": {
+  "kit": "NAC-BEL"
+ },
+ "LGC": {
+  "kit": "NAC-LUS"
+ },
+ "SEI": {
+  "kit": "SEI"
+ },
+ "BAR": {
+  "kit": "BAR"
+ },
+ "MTJ": {
+  "kit": "CMO"
+ },
+ "ALV": {
+  "kit": "NAC-ALB"
+ },
+ "STC": {
+  "kit": "NAC-SCB"
  }
 }

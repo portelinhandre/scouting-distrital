@@ -5851,6 +5851,404 @@ null,
 "golos_omitidos": 0,
 "parcial": false,
 "fonte": "site da UD Leiria e fichas de jogo da época 2026/27"
+},
+"ESP": {
+"j": [
+[
+"Daniela Silva",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Carolina Loureiro",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"MOR": {
+"j": [
+[
+"Ana Monteiro",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Joana Cunha",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "site do clube e fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"AGN": {
+"j": [
+[
+"Beatriz Fernandes",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Catarina Machado",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Filipa",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Lara Salgado",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"PAC": {
+"j": [
+[
+"Márcia Santos",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Beatriz Melo",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Marta Barbosa",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Matilde Ferreira",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Bruna Silva",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Araújo",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"MRC": {
+"j": [
+[
+"Raquel Santos",
+null,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Morais",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"PEN": {
+"j": [
+[
+"Bruna Oliveira",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Raquel Pinheiro",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Diana Mota",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Flávia Moreira",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Leninha",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"LOB": {
+"j": [
+[
+"Rita Santos",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"LOU": {
+"j": [
+[
+"Rosa Silva",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Dias",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"ILH": {
+"j": [
+[
+"Carolina Gil",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Tatiana Gomes",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"BEL": {
+"j": [
+[
+"Mafalda Nogueira",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Vitória Morais",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Gabi Tavares",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Luana Ferreira",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"CPI": {
+"j": [
+[
+"Déh",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
 }
 },
 "marcadores": {
