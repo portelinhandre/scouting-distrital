@@ -1828,13 +1828,13 @@
     },
     {
      "t": "MAR",
-     "j": 10,
+     "j": 11,
      "v": 6,
-     "e": 3,
+     "e": 4,
      "d": 1,
-     "gm": 20,
-     "gs": 12,
-     "pts": 21
+     "gm": 22,
+     "gs": 14,
+     "pts": 22
     },
     {
      "t": "MRZ",
@@ -1848,13 +1848,13 @@
     },
     {
      "t": "ACA",
-     "j": 10,
+     "j": 11,
      "v": 4,
-     "e": 3,
+     "e": 4,
      "d": 3,
-     "gm": 16,
-     "gs": 15,
-     "pts": 15
+     "gm": 18,
+     "gs": 17,
+     "pts": 16
     },
     {
      "t": "CAR",
@@ -2572,10 +2572,20 @@
       1
      ],
      "data": null
+    },
+    {
+     "j": 11,
+     "casa": "ACA",
+     "fora": "MAR",
+     "golos": [
+      2,
+      2
+     ],
+     "data": null
     }
    ],
    "zona": "Os dois primeiros passam ao apuramento de campeão. O Sporting CP B ganhou a série, mas não segue: só podem seguir três equipas B, e havia quatro em lugar de apuramento. Entrou a Académica de Santarém, 3.ª.",
-   "nota": "De Académica SF–Marítimo (11.ª) só se sabe que o Marítimo não ganhou, por ter ficado atrás da Académica de Santarém; por isso, as duas aparecem com 10 jogos."
+   "nota": ""
   },
   {
    "id": "s27d",
