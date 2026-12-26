@@ -38,10 +38,12 @@ def leitura(L,x,rk):
         u=sorted(C,key=lambda y:(y['data'],y['j']))[-5:];p=ps(u);tx=f"Últimos cinco jogos: {pl(p,'ponto','pontos') if p else 'nenhum ponto'}, golos {sum(m(y)[0] for y in u)}–{sum(m(y)[1] for y in u)}."
         (V if p>=10 else W if p<=4 else []).append(tx)
     return V[:5],W[:5]
-F=B['fase'];TX=dict(campeao='Os seis primeiros da 1.ª fase, a duas voltas, em 10 jornadas, de 9 de janeiro a 1 de maio. Só se conhece o calendário do FC Porto; o resto está por confirmar.',manutencao='Os seis últimos da 1.ª fase, a duas voltas. O calendário está quase todo por confirmar.')
+F=B['fase'];F2=B.get('fase2')
+# Com "final", a tabela publicada é a do fim da fase: confere as contas da série. "emb" aponta para um emblema já existente (0 = só a sigla) e "kit" para a equipa sénior com equipamentos.
+TX=dict(campeao='Os seis primeiros da 1.ª fase, a duas voltas, em 10 jornadas, de 9 de janeiro a 1 de maio. Só se conhece o calendário do FC Porto; o resto está por confirmar.',manutencao='Os seis últimos da 1.ª fase, a duas voltas. O calendário está quase todo por confirmar.')
 for S in B['provas']:
-    K=lambda t:S['k']+'-'+t;nm={t:x for t,*x in S['equipas']};G=S['jogos'];P=S.get('tabela');n=len(nm);H={t:[] for t in nm};X={t:[] for t in nm}
-    erros+=[f'falta o emblema FEM-{t}' for t in nm if not os.path.exists(os.path.join(R,'emblemas','FEM-'+t+'.png'))]
+    K=lambda t:S['k']+'-'+t;nm={t:x for t,*x in S['equipas']};G=S['jogos'];P=S.get('tabela');fi=S.get('final');n=len(nm);em={t:S.get('emb',{}).get(t,'FEM-'+t) for t in nm};H={t:[] for t in nm};X={t:[] for t in nm}
+    erros+=[f'falta o emblema {em[t]}' for t in nm if em[t] and not os.path.exists(os.path.join(R,'emblemas',em[t]+'.png'))]
     erros+=[f'equipa técnica de equipa desconhecida: {t}' for t in S['tecnica'] if t not in nm]
     vis=set()
     for g in G:
@@ -67,9 +69,14 @@ for S in B['provas']:
         for t,x in P['reg'].items():
             C=[y for y in H[t] if y['r']]
             if x['pts']!=3*x['v']+x['e'] or x['j']!=x['v']+x['e']+x['d'] or any(sum(y['r']==r for y in C)>x[k] for r,k in(('V','v'),('E','e'),('D','d'))): erros.append(f'registo publicado não bate: {t}')
+        if fi:
+            Z=lambda k:sum(x[k] for x in REG.values())
+            if Z('gm')!=Z('gs') or Z('v')!=Z('d') or Z('e')%2 or any(None in x.values() for x in REG.values()): erros.append(f"{S['id']}: as contas da série não batem")
+            if [REG[t]['pts'] for t in ordem]!=sorted((REG[t]['pts'] for t in nm),reverse=True): erros.append(f"{S['id']}: lugares fora da ordem dos pontos")
+            if any((t in F2['campeao']+F2['manutencao'])!=(LUG[t]<=S['apuram']) for t in nm): erros.append(f"{S['id']}: apurados não batem com a 2.ª fase")
     AT=lambda t:1+sum(y['gm']>REG[t]['gm'] for y in REG.values());DF=lambda t:1+sum(y['gs']<REG[t]['gs'] for y in REG.values());EQ={}
     for t in ordem:
-        x=REG[t];L=sorted(H[t],key=lambda y:(y['data'] or '9',y['j'] or 99));V,W=leitura(L,x,None if P else (AT(t),DF(t),n)) if x['j'] else (['Por confirmar: faltam resultados desta equipa.'],)*2;cc=sum(bool(y['r']) for y in L)
+        x=REG[t];L=sorted(H[t],key=lambda y:(y['data'] or '9',y['j'] or 99));V,W=leitura(L,x,None if P and not fi else (AT(t),DF(t),n)) if x['j'] else (['Por confirmar: faltam resultados desta equipa.'],)*2;cc=sum(bool(y['r']) for y in L)
         u=[y['r'] for y in L if y['data']][-5:];f3={}
         if not P:
             ca=t in F['campeao'];gr=F['campeao'] if ca else F['manutencao'];jf=[q for q in F['jc' if ca else 'jm'] if t in q[1:3]]
@@ -77,13 +84,24 @@ for S in B['provas']:
             f3=dict(f3=dict(fase='campeao' if ca else 'manut',serie=None,adv=[K(a) for a in gr if a!=t],jogos=[jg(q) for q in jf]))
             tf=tab(gr,[(q[1],q[2],q[3]) for q in F['jc' if ca else 'jm'] if q[3]]);z=next(dict(y,pos=i) for i,y in enumerate(tf,1) if y['t']==t)
             if z['j']: f3['f3']['reg']=z
-        EQ[K(t)]=dict(sig=t,emblema=True,nome=nm[t][0],curto=nm[t][1],cor=nm[t][2],cor2=nm[t][3],pos=LUG[t],reg={c:x[c] for c in('j','v','e','d','gm','gs','pts')},agora=None,forma=u if len(u)==5 and all(u) else [],fortes=V,vigiar=W,res=L,conhecidos=cc,proximos=sorted(X[t],key=lambda y:y['data']),distancia=None,tecnica=[dict(nome=a,funcao=f) for a,f in S['tecnica'].get(t,[])],**f3,**({'nota':S['notas'][t]} if t in S['notas'] else {}),**({'kit':'FEM-'+t} if t in KIT else {}))
+        if fi and t in F2['campeao']+F2['manutencao']:
+            no=t in F2['campeao'];gr=F2['campeao' if no else 'manutencao'];f3=dict(f3=dict(fase='campeao' if no else 'manut',serie=None,adv=[K(a) for a in gr if a!=t],jogos=[dict(j=q[4],data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3]) for q in F2['jc' if no else 'jm'] if t in q[1:3]]))
+        kt_=S.get('kit',{}).get(t) or ('FEM-'+t if t in KIT else None)
+        EQ[K(t)]=dict(sig=t,emblema=True if em[t]=='FEM-'+t else em[t] or False,nome=nm[t][0],curto=nm[t][1],cor=nm[t][2],cor2=nm[t][3],pos=LUG[t],reg={c:x[c] for c in('j','v','e','d','gm','gs','pts')},agora=None,forma=u if len(u)==5 and all(u) else [],fortes=V,vigiar=W,res=L,conhecidos=cc,proximos=sorted(X[t],key=lambda y:y['data']),distancia=None,tecnica=[dict(nome=a,funcao=f) for a,f in S['tecnica'].get(t,[])],**f3,**({'nota':S['notas'][t]} if t in S['notas'] else {}),**({'kit':kt_} if kt_ else {}),**(dict(ratq=AT(t),rdef=DF(t)) if fi else {}))
     jg=lambda g:dict(j=g['j'],data=g['data'],casa=K(g['casa']),fora=K(g['fora']),golos=g['golos'],hora=g.get('hora'));FE_=[g for g in G if g['golos'] and g['data']];fut=sorted((g for g in G if g['data'] and g['data']>=hoje and not g['golos']),key=lambda g:g['data'])
     ul=sorted((g for g in FE_ if g['j']>=jor-1),key=lambda g:(-g['j'],g['data'])) if not P else sorted(FE_,key=lambda g:(g['data'],g['j'] or 0),reverse=True)[:12]
-    out.append(dict(id=S['id'],**({} if P else dict(f3=F['id'],fase=True)),simples=True,fem=True,jovem=True,nivel='Formação',fim=not P,parcial=True,inc=bool(P),prova=S['prova'],curto=S['curto'],assoc='FPF, futebol feminino',escalao=S['escalao'],jornada=jor,apuram=S['apuram'],zona=S['zona'],aviso=S['aviso'],ordem=[K(t) for t in ordem],equipas=EQ,jogos={},ultimos=[jg(g) for g in ul],proxima=[jg(g) for g in fut if g['data']==fut[0]['data']] if P and fut else [],marcadores=[]))
+    out.append(dict(id=S['id'],**(dict(f3=F2['id'],fase=True,final=True) if fi else {} if P else dict(f3=F['id'],fase=True)),simples=True,fem=True,jovem=True,nivel='Formação',fim=not P,parcial=True,inc=bool(P),prova=S['prova'],curto=S['curto'],assoc='FPF, futebol feminino',escalao=S['escalao'],jornada=jor,apuram=S['apuram'],zona=S['zona'],aviso=S['aviso'],ordem=[K(t) for t in ordem],equipas=EQ,jogos={},ultimos=[jg(g) for g in ul],proxima=[jg(g) for g in fut if g['data']==fut[0]['data']] if P and fut else [],marcadores=[]))
     print(S['id'],len(FE_),'resultados;',' '.join(ordem))
 if erros: print('ERRO:','\n'.join(erros));sys.exit(1)
 S=B['provas'][0];K=lambda t:S['k']+'-'+t;nm={t:x for t,*x in S['equipas']};lug={t:out[0]['equipas'][K(t)]['pos'] for t in nm};jg=lambda q:dict(j=q[4],data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3]);kt=lambda T:[dict(x,t=K(x['t'])) for x in T];tf=lambda k,j:kt(tab(F[k],[(q[1],q[2],q[3]) for q in F[j] if q[3]]))
 f3=dict(id=F['id'],fem=True,nivel='Formação',escalao='Sub-19',nome=F['nome'],curto='Sub-19, 2.ª fase',titulo='Liga Feminina Sub-19: 2.ª\u00a0fase',lead='Os seis primeiros discutem o título; os outros seis, a manutenção.',tc='Apuramento de campeão',tm='Manutenção e descida',resumo='Apuramento de campeão, a partir de 9 de janeiro',eq={K(t):dict(nome=x[0],curto=x[1],sig=t,emblema=True,serie='única',leg=f'{lug[t]}.º na 1.ª fase') for t,x in nm.items()},
   campeao=dict(texto=TX['campeao'],inicio='2027-01-09',tabela=tf('campeao','jc'),jogos=[jg(q) for q in F['jc']]),manutencao=dict(texto=TX['manutencao'],inicio='2027-01-09',equipas=[K(t) for t in F['manutencao']],series=[dict(nome='',tabela=tf('manutencao','jm'))],jogos=[jg(q) for q in F['jm']]))
+f3=[f3]
+if F2:
+    Q=F2['campeao']+F2['manutencao'];W={t:(o,o['equipas']['F29-'+t]) for o in out for t in Q if 'F29-'+t in o['equipas']};K=lambda t:'F29-'+t
+    if set(W)!=set(Q): print('ERRO: apurados sem série',set(Q)-set(W));sys.exit(1)
+    f3.append(dict(id=F2['id'],fem=True,nivel='Formação',escalao='Sub-19',nome=F2['nome'],curto='Sub-19 II, 2.ª fase',titulo='II Divisão Feminina Sub-19: 2.ª\u00a0fase',lead='As duas primeiras de cada série e as duas melhores terceiras, em duas séries de oito.',tc='Série Norte',tm='Série Sul',resumo='Séries Norte e Sul, 16 equipas',
+      eq={K(t):dict(nome=e['nome'],curto=e['curto'],sig=t,emblema=e['emblema'],serie=o['id'][-1].upper(),leg=f"{e['pos']}.º na Série {o['id'][-1].upper()}") for t,(o,e) in W.items()},
+      campeao=dict(texto='Oito equipas, a duas voltas, em 14 jornadas, desde 5 de dezembro. O Valadares Gaia ganhou ao Rio Ave na 1.ª jornada, por um resultado que falta confirmar. Como faltam resultados, ainda não há tabela.',inicio='2026-12-05',tabela=[],equipas=[K(t) for t in F2['campeao']],jogos=[jg(q) for q in F2['jc']]),
+      manutencao=dict(texto='Oito equipas, a duas voltas, em 14 jornadas, desde 5 de dezembro. Os Vidreiros e o Atlético Ouriense ganharam na 1.ª jornada, por resultados que faltam confirmar, e o 1–1 do Casa Pia–Tondela sai das contas das duas equipas. Como faltam resultados, ainda não há tabela.',inicio='2026-12-05',equipas=[K(t) for t in F2['manutencao']],series=[],jogos=[jg(q) for q in F2['jm']])))
 json.dump(dict(atualizado=hoje,provas=out,fase3=f3),open(os.path.join(R,'femjovem.json'),'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'));print('escrito')

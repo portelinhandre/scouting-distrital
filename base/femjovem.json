@@ -1286,6 +1286,1944 @@
      ]
     ]
    }
+  },
+  {
+   "id": "f29a",
+   "k": "F29",
+   "prova": "II Divisão Feminina Sub-19, Série A",
+   "curto": "Sub-19 II, A",
+   "escalao": "Sub-19",
+   "jornadas": 9,
+   "apuram": 2,
+   "final": true,
+   "equipas": [
+    [
+     "BRAB",
+     "SC Braga B",
+     "Braga B",
+     "#96141d",
+     "#f2c230"
+    ],
+    [
+     "VSCB",
+     "Vitória SC B",
+     "Vitória SC B",
+     "#1b1d1f",
+     "#e3c26b"
+    ],
+    [
+     "GIL",
+     "Gil Vicente FC",
+     "Gil Vicente",
+     "#1a4aa0",
+     "#e0303a"
+    ],
+    [
+     "MIR",
+     "SC Mirandela",
+     "Mirandela",
+     "#1b1d1f",
+     "#c4282f"
+    ],
+    [
+     "AGN",
+     "GCD Águias Negras de Tabuadelo",
+     "Águias Negras",
+     "#1c1a14",
+     "#e0a72a"
+    ],
+    [
+     "RON",
+     "CCD Desportivo de Ronfe",
+     "Ronfe",
+     "#17171a",
+     "#ffffff"
+    ],
+    [
+     "FIN",
+     "Escola de Futebol Fintas",
+     "EF Fintas",
+     "#0c3f48",
+     "#ffc53d"
+    ],
+    [
+     "OL2",
+     "AD Oliveirense 1952",
+     "AD Oliveirense",
+     "#a81a1f",
+     "#f2d21c"
+    ]
+   ],
+   "emb": {
+    "VSCB": "FEM-VSC",
+    "MIR": "S2-MIR",
+    "FIN": 0
+   },
+   "kit": {
+    "VSCB": "FEM-VSC"
+   },
+   "jogos": [
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "BRAB",
+     "fora": "MIR",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "RON",
+     "fora": "BRAB",
+     "golos": [
+      0,
+      17
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "MIR",
+     "fora": "OL2",
+     "golos": [
+      5,
+      0
+     ]
+    }
+   ],
+   "tabela": {
+    "jornada": 9,
+    "lugar": {
+     "BRAB": 1,
+     "VSCB": 2,
+     "GIL": 3,
+     "MIR": 4,
+     "AGN": 5,
+     "RON": 6,
+     "FIN": 7,
+     "OL2": 8
+    },
+    "reg": {
+     "BRAB": {
+      "j": 7,
+      "v": 7,
+      "e": 0,
+      "d": 0,
+      "gm": 75,
+      "gs": 0,
+      "pts": 21
+     },
+     "VSCB": {
+      "j": 7,
+      "v": 5,
+      "e": 1,
+      "d": 1,
+      "gm": 57,
+      "gs": 11,
+      "pts": 16
+     },
+     "GIL": {
+      "j": 7,
+      "v": 5,
+      "e": 0,
+      "d": 2,
+      "gm": 24,
+      "gs": 10,
+      "pts": 15
+     },
+     "MIR": {
+      "j": 7,
+      "v": 4,
+      "e": 1,
+      "d": 2,
+      "gm": 24,
+      "gs": 10,
+      "pts": 13
+     },
+     "AGN": {
+      "j": 7,
+      "v": 3,
+      "e": 0,
+      "d": 4,
+      "gm": 7,
+      "gs": 48,
+      "pts": 9
+     },
+     "RON": {
+      "j": 7,
+      "v": 2,
+      "e": 0,
+      "d": 5,
+      "gm": 10,
+      "gs": 42,
+      "pts": 6
+     },
+     "FIN": {
+      "j": 7,
+      "v": 0,
+      "e": 1,
+      "d": 6,
+      "gm": 2,
+      "gs": 35,
+      "pts": 1
+     },
+     "OL2": {
+      "j": 7,
+      "v": 0,
+      "e": 1,
+      "d": 6,
+      "gm": 1,
+      "gs": 44,
+      "pts": 1
+     }
+    }
+   },
+   "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
+   "aviso": "O FC Ferreirense desistiu, por isso cada equipa fez sete jogos. A tabela é a publicada no fim da 1.ª fase; dos jogos só se conhece uma parte.",
+   "notas": {
+    "GIL": "Segue para a Taça Nacional Feminina Sub-19.",
+    "MIR": "Segue para a Taça Nacional Feminina Sub-19.",
+    "AGN": "Segue para a Taça Nacional Feminina Sub-19.",
+    "RON": "Segue para a Taça Nacional Feminina Sub-19.",
+    "FIN": "Segue para a Taça Nacional Feminina Sub-19.",
+    "OL2": "Segue para a Taça Nacional Feminina Sub-19."
+   },
+   "tecnica": {}
+  },
+  {
+   "id": "f29b",
+   "k": "F29",
+   "prova": "II Divisão Feminina Sub-19, Série B",
+   "curto": "Sub-19 II, B",
+   "escalao": "Sub-19",
+   "jornadas": 9,
+   "apuram": 2,
+   "final": true,
+   "equipas": [
+    [
+     "RIO",
+     "Rio Ave FC",
+     "Rio Ave",
+     "#0b5e3c",
+     "#f2c230"
+    ],
+    [
+     "LXS",
+     "Leixões SC",
+     "Leixões",
+     "#a81a20",
+     "#ffffff"
+    ],
+    [
+     "PAC",
+     "FC Paços de Ferreira",
+     "Paços de Ferreira",
+     "#0d6638",
+     "#f5d51d"
+    ],
+    [
+     "NOG",
+     "União Nogueirense FC",
+     "U. Nogueirense",
+     "#1b2f7c",
+     "#d02c36"
+    ],
+    [
+     "ALN",
+     "GD Aldeia Nova",
+     "Aldeia Nova",
+     "#54407a",
+     "#fbe80c"
+    ],
+    [
+     "FAMB",
+     "FC Famalicão B",
+     "Famalicão B",
+     "#173a56",
+     "#f2c230"
+    ],
+    [
+     "ALF",
+     "AC Alfenense",
+     "Alfenense",
+     "#17171a",
+     "#d2222a"
+    ],
+    [
+     "ERM",
+     "Ermesinde SC 1936",
+     "Ermesinde",
+     "#0f6a41",
+     "#ffffff"
+    ],
+    [
+     "SRO",
+     "FC São Romão",
+     "São Romão",
+     "#a81a1f",
+     "#ffffff"
+    ]
+   ],
+   "emb": {
+    "FAMB": "FEM-FAM"
+   },
+   "kit": {
+    "FAMB": "FEM-FAM"
+   },
+   "jogos": [
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "PAC",
+     "fora": "ERM",
+     "golos": [
+      5,
+      1
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "RIO",
+     "fora": "FAMB",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "ALF",
+     "fora": "PAC",
+     "golos": [
+      0,
+      3
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "SRO",
+     "fora": "ALN",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "NOG",
+     "fora": "LXS",
+     "golos": [
+      1,
+      1
+     ]
+    }
+   ],
+   "tabela": {
+    "jornada": 9,
+    "lugar": {
+     "RIO": 1,
+     "LXS": 2,
+     "PAC": 3,
+     "NOG": 4,
+     "ALN": 5,
+     "FAMB": 6,
+     "ALF": 7,
+     "ERM": 8,
+     "SRO": 9
+    },
+    "reg": {
+     "RIO": {
+      "j": 8,
+      "v": 6,
+      "e": 2,
+      "d": 0,
+      "gm": 24,
+      "gs": 3,
+      "pts": 20
+     },
+     "LXS": {
+      "j": 8,
+      "v": 5,
+      "e": 2,
+      "d": 1,
+      "gm": 26,
+      "gs": 5,
+      "pts": 17
+     },
+     "PAC": {
+      "j": 8,
+      "v": 4,
+      "e": 2,
+      "d": 2,
+      "gm": 19,
+      "gs": 9,
+      "pts": 14
+     },
+     "NOG": {
+      "j": 8,
+      "v": 4,
+      "e": 2,
+      "d": 2,
+      "gm": 18,
+      "gs": 11,
+      "pts": 14
+     },
+     "ALN": {
+      "j": 8,
+      "v": 4,
+      "e": 0,
+      "d": 4,
+      "gm": 9,
+      "gs": 18,
+      "pts": 12
+     },
+     "FAMB": {
+      "j": 8,
+      "v": 4,
+      "e": 0,
+      "d": 4,
+      "gm": 12,
+      "gs": 10,
+      "pts": 12
+     },
+     "ALF": {
+      "j": 8,
+      "v": 2,
+      "e": 1,
+      "d": 5,
+      "gm": 7,
+      "gs": 23,
+      "pts": 7
+     },
+     "ERM": {
+      "j": 8,
+      "v": 2,
+      "e": 0,
+      "d": 6,
+      "gm": 5,
+      "gs": 21,
+      "pts": 6
+     },
+     "SRO": {
+      "j": 8,
+      "v": 0,
+      "e": 1,
+      "d": 7,
+      "gm": 4,
+      "gs": 24,
+      "pts": 1
+     }
+    }
+   },
+   "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
+   "aviso": "A tabela é a publicada no fim da 1.ª fase; dos jogos só se conhece uma parte.",
+   "notas": {
+    "PAC": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Ermesinde, fora, a 9 de janeiro.",
+    "NOG": "Segue para a Taça Nacional Feminina Sub-19.",
+    "ALN": "Segue para a Taça Nacional Feminina Sub-19.",
+    "FAMB": "Segue para a Taça Nacional Feminina Sub-19.",
+    "ALF": "Segue para a Taça Nacional Feminina Sub-19.",
+    "ERM": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Paços de Ferreira, em casa, a 9 de janeiro.",
+    "SRO": "Segue para a Taça Nacional Feminina Sub-19."
+   },
+   "tecnica": {}
+  },
+  {
+   "id": "f29c",
+   "k": "F29",
+   "prova": "II Divisão Feminina Sub-19, Série C",
+   "curto": "Sub-19 II, C",
+   "escalao": "Sub-19",
+   "jornadas": 9,
+   "apuram": 3,
+   "final": true,
+   "equipas": [
+    [
+     "VAL",
+     "Valadares Gaia FC",
+     "Valadares Gaia",
+     "#123f86",
+     "#ffd400"
+    ],
+    [
+     "HER",
+     "AJEF Hernâni Gonçalves",
+     "Hernâni Gonçalves",
+     "#3a3a3d",
+     "#ee7d22"
+    ],
+    [
+     "ALBB",
+     "Clube de Albergaria B",
+     "Albergaria B",
+     "#2b1b1e",
+     "#e61923"
+    ],
+    [
+     "SAM",
+     "UD Sampedrense",
+     "Sampedrense",
+     "#17171a",
+     "#ffffff"
+    ],
+    [
+     "BOA",
+     "Boavista FC",
+     "Boavista",
+     "#17171a",
+     "#ffffff"
+    ],
+    [
+     "ARG",
+     "AD Argoncilhe",
+     "Argoncilhe",
+     "#17171a",
+     "#ffffff"
+    ],
+    [
+     "OLI",
+     "UD Oliveirense",
+     "UD Oliveirense",
+     "#b5121b",
+     "#1b1b1b"
+    ],
+    [
+     "SAJ",
+     "AD Sanjoanense",
+     "Sanjoanense",
+     "#0d0d0d",
+     "#f5b921"
+    ],
+    [
+     "TER",
+     "FC Termas de São Vicente 2020",
+     "Termas São Vicente",
+     "#1b3d9a",
+     "#ffffff"
+    ]
+   ],
+   "emb": {
+    "ALBB": "FEM-ALB",
+    "OLI": "NAC-OLI",
+    "SAJ": "NAC-SAJ"
+   },
+   "kit": {
+    "ALBB": "FEM-ALB",
+    "OLI": "NAC-OLI",
+    "SAJ": "NAC-SAJ"
+   },
+   "jogos": [
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "SAM",
+     "fora": "HER",
+     "golos": [
+      0,
+      6
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "TER",
+     "fora": "SAM",
+     "golos": [
+      2,
+      3
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "SAM",
+     "fora": "ALBB",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "ARG",
+     "fora": "SAM",
+     "golos": [
+      2,
+      2
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "SAM",
+     "fora": "BOA",
+     "golos": [
+      4,
+      0
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "SAJ",
+     "fora": "SAM",
+     "golos": [
+      0,
+      6
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "OLI",
+     "fora": "BOA",
+     "golos": [
+      0,
+      6
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "TER",
+     "fora": "ALBB",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "VAL",
+     "fora": "SAJ",
+     "golos": [
+      16,
+      0
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "HER",
+     "fora": "ARG",
+     "golos": [
+      11,
+      0
+     ]
+    }
+   ],
+   "tabela": {
+    "jornada": 9,
+    "lugar": {
+     "VAL": 1,
+     "HER": 2,
+     "ALBB": 3,
+     "SAM": 4,
+     "BOA": 5,
+     "ARG": 6,
+     "OLI": 7,
+     "SAJ": 8,
+     "TER": 9
+    },
+    "reg": {
+     "VAL": {
+      "j": 8,
+      "v": 8,
+      "e": 0,
+      "d": 0,
+      "gm": 64,
+      "gs": 1,
+      "pts": 24
+     },
+     "HER": {
+      "j": 8,
+      "v": 6,
+      "e": 1,
+      "d": 1,
+      "gm": 54,
+      "gs": 8,
+      "pts": 19
+     },
+     "ALBB": {
+      "j": 8,
+      "v": 6,
+      "e": 1,
+      "d": 1,
+      "gm": 27,
+      "gs": 7,
+      "pts": 19
+     },
+     "SAM": {
+      "j": 8,
+      "v": 4,
+      "e": 1,
+      "d": 3,
+      "gm": 17,
+      "gs": 17,
+      "pts": 13
+     },
+     "BOA": {
+      "j": 8,
+      "v": 4,
+      "e": 0,
+      "d": 4,
+      "gm": 34,
+      "gs": 17,
+      "pts": 12
+     },
+     "ARG": {
+      "j": 8,
+      "v": 2,
+      "e": 2,
+      "d": 4,
+      "gm": 13,
+      "gs": 41,
+      "pts": 8
+     },
+     "OLI": {
+      "j": 8,
+      "v": 1,
+      "e": 1,
+      "d": 6,
+      "gm": 7,
+      "gs": 28,
+      "pts": 4
+     },
+     "SAJ": {
+      "j": 8,
+      "v": 1,
+      "e": 1,
+      "d": 6,
+      "gm": 6,
+      "gs": 68,
+      "pts": 4
+     },
+     "TER": {
+      "j": 8,
+      "v": 0,
+      "e": 1,
+      "d": 7,
+      "gm": 10,
+      "gs": 45,
+      "pts": 1
+     }
+    }
+   },
+   "zona": "A linha separa as três equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
+   "aviso": "A tabela é a publicada no fim da 1.ª fase; dos jogos só se conhece uma parte.",
+   "notas": {
+    "SAM": "Segue para a Taça Nacional Feminina Sub-19.",
+    "BOA": "Segue para a Taça Nacional Feminina Sub-19.",
+    "ARG": "Segue para a Taça Nacional Feminina Sub-19.",
+    "OLI": "Segue para a Taça Nacional Feminina Sub-19.",
+    "SAJ": "Segue para a Taça Nacional Feminina Sub-19.",
+    "TER": "Segue para a Taça Nacional Feminina Sub-19."
+   },
+   "tecnica": {
+    "BOA": [
+     [
+      "Paulo Miami",
+      "Treinador"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "f29d",
+   "k": "F29",
+   "prova": "II Divisão Feminina Sub-19, Série D",
+   "curto": "Sub-19 II, D",
+   "escalao": "Sub-19",
+   "jornadas": 9,
+   "apuram": 2,
+   "final": true,
+   "equipas": [
+    [
+     "TON",
+     "CD Tondela",
+     "Tondela",
+     "#0f6a3c",
+     "#f2c230"
+    ],
+    [
+     "BEM",
+     "SC Beira-Mar",
+     "Beira-Mar",
+     "#141414",
+     "#f7e000"
+    ],
+    [
+     "ACV",
+     "Académico de Viseu FC",
+     "Académico Viseu",
+     "#17171a",
+     "#ffffff"
+    ],
+    [
+     "NAV",
+     "Naval 1893",
+     "Naval 1893",
+     "#0f6b38",
+     "#ffffff"
+    ],
+    [
+     "ACA",
+     "Académica OAF",
+     "Académica",
+     "#17181a",
+     "#d9dcdf"
+    ],
+    [
+     "JUV",
+     "JuveForce, ADC Ponte de Vagos",
+     "JuveForce",
+     "#1f3d5c",
+     "#f2c230"
+    ],
+    [
+     "UNI",
+     "CF União 1919",
+     "União 1919",
+     "#1b3a8a",
+     "#ffffff"
+    ],
+    [
+     "CAD",
+     "UR Cadima",
+     "Cadima",
+     "#174a8e",
+     "#f3cf3a"
+    ],
+    [
+     "NEG",
+     "NEGE",
+     "NEGE",
+     "#2d5a86",
+     "#f0dc2d"
+    ]
+   ],
+   "emb": {
+    "TON": "S27-TON",
+    "BEM": "NAC-BEI",
+    "NAV": "NAC-NAV",
+    "JUV": 0,
+    "UNI": "S29-UNI"
+   },
+   "kit": {
+    "TON": "S27-TON",
+    "BEM": "NAC-BEI",
+    "NAV": "NAC-NAV"
+   },
+   "jogos": [
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "BEM",
+     "fora": "JUV",
+     "golos": [
+      3,
+      2
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "TON",
+     "fora": "BEM",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "BEM",
+     "fora": "ACA",
+     "golos": [
+      5,
+      1
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "CAD",
+     "fora": "BEM",
+     "golos": [
+      0,
+      9
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "NEG",
+     "fora": "ACA",
+     "golos": [
+      0,
+      6
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "UNI",
+     "fora": "CAD",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "NAV",
+     "fora": "TON",
+     "golos": [
+      1,
+      3
+     ]
+    },
+    {
+     "j": null,
+     "data": "2026-11-28",
+     "casa": "ACV",
+     "fora": "JUV",
+     "golos": [
+      7,
+      1
+     ]
+    }
+   ],
+   "tabela": {
+    "jornada": 9,
+    "lugar": {
+     "TON": 1,
+     "BEM": 2,
+     "ACV": 3,
+     "NAV": 4,
+     "ACA": 5,
+     "JUV": 6,
+     "UNI": 7,
+     "CAD": 8,
+     "NEG": 9
+    },
+    "reg": {
+     "TON": {
+      "j": 8,
+      "v": 8,
+      "e": 0,
+      "d": 0,
+      "gm": 29,
+      "gs": 2,
+      "pts": 24
+     },
+     "BEM": {
+      "j": 8,
+      "v": 7,
+      "e": 0,
+      "d": 1,
+      "gm": 33,
+      "gs": 9,
+      "pts": 21
+     },
+     "ACV": {
+      "j": 8,
+      "v": 5,
+      "e": 0,
+      "d": 3,
+      "gm": 23,
+      "gs": 13,
+      "pts": 15
+     },
+     "NAV": {
+      "j": 8,
+      "v": 4,
+      "e": 1,
+      "d": 3,
+      "gm": 18,
+      "gs": 11,
+      "pts": 13
+     },
+     "ACA": {
+      "j": 8,
+      "v": 3,
+      "e": 3,
+      "d": 2,
+      "gm": 19,
+      "gs": 13,
+      "pts": 12
+     },
+     "JUV": {
+      "j": 8,
+      "v": 3,
+      "e": 1,
+      "d": 4,
+      "gm": 10,
+      "gs": 15,
+      "pts": 10
+     },
+     "UNI": {
+      "j": 8,
+      "v": 1,
+      "e": 1,
+      "d": 6,
+      "gm": 5,
+      "gs": 31,
+      "pts": 4
+     },
+     "CAD": {
+      "j": 8,
+      "v": 1,
+      "e": 1,
+      "d": 6,
+      "gm": 4,
+      "gs": 21,
+      "pts": 4
+     },
+     "NEG": {
+      "j": 8,
+      "v": 0,
+      "e": 1,
+      "d": 7,
+      "gm": 2,
+      "gs": 28,
+      "pts": 1
+     }
+    }
+   },
+   "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
+   "aviso": "A tabela é a publicada no fim da 1.ª fase; dos jogos só se conhece uma parte.",
+   "notas": {
+    "ACV": "Segue para a Taça Nacional Feminina Sub-19.",
+    "NAV": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Bairro do Valongo, a 31 de janeiro.",
+    "ACA": "Segue para a Taça Nacional Feminina Sub-19.",
+    "JUV": "Segue para a Taça Nacional Feminina Sub-19.",
+    "UNI": "Segue para a Taça Nacional Feminina Sub-19.",
+    "CAD": "Segue para a Taça Nacional Feminina Sub-19.",
+    "NEG": "Segue para a Taça Nacional Feminina Sub-19."
+   },
+   "tecnica": {
+    "TON": [
+     [
+      "Thiago Pereira",
+      "Treinador"
+     ],
+     [
+      "Diana Ramos",
+      "Treinadora-adjunta"
+     ],
+     [
+      "Carolina Rei",
+      "Treinadora-adjunta"
+     ],
+     [
+      "Rúben Alfaiate",
+      "Treinador de guarda-redes"
+     ],
+     [
+      "Bruno Gamito",
+      "Preparador físico"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "f29e",
+   "k": "F29",
+   "prova": "II Divisão Feminina Sub-19, Série E",
+   "curto": "Sub-19 II, E",
+   "escalao": "Sub-19",
+   "jornadas": 9,
+   "apuram": 3,
+   "final": true,
+   "equipas": [
+    [
+     "CCM",
+     "Academia CCMI Leiria",
+     "CCMI Leiria",
+     "#12263f",
+     "#5aa9e6"
+    ],
+    [
+     "VID",
+     "GD “Os Vidreiros”",
+     "Vidreiros",
+     "#b8402e",
+     "#ffffff"
+    ],
+    [
+     "OUR",
+     "Clube Atlético Ouriense",
+     "At. Ouriense",
+     "#2b1b1e",
+     "#e01b22"
+    ],
+    [
+     "BVA",
+     "ARC Bairro do Valongo",
+     "Bairro do Valongo",
+     "#0c3f48",
+     "#ffc53d"
+    ],
+    [
+     "VGF",
+     "ADRC Vasco da Gama",
+     "Vasco da Gama (Fátima)",
+     "#17171a",
+     "#d03038"
+    ],
+    [
+     "CDE",
+     "CAD Entroncamento",
+     "CADE",
+     "#0c3f48",
+     "#ffc53d"
+    ],
+    [
+     "ALM",
+     "União FC Almeirim",
+     "U. Almeirim",
+     "#23398f",
+     "#e9d51c"
+    ],
+    [
+     "ILH",
+     "GD Ilha",
+     "GD Ilha",
+     "#0f6d9f",
+     "#e6289a"
+    ],
+    [
+     "ADF",
+     "GDC A-dos-Francos",
+     "A-dos-Francos",
+     "#17171a",
+     "#e2702a"
+    ]
+   ],
+   "emb": {
+    "BVA": 0,
+    "CDE": "S27-CAD"
+   },
+   "kit": {},
+   "jogos": [
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "ADF",
+     "fora": "BVA",
+     "golos": [
+      0,
+      5
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "ALM",
+     "fora": "VGF",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "BVA",
+     "fora": "CDE",
+     "golos": [
+      3,
+      3
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "VID",
+     "fora": "CCM",
+     "golos": [
+      4,
+      3
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "ILH",
+     "fora": "ADF",
+     "golos": [
+      3,
+      0
+     ]
+    }
+   ],
+   "tabela": {
+    "jornada": 9,
+    "lugar": {
+     "CCM": 1,
+     "VID": 2,
+     "OUR": 3,
+     "BVA": 4,
+     "VGF": 5,
+     "CDE": 6,
+     "ALM": 7,
+     "ILH": 8,
+     "ADF": 9
+    },
+    "reg": {
+     "CCM": {
+      "j": 8,
+      "v": 7,
+      "e": 0,
+      "d": 1,
+      "gm": 51,
+      "gs": 11,
+      "pts": 21
+     },
+     "VID": {
+      "j": 8,
+      "v": 7,
+      "e": 0,
+      "d": 1,
+      "gm": 51,
+      "gs": 7,
+      "pts": 21
+     },
+     "OUR": {
+      "j": 8,
+      "v": 7,
+      "e": 0,
+      "d": 1,
+      "gm": 31,
+      "gs": 9,
+      "pts": 21
+     },
+     "BVA": {
+      "j": 8,
+      "v": 4,
+      "e": 1,
+      "d": 3,
+      "gm": 28,
+      "gs": 21,
+      "pts": 13
+     },
+     "VGF": {
+      "j": 8,
+      "v": 3,
+      "e": 1,
+      "d": 4,
+      "gm": 10,
+      "gs": 24,
+      "pts": 10
+     },
+     "CDE": {
+      "j": 8,
+      "v": 2,
+      "e": 2,
+      "d": 4,
+      "gm": 23,
+      "gs": 25,
+      "pts": 8
+     },
+     "ALM": {
+      "j": 8,
+      "v": 2,
+      "e": 1,
+      "d": 5,
+      "gm": 12,
+      "gs": 37,
+      "pts": 7
+     },
+     "ILH": {
+      "j": 8,
+      "v": 1,
+      "e": 0,
+      "d": 7,
+      "gm": 6,
+      "gs": 31,
+      "pts": 3
+     },
+     "ADF": {
+      "j": 8,
+      "v": 0,
+      "e": 1,
+      "d": 7,
+      "gm": 2,
+      "gs": 49,
+      "pts": 1
+     }
+    }
+   },
+   "zona": "A linha separa as três equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
+   "aviso": "A tabela é a publicada no fim da 1.ª fase; dos jogos só se conhece uma parte.",
+   "notas": {
+    "BVA": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com a Naval 1893, a 31 de janeiro.",
+    "VGF": "Segue para a Taça Nacional Feminina Sub-19.",
+    "CDE": "Segue para a Taça Nacional Feminina Sub-19.",
+    "ALM": "Segue para a Taça Nacional Feminina Sub-19.",
+    "ILH": "Segue para a Taça Nacional Feminina Sub-19.",
+    "ADF": "Segue para a Taça Nacional Feminina Sub-19."
+   },
+   "tecnica": {}
+  },
+  {
+   "id": "f29f",
+   "k": "F29",
+   "prova": "II Divisão Feminina Sub-19, Série F",
+   "curto": "Sub-19 II, F",
+   "escalao": "Sub-19",
+   "jornadas": 9,
+   "apuram": 2,
+   "final": true,
+   "equipas": [
+    [
+     "CPI",
+     "Casa Pia AC",
+     "Casa Pia",
+     "#17171a",
+     "#ffffff"
+    ],
+    [
+     "ALV",
+     "FC Alverca",
+     "Alverca",
+     "#1c3a80",
+     "#d62c33"
+    ],
+    [
+     "XAV",
+     "ADRC “Os Xavelhas”",
+     "Xavelhas",
+     "#17171a",
+     "#ffffff"
+    ],
+    [
+     "REAL",
+     "Real SC",
+     "Real SC",
+     "#12407e",
+     "#f2c230"
+    ],
+    [
+     "LPS",
+     "CR Leões de Porto Salvo",
+     "Leões Porto Salvo",
+     "#0f7a3c",
+     "#f2cf2b"
+    ],
+    [
+     "SIN",
+     "SU Sintrense",
+     "Sintrense",
+     "#14408f",
+     "#f2d500"
+    ],
+    [
+     "SMC",
+     "GD Samora Correia",
+     "Samora Correia",
+     "#1f6b2c",
+     "#f2d21c"
+    ],
+    [
+     "NGR",
+     "SRD Negrais",
+     "Negrais",
+     "#1b3d9a",
+     "#d02c36"
+    ]
+   ],
+   "emb": {
+    "SIN": "NAC-SIN"
+   },
+   "kit": {
+    "SIN": "NAC-SIN"
+   },
+   "jogos": [
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "ALV",
+     "fora": "CPI",
+     "golos": [
+      2,
+      3
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "CPI",
+     "fora": "NGR",
+     "golos": [
+      14,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "CPI",
+     "fora": "SMC",
+     "golos": [
+      16,
+      0
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "LPS",
+     "fora": "CPI",
+     "golos": [
+      1,
+      5
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "CPI",
+     "fora": "REAL",
+     "golos": [
+      3,
+      1
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "SMC",
+     "fora": "SIN",
+     "golos": [
+      0,
+      4
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-15",
+     "casa": "XAV",
+     "fora": "CPI",
+     "golos": [
+      1,
+      4
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "SIN",
+     "fora": "LPS",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "SMC",
+     "fora": "NGR",
+     "golos": [
+      8,
+      0
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-22",
+     "casa": "REAL",
+     "fora": "XAV",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-22",
+     "casa": "LPS",
+     "fora": "ALV",
+     "golos": [
+      1,
+      4
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-28",
+     "casa": "CPI",
+     "fora": "SIN",
+     "golos": [
+      7,
+      0
+     ]
+    }
+   ],
+   "tabela": {
+    "jornada": 9,
+    "lugar": {
+     "CPI": 1,
+     "ALV": 2,
+     "XAV": 3,
+     "REAL": 4,
+     "LPS": 5,
+     "SIN": 6,
+     "SMC": 7,
+     "NGR": 8
+    },
+    "reg": {
+     "CPI": {
+      "j": 7,
+      "v": 7,
+      "e": 0,
+      "d": 0,
+      "gm": 52,
+      "gs": 5,
+      "pts": 21
+     },
+     "ALV": {
+      "j": 7,
+      "v": 6,
+      "e": 0,
+      "d": 1,
+      "gm": 48,
+      "gs": 9,
+      "pts": 18
+     },
+     "XAV": {
+      "j": 7,
+      "v": 4,
+      "e": 0,
+      "d": 3,
+      "gm": 17,
+      "gs": 9,
+      "pts": 12
+     },
+     "REAL": {
+      "j": 7,
+      "v": 3,
+      "e": 1,
+      "d": 3,
+      "gm": 12,
+      "gs": 11,
+      "pts": 10
+     },
+     "LPS": {
+      "j": 7,
+      "v": 2,
+      "e": 1,
+      "d": 4,
+      "gm": 12,
+      "gs": 16,
+      "pts": 7
+     },
+     "SIN": {
+      "j": 7,
+      "v": 2,
+      "e": 1,
+      "d": 4,
+      "gm": 17,
+      "gs": 15,
+      "pts": 7
+     },
+     "SMC": {
+      "j": 7,
+      "v": 2,
+      "e": 1,
+      "d": 4,
+      "gm": 12,
+      "gs": 37,
+      "pts": 7
+     },
+     "NGR": {
+      "j": 7,
+      "v": 0,
+      "e": 0,
+      "d": 7,
+      "gm": 1,
+      "gs": 69,
+      "pts": 0
+     }
+    }
+   },
+   "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
+   "aviso": "O Calipolense desistiu, por isso cada equipa fez sete jogos. A tabela é a publicada no fim da 1.ª fase; dos jogos só se conhece uma parte.",
+   "notas": {
+    "XAV": "Segue para a Taça Nacional Feminina Sub-19.",
+    "REAL": "Segue para a Taça Nacional Feminina Sub-19.",
+    "LPS": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Sintrense, em casa, a 9 de janeiro.",
+    "SIN": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Leões Porto Salvo, fora, a 9 de janeiro. O jogo com o Casa Pia aparece com 7–0 na FPF e com 4–0 noutra fonte; ficou o da FPF, que bate com a tabela.",
+    "SMC": "Segue para a Taça Nacional Feminina Sub-19.",
+    "NGR": "Segue para a Taça Nacional Feminina Sub-19."
+   },
+   "tecnica": {}
+  },
+  {
+   "id": "f29g",
+   "k": "F29",
+   "prova": "II Divisão Feminina Sub-19, Série G",
+   "curto": "Sub-19 II, G",
+   "escalao": "Sub-19",
+   "jornadas": 9,
+   "apuram": 2,
+   "final": true,
+   "equipas": [
+    [
+     "AMO",
+     "Amora FC",
+     "Amora",
+     "#1424c8",
+     "#ffffff"
+    ],
+    [
+     "FER",
+     "FC Ferreiras",
+     "Ferreiras",
+     "#17448c",
+     "#f0dc1e"
+    ],
+    [
+     "EST",
+     "GD Estoril Praia",
+     "Estoril Praia",
+     "#17548f",
+     "#f5c81e"
+    ],
+    [
+     "BEJ",
+     "CD Beja",
+     "CD Beja",
+     "#17171a",
+     "#d2222a"
+    ],
+    [
+     "SEI",
+     "Seixal Clube 1925",
+     "Seixal 1925",
+     "#1c2f78",
+     "#d2262d"
+    ],
+    [
+     "ARM",
+     "CF “Os Armacenenses”",
+     "Armacenenses",
+     "#1b2f7c",
+     "#d02c36"
+    ],
+    [
+     "GUI",
+     "Guia FC",
+     "Guia",
+     "#0b6b3a",
+     "#ffffff"
+    ],
+    [
+     "ESA",
+     "Estrela de Santo André ACRD",
+     "Estrela S. André",
+     "#0c3f48",
+     "#ffc53d"
+    ],
+    [
+     "MOI",
+     "UFC Moitense",
+     "Moitense",
+     "#08703a",
+     "#c8202c"
+    ]
+   ],
+   "emb": {
+    "ESA": 0,
+    "MOI": "MOI"
+   },
+   "kit": {
+    "MOI": "MOI"
+   },
+   "jogos": [
+    {
+     "j": 3,
+     "data": "2026-10-11",
+     "casa": "ARM",
+     "fora": "GUI",
+     "golos": [
+      3,
+      1
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "BEJ",
+     "fora": "EST",
+     "golos": [
+      3,
+      3
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-17",
+     "casa": "FER",
+     "fora": "ESA",
+     "golos": [
+      4,
+      1
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "EST",
+     "fora": "AMO",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
+     "casa": "GUI",
+     "fora": "SEI",
+     "golos": [
+      1,
+      4
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "FER",
+     "fora": "EST",
+     "golos": [
+      2,
+      1
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "BEJ",
+     "fora": "GUI",
+     "golos": [
+      6,
+      1
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-11-08",
+     "casa": "GUI",
+     "fora": "AMO",
+     "golos": [
+      0,
+      5
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
+     "casa": "EST",
+     "fora": "ESA",
+     "golos": [
+      2,
+      1
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "FER",
+     "fora": "GUI",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "AMO",
+     "fora": "SEI",
+     "golos": [
+      3,
+      1
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
+     "casa": "MOI",
+     "fora": "EST",
+     "golos": [
+      0,
+      8
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "GUI",
+     "fora": "ESA",
+     "golos": [
+      4,
+      2
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "BEJ",
+     "fora": "AMO",
+     "golos": [
+      1,
+      3
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "SEI",
+     "fora": "FER",
+     "golos": [
+      1,
+      5
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "ARM",
+     "fora": "MOI",
+     "golos": [
+      9,
+      0
+     ]
+    }
+   ],
+   "tabela": {
+    "jornada": 9,
+    "lugar": {
+     "AMO": 1,
+     "FER": 2,
+     "EST": 3,
+     "BEJ": 4,
+     "SEI": 5,
+     "ARM": 6,
+     "GUI": 7,
+     "ESA": 8,
+     "MOI": 9
+    },
+    "reg": {
+     "AMO": {
+      "j": 8,
+      "v": 7,
+      "e": 0,
+      "d": 1,
+      "gm": 35,
+      "gs": 5,
+      "pts": 21
+     },
+     "FER": {
+      "j": 8,
+      "v": 7,
+      "e": 0,
+      "d": 1,
+      "gm": 34,
+      "gs": 10,
+      "pts": 21
+     },
+     "EST": {
+      "j": 8,
+      "v": 6,
+      "e": 1,
+      "d": 1,
+      "gm": 27,
+      "gs": 8,
+      "pts": 19
+     },
+     "BEJ": {
+      "j": 8,
+      "v": 4,
+      "e": 2,
+      "d": 2,
+      "gm": 30,
+      "gs": 16,
+      "pts": 14
+     },
+     "SEI": {
+      "j": 8,
+      "v": 4,
+      "e": 1,
+      "d": 3,
+      "gm": 25,
+      "gs": 20,
+      "pts": 13
+     },
+     "ARM": {
+      "j": 8,
+      "v": 3,
+      "e": 0,
+      "d": 5,
+      "gm": 17,
+      "gs": 15,
+      "pts": 9
+     },
+     "GUI": {
+      "j": 8,
+      "v": 2,
+      "e": 0,
+      "d": 6,
+      "gm": 10,
+      "gs": 28,
+      "pts": 6
+     },
+     "ESA": {
+      "j": 8,
+      "v": 1,
+      "e": 0,
+      "d": 7,
+      "gm": 21,
+      "gs": 21,
+      "pts": 3
+     },
+     "MOI": {
+      "j": 8,
+      "v": 0,
+      "e": 0,
+      "d": 8,
+      "gm": 0,
+      "gs": 76,
+      "pts": 0
+     }
+    }
+   },
+   "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
+   "aviso": "A tabela é a publicada no fim da 1.ª fase; dos jogos só se conhece uma parte.",
+   "notas": {
+    "EST": "Segue para a Taça Nacional Feminina Sub-19.",
+    "BEJ": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Seixal 1925, em casa, a 9 de janeiro.",
+    "SEI": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o CD Beja, fora, a 9 de janeiro.",
+    "ARM": "Segue para a Taça Nacional Feminina Sub-19.",
+    "GUI": "Segue para a Taça Nacional Feminina Sub-19.",
+    "ESA": "Segue para a Taça Nacional Feminina Sub-19.",
+    "MOI": "Segue para a Taça Nacional Feminina Sub-19. Os 76 golos sofridos saem das contas da série; a leitura da tabela não trazia esse número."
+   },
+   "tecnica": {}
   }
  ],
  "fase": {
@@ -1386,6 +3324,210 @@
     "ALB",
     null,
     2
+   ]
+  ]
+ },
+ "fase2": {
+  "id": "f29-fase2",
+  "nome": "2.ª fase",
+  "campeao": [
+   "BRAB",
+   "VSCB",
+   "RIO",
+   "LXS",
+   "VAL",
+   "HER",
+   "ALBB",
+   "BEM"
+  ],
+  "manutencao": [
+   "TON",
+   "CCM",
+   "VID",
+   "OUR",
+   "CPI",
+   "ALV",
+   "AMO",
+   "FER"
+  ],
+  "jc": [
+   [
+    "2026-12-05",
+    "BRAB",
+    "VSCB",
+    [
+     2,
+     1
+    ],
+    1
+   ],
+   [
+    "2026-12-05",
+    "ALBB",
+    "LXS",
+    [
+     1,
+     4
+    ],
+    1
+   ],
+   [
+    "2026-12-05",
+    "HER",
+    "BEM",
+    [
+     1,
+     4
+    ],
+    1
+   ],
+   [
+    "2026-12-05",
+    "RIO",
+    "VAL",
+    null,
+    1
+   ],
+   [
+    "2026-12-12",
+    "VAL",
+    "BRAB",
+    null,
+    2
+   ],
+   [
+    "2026-12-19",
+    "BRAB",
+    "RIO",
+    null,
+    3
+   ]
+  ],
+  "jm": [
+   [
+    "2026-12-05",
+    "CPI",
+    "TON",
+    [
+     1,
+     1
+    ],
+    1
+   ],
+   [
+    "2026-12-05",
+    "CCM",
+    "VID",
+    null,
+    1
+   ],
+   [
+    "2026-12-05",
+    "ALV",
+    "OUR",
+    null,
+    1
+   ],
+   [
+    "2026-12-12",
+    "TON",
+    "AMO",
+    [
+     2,
+     0
+    ],
+    2
+   ],
+   [
+    "2026-12-19",
+    "CCM",
+    "TON",
+    null,
+    3
+   ],
+   [
+    "2027-01-03",
+    "CPI",
+    "CCM",
+    null,
+    4
+   ],
+   [
+    "2027-01-03",
+    "TON",
+    "ALV",
+    null,
+    4
+   ],
+   [
+    "2027-01-09",
+    "ALV",
+    "CPI",
+    null,
+    5
+   ],
+   [
+    "2027-01-09",
+    "VID",
+    "TON",
+    null,
+    5
+   ],
+   [
+    "2027-01-16",
+    "CPI",
+    "VID",
+    null,
+    6
+   ],
+   [
+    "2027-01-31",
+    "FER",
+    "CPI",
+    null,
+    7
+   ],
+   [
+    "2027-02-13",
+    "TON",
+    "CPI",
+    null,
+    8
+   ],
+   [
+    "2027-03-07",
+    "CPI",
+    "AMO",
+    null,
+    10
+   ],
+   [
+    "2027-03-13",
+    "CCM",
+    "CPI",
+    null,
+    11
+   ],
+   [
+    "2027-04-03",
+    "CPI",
+    "ALV",
+    null,
+    12
+   ],
+   [
+    "2027-04-10",
+    "VID",
+    "CPI",
+    null,
+    13
+   ],
+   [
+    "2027-05-01",
+    "CPI",
+    "FER",
+    null,
+    14
    ]
   ]
  }
