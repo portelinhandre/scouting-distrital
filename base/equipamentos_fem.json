@@ -961,5 +961,518 @@
  },
  "STC": {
   "kit": "NAC-SCB"
+ },
+ "RTI": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Todo amarelo",
+    "camisola": {
+     "base": "#eeee22",
+     "manga": "#eeee22",
+     "gola": "#eeee22"
+    },
+    "calcao": "#eeee22",
+    "meias": "#eeee22"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco, calção e meias pretos",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": "#000000",
+    "meias": "#000000"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "ALN": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Todo roxo",
+    "camisola": {
+     "base": "#760aaf",
+     "manga": "#760aaf",
+     "gola": "#760aaf"
+    },
+    "calcao": "#760aaf",
+    "meias": "#760aaf"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Todo amarelo",
+    "camisola": {
+     "base": "#ffee00",
+     "manga": "#ffee00",
+     "gola": "#ffee00"
+    },
+    "calcao": "#ffee00",
+    "meias": "#ffee00"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "ROM": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Azul e amarelo, calção e meias azuis",
+    "camisola": {
+     "base": "#1e29bf",
+     "manga": "#1e29bf",
+     "gola": "#eeee22"
+    },
+    "calcao": "#1e29bf",
+    "meias": "#1e29bf"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco, calção preto e meias brancas",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": "#000000",
+    "meias": "#ffffff"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "SRO": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho, calção preto e meias vermelhas",
+    "camisola": {
+     "base": "#dd3333",
+     "manga": "#dd3333",
+     "gola": "#dd3333"
+    },
+    "calcao": "#000000",
+    "meias": "#dd3333"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco, calção preto e meias brancas",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": "#000000",
+    "meias": "#ffffff"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "LAV": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Todo verde",
+    "camisola": {
+     "base": "#319e57",
+     "manga": "#319e57",
+     "gola": "#319e57"
+    },
+    "calcao": "#319e57",
+    "meias": "#319e57"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Todo amarelo",
+    "camisola": {
+     "base": "#eeee22",
+     "manga": "#eeee22",
+     "gola": "#eeee22"
+    },
+    "calcao": "#eeee22",
+    "meias": "#eeee22"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "NOG": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho, calção e meias azuis",
+    "camisola": {
+     "base": "#dd3333",
+     "manga": "#dd3333",
+     "gola": "#dd3333"
+    },
+    "calcao": "#1e73be",
+    "meias": "#1e73be"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Todo branco",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "ERM": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Verde, calção branco e meias verdes",
+    "camisola": {
+     "base": "#408c2b",
+     "manga": "#408c2b",
+     "gola": "#408c2b"
+    },
+    "calcao": "#ffffff",
+    "meias": "#408c2b"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Todo preto",
+    "camisola": {
+     "base": "#000000",
+     "manga": "#000000",
+     "gola": "#000000"
+    },
+    "calcao": "#000000",
+    "meias": "#000000"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "CMA": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho, calção azul e meias vermelhas",
+    "camisola": {
+     "base": "#dd3333",
+     "manga": "#dd3333",
+     "gola": "#dd3333"
+    },
+    "calcao": "#1e73be",
+    "meias": "#dd3333"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Todo azul",
+    "camisola": {
+     "base": "#1e73be",
+     "manga": "#1e73be",
+     "gola": "#1e73be"
+    },
+    "calcao": "#1e73be",
+    "meias": "#1e73be"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "BAI": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Branco, calção e meias azuis",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": "#1e73be",
+    "meias": "#1e73be"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Todo amarelo",
+    "camisola": {
+     "base": "#eeee22",
+     "manga": "#eeee22",
+     "gola": "#eeee22"
+    },
+    "calcao": "#eeee22",
+    "meias": "#eeee22"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "CRU": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Amarelo, calção e meias verdes",
+    "camisola": {
+     "base": "#eeee22",
+     "manga": "#eeee22",
+     "gola": "#eeee22"
+    },
+    "calcao": "#268e32",
+    "meias": "#268e32"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Todo azul",
+    "camisola": {
+     "base": "#1e73be",
+     "manga": "#1e73be",
+     "gola": "#1e73be"
+    },
+    "calcao": "#1e73be",
+    "meias": "#1e73be"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "PER": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Azul e branco, calção e meias azuis",
+    "camisola": {
+     "base": "#1e73be",
+     "manga": "#1e73be",
+     "gola": "#ffffff"
+    },
+    "calcao": "#1e73be",
+    "meias": "#1e73be"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco e azul, calção e meias brancos",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#1e73be"
+    },
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "PRD": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Branco e azul, calção e meias azuis",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#1e73be"
+    },
+    "calcao": "#1e73be",
+    "meias": "#1e73be"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Roxo, calção roxo e meias pretas",
+    "camisola": {
+     "base": "#4b0082",
+     "manga": "#4b0082",
+     "gola": "#4b0082"
+    },
+    "calcao": "#4b0082",
+    "meias": "#000000"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "RMA": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho, calção verde e meias vermelhas",
+    "camisola": {
+     "base": "#c44a4a",
+     "manga": "#c44a4a",
+     "gola": "#c44a4a"
+    },
+    "calcao": "#3aa54f",
+    "meias": "#c44a4a"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco, calção vermelho e meias verdes",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": "#c44a4a",
+    "meias": "#3aa54f"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "VZE": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Todo amarelo",
+    "camisola": {
+     "base": "#eeee22",
+     "manga": "#eeee22",
+     "gola": "#eeee22"
+    },
+    "calcao": "#eeee22",
+    "meias": "#eeee22"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Todo branco",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "ROR": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho, calção e meias verdes",
+    "camisola": {
+     "base": "#dd3333",
+     "manga": "#dd3333",
+     "gola": "#dd3333"
+    },
+    "calcao": "#068200",
+    "meias": "#068200"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Todo preto",
+    "camisola": {
+     "base": "#000000",
+     "manga": "#000000",
+     "gola": "#000000"
+    },
+    "calcao": "#000000",
+    "meias": "#000000"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "ALF": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Azul e branco, calção azul e meias brancas",
+    "camisola": {
+     "base": "#1e73be",
+     "manga": "#1e73be",
+     "gola": "#ffffff"
+    },
+    "calcao": "#1e73be",
+    "meias": "#ffffff"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Verde-claro, calção verde-claro e meias pretas",
+    "camisola": {
+     "base": "#bdedaa",
+     "manga": "#bdedaa",
+     "gola": "#bdedaa"
+    },
+    "calcao": "#bdedaa",
+    "meias": "#000000"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "HER": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Dourado, calção azul e meias douradas",
+    "camisola": {
+     "base": "#edb547",
+     "manga": "#edb547",
+     "gola": "#edb547"
+    },
+    "calcao": "#1e73be",
+    "meias": "#edb547"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Amarelo, calção branco e meias azuis",
+    "camisola": {
+     "base": "#eeee22",
+     "manga": "#eeee22",
+     "gola": "#eeee22"
+    },
+    "calcao": "#ffffff",
+    "meias": "#1e73be"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "TER": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Todo azul",
+    "camisola": {
+     "base": "#255b91",
+     "manga": "#255b91",
+     "gola": "#255b91"
+    },
+    "calcao": "#255b91",
+    "meias": "#255b91"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Todo branco",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff"
+    },
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   }
+  ],
+  "marca": "",
+  "equip_nota": "Cores registadas na ficha do clube na AF Porto, que não indica a época. O desenho da camisola está por confirmar."
+ },
+ "ROMB": {
+  "kit": "FEM-ROM"
+ },
+ "RPB": {
+  "kit": "FEM-RAC"
+ },
+ "REAL": {
+  "kit": "NAC-REA"
  }
 }

@@ -3,7 +3,7 @@
 import json,os,sys
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/femjovem.json'),encoding='utf-8'))
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];pl=lambda n,a,b:f"{n} {a if n==1 else b}"
-FE=json.load(open(os.path.join(R,'feminino.json'),encoding='utf-8'));KIT={t[4:] for p in FE['provas'] for t,e in p['equipas'].items() if e.get('equipamentos')}
+FE=json.load(open(os.path.join(R,'feminino.json'),encoding='utf-8'));KIT={t[4:]:e.get('kit') or t for p in FE['provas'] for t,e in p['equipas'].items() if e.get('kit') or e.get('equipamentos')};QF=json.load(open(os.path.join(R,'base/equipamentos_fem.json'),encoding='utf-8'))
 def tab(eqs,G):
     T={t:dict(t=t,j=0,v=0,e=0,d=0,gm=0,gs=0,pts=0) for t in eqs}
     for a,b,r in G:
@@ -91,8 +91,8 @@ for S in B['provas']:
             if z['j']: f3['f3']['reg']=z
         if fi and t in F2['campeao']+F2['manutencao']:
             no=t in F2['campeao'];gr=F2['campeao' if no else 'manutencao'];f3=dict(f3=dict(fase='campeao' if no else 'manut',serie=None,adv=[K(a) for a in gr if a!=t],jogos=[dict(j=q[4],data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3]) for q in F2['jc' if no else 'jm'] if t in q[1:3]]))
-        kt_=S.get('kit',{}).get(t) or ('FEM-'+t if t in KIT else None)
-        EQ[K(t)]=dict(sig=t,emblema=True if em[t]=='FEM-'+t else em[t] or False,nome=nm[t][0],curto=nm[t][1],cor=nm[t][2],cor2=nm[t][3],pos=LUG[t],reg={c:x[c] for c in('j','v','e','d','gm','gs','pts')},agora=None,forma=u if len(u)==5 and all(u) and x['j'] is not None else [],fortes=V,vigiar=W,res=L,conhecidos=cc,proximos=sorted(X[t],key=lambda y:y['data']),distancia=None,tecnica=[dict(nome=a,funcao=f) for a,f in S['tecnica'].get(t,[])],**f3,**({'nota':S['notas'][t]} if t in S['notas'] else {}),**({'kit':kt_} if kt_ else {}),**(dict(ratq=AT(t),rdef=DF(t)) if fi else {}))
+        kt_=S.get('kit',{}).get(t) or KIT.get(t)
+        EQ[K(t)]=dict(sig=t,emblema=True if em[t]=='FEM-'+t else em[t] or False,nome=nm[t][0],curto=nm[t][1],cor=nm[t][2],cor2=nm[t][3],pos=LUG[t],reg={c:x[c] for c in('j','v','e','d','gm','gs','pts')},agora=None,forma=u if len(u)==5 and all(u) and x['j'] is not None else [],fortes=V,vigiar=W,res=L,conhecidos=cc,proximos=sorted(X[t],key=lambda y:y['data']),distancia=None,tecnica=[dict(nome=a,funcao=f) for a,f in S['tecnica'].get(t,[])],**f3,**({'nota':S['notas'][t]} if t in S['notas'] else {}),**({'kit':kt_} if kt_ else QF.get(t,{})),**(dict(ratq=AT(t),rdef=DF(t)) if fi else {}))
     jg=lambda g:dict(j=g['j'],data=g['data'],casa=K(g['casa']),fora=K(g['fora']),golos=g['golos'],hora=g.get('hora'));FE_=[g for g in G if g['golos'] and g['data']];fut=sorted((g for g in G if g['data'] and g['data']>=hoje and not g['golos']),key=lambda g:g['data'])
     ul=sorted((g for g in FE_ if g['j']>=jor-1),key=lambda g:(-g['j'],g['data'])) if not P else sorted(FE_,key=lambda g:(g['data'],g['j'] or 0),reverse=True)[:12]
     out.append(dict(id=S['id'],**(dict(f3=F2['id'],fase=True,final=True) if fi else {} if P else dict(f3=F['id'],fase=True)),simples=True,fem=True,jovem=True,nivel='Formação',fim=not P,parcial=True,inc=bool(P),prova=S['prova'],curto=S['curto'],assoc='FPF, futebol feminino',escalao=S['escalao'],jornada=jor,apuram=S['apuram'],zona=S['zona'],aviso=S['aviso'],ordem=[K(t) for t in ordem],equipas=EQ,jogos={},ultimos=[jg(g) for g in ul],proxima=[jg(g) for g in fut if g['data']==fut[0]['data']] if P and fut else [],marcadores=[]))

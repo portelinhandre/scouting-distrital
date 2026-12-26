@@ -9,7 +9,7 @@ tem=lambda t:os.path.exists(os.path.join(R,'emblemas',K(t)+'.png'))
 F3=B['fase3'];nomes={};onde={}
 # equipamentos do mesmo clube, já na plataforma (a página copia-os da equipa sénior)
 from equip_jovens import eqj
-KIT=dict(LIM='NAC-LIM',SAN='NAC-SAJ',SER='NAC-STN',CAL='NAC-CAL',BEL='NAC-BEL',JUV='NAC-JUV',LDC='NAC-LOU',VAR='NAC-VAR',PAC='NAC-PAC',BMR='NAC-BEI',MRV='NAC-MLV',ELV='NAC-ELV',LGC='NAC-LUS',ATL='NAC-ATL',AMO='NAC-AMO',VFC='NAC-VFC',COI='CIN',MON='CMO')
+KIT=dict(NOG='FEM-NOG',LIM='NAC-LIM',SAN='NAC-SAJ',SER='NAC-STN',CAL='NAC-CAL',BEL='NAC-BEL',JUV='NAC-JUV',LDC='NAC-LOU',VAR='NAC-VAR',PAC='NAC-PAC',BMR='NAC-BEI',MRV='NAC-MLV',ELV='NAC-ELV',LGC='NAC-LUS',ATL='NAC-ATL',AMO='NAC-AMO',VFC='NAC-VFC',COI='CIN',MON='CMO')
 def tabela(L,jogos):
     T={t:dict(t=K(t),j=0,v=0,e=0,d=0,gm=0,gs=0,pts=0) for t in L}
     for d,a,b,g,*_ in jogos:
