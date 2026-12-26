@@ -228,3 +228,4 @@ Sites cujo robots.txt exclui o Claude, a não abrir por nenhum meio: jornaldasca
 - `index.html`: `topo`, `resumo`, `percurso`, `lista` e `cartoes` desenham a página de todas as provas. Os golos aparecem com a equipa primeiro (`gp`): no distrital o `res` já vem assim; nas outras provas vem casa–fora.
 - `cores.json` (`{sigla: [cor, cor2]}`) dá as cores às equipas jovens. É escrito por `python3 ferramentas/cores.py`, a correr só quando entra uma equipa nova.
 - A tarefa semanal segue `ferramentas/SEGUNDA-FEIRA.md`, com este repositório como fonte e destino.
+- Início: `agenda` junta os jogos de todas as provas e das fases seguintes a partir dos JSON (nada a preencher à mão); `achar` é a pesquisa, usada no início e no botão do topo.
