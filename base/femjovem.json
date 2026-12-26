@@ -1500,8 +1500,22 @@
      "data": "2026-09-26",
      "casa": "GIL",
      "fora": "AGN",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      4,
+      0
+     ],
+     "ded": true
+    },
+    {
+     "j": 1,
+     "data": "2026-09-26",
+     "casa": "FIN",
+     "fora": "MIR",
+     "golos": [
+      0,
+      5
+     ],
+     "ded": true
     },
     {
      "j": 1,
@@ -1528,6 +1542,14 @@
      "fora": "BRAB",
      "golos": null,
      "des": "D"
+    },
+    {
+     "j": 2,
+     "data": "2026-10-03",
+     "casa": "RON",
+     "fora": "FIN",
+     "golos": null,
+     "des": "V"
     },
     {
      "j": 3,
@@ -1566,10 +1588,20 @@
     {
      "j": 4,
      "data": "2026-10-17",
+     "casa": "VSCB",
+     "fora": "FIN",
+     "golos": null,
+     "des": "V"
+    },
+    {
+     "j": 4,
+     "data": "2026-10-18",
      "casa": "RON",
      "fora": "AGN",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      1,
+      2
+     ]
     },
     {
      "j": 5,
@@ -1584,10 +1616,28 @@
     {
      "j": 5,
      "data": "2026-10-24",
+     "casa": "FIN",
+     "fora": "BRAB",
+     "golos": null,
+     "des": "D"
+    },
+    {
+     "j": 5,
+     "data": "2026-10-24",
      "casa": "GIL",
      "fora": "VSCB",
      "golos": null,
      "des": "D"
+    },
+    {
+     "j": 6,
+     "data": "2026-10-31",
+     "casa": "VSCB",
+     "fora": "AGN",
+     "golos": [
+      17,
+      0
+     ]
     },
     {
      "j": 6,
@@ -1600,10 +1650,10 @@
     {
      "j": 6,
      "data": "2026-10-31",
-     "casa": "VSCB",
-     "fora": "AGN",
+     "casa": "OL2",
+     "fora": "FIN",
      "golos": null,
-     "des": "V"
+     "des": "E"
     },
     {
      "j": 7,
@@ -1620,8 +1670,10 @@
      "data": "2026-11-07",
      "casa": "AGN",
      "fora": "BRAB",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      20
+     ]
     },
     {
      "j": 7,
@@ -1644,6 +1696,16 @@
     {
      "j": 8,
      "data": "2026-11-14",
+     "casa": "OL2",
+     "fora": "AGN",
+     "golos": [
+      0,
+      2
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
      "casa": "VSCB",
      "fora": "RON",
      "golos": null,
@@ -1652,8 +1714,8 @@
     {
      "j": 8,
      "data": "2026-11-14",
-     "casa": "OL2",
-     "fora": "AGN",
+     "casa": "FIN",
+     "fora": "GIL",
      "golos": null,
      "des": "D"
     },
@@ -1674,6 +1736,16 @@
      "fora": "OL2",
      "golos": [
       5,
+      0
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-11-21",
+     "casa": "AGN",
+     "fora": "FIN",
+     "golos": [
+      2,
       0
      ]
     }
@@ -1766,7 +1838,7 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "O FC Ferreirense desistiu, por isso cada equipa fez sete jogos. Conhecem-se 7 dos 28 resultados; de mais 14 sabe-se quem ganhou ou se houve empate, mas falta o marcador. Os 7 jogos da EF Fintas não têm data nem campo conhecidos. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
+   "aviso": "O FC Ferreirense desistiu, por isso cada equipa fez sete jogos. Conhecem-se 14 dos 28 resultados; de mais 14 sabe-se quem ganhou ou se houve empate, mas falta o marcador. 2 marcadores saíram das contas da tabela, sem notícia direta. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "GIL": "Segue para a Taça Nacional Feminina Sub-19.",
     "MIR": "Segue para a Taça Nacional Feminina Sub-19.",
@@ -2384,14 +2456,16 @@
      "data": "2026-09-26",
      "casa": "ARG",
      "fora": "TER",
-     "golos": null
+     "golos": null,
+     "des": "E"
     },
     {
      "j": 1,
      "data": "2026-09-26",
      "casa": "SAJ",
      "fora": "OLI",
-     "golos": null
+     "golos": null,
+     "des": "E"
     },
     {
      "j": 2,
@@ -2456,7 +2530,8 @@
      "data": "2026-10-11",
      "casa": "SAJ",
      "fora": "TER",
-     "golos": null
+     "golos": null,
+     "des": "V"
     },
     {
      "j": 4,
@@ -2520,10 +2595,13 @@
     },
     {
      "j": 5,
-     "data": "2026-10-24",
+     "data": "2026-10-25",
      "casa": "SAJ",
      "fora": "ARG",
-     "golos": null
+     "golos": [
+      2,
+      5
+     ]
     },
     {
      "j": 6,
@@ -2558,7 +2636,8 @@
      "data": "2026-10-31",
      "casa": "TER",
      "fora": "OLI",
-     "golos": null
+     "golos": null,
+     "des": "D"
     },
     {
      "j": 7,
@@ -2575,8 +2654,10 @@
      "data": "2026-11-07",
      "casa": "VAL",
      "fora": "ARG",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      13,
+      0
+     ]
     },
     {
      "j": 7,
@@ -2609,6 +2690,16 @@
     {
      "j": 8,
      "data": "2026-11-14",
+     "casa": "ARG",
+     "fora": "OLI",
+     "golos": [
+      2,
+      1
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-14",
      "casa": "BOA",
      "fora": "VAL",
      "golos": null,
@@ -2621,13 +2712,6 @@
      "fora": "HER",
      "golos": null,
      "des": "E"
-    },
-    {
-     "j": 8,
-     "data": "2026-11-14",
-     "casa": "ARG",
-     "fora": "OLI",
-     "golos": null
     },
     {
      "j": 9,
@@ -2768,7 +2852,7 @@
     }
    },
    "zona": "A linha separa as três equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se 12 dos 36 resultados; de mais 18 sabe-se quem ganhou ou se houve empate, mas falta o marcador, e de 6 não se sabe o desfecho. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
+   "aviso": "Conhecem-se 15 dos 36 resultados; de mais 21 sabe-se quem ganhou ou se houve empate, mas falta o marcador. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "SAM": "Segue para a Taça Nacional Feminina Sub-19.",
     "BOA": "Segue para a Taça Nacional Feminina Sub-19.",
@@ -3142,6 +3226,16 @@
     {
      "j": 7,
      "data": "2026-11-07",
+     "casa": "UNI",
+     "fora": "TON",
+     "golos": [
+      0,
+      8
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-11-07",
      "casa": "NEG",
      "fora": "JUV",
      "golos": [
@@ -3149,16 +3243,6 @@
       1
      ],
      "ded": true
-    },
-    {
-     "j": 7,
-     "data": "2026-11-07",
-     "casa": "UNI",
-     "fora": "TON",
-     "golos": [
-      0,
-      8
-     ]
     },
     {
      "j": 8,
@@ -4388,16 +4472,19 @@
     {
      "j": 1,
      "data": "2026-09-26",
-     "casa": "FER",
-     "fora": "BEJ",
-     "golos": null,
-     "des": "V"
+     "casa": "EST",
+     "fora": "ARM",
+     "golos": [
+      1,
+      0
+     ],
+     "ded": true
     },
     {
      "j": 1,
      "data": "2026-09-26",
-     "casa": "EST",
-     "fora": "ARM",
+     "casa": "FER",
+     "fora": "BEJ",
      "golos": null,
      "des": "V"
     },
@@ -4544,8 +4631,10 @@
      "data": "2026-10-24",
      "casa": "MOI",
      "fora": "FER",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      11
+     ]
     },
     {
      "j": 5,
@@ -4578,16 +4667,18 @@
     {
      "j": 6,
      "data": "2026-10-31",
-     "casa": "AMO",
-     "fora": "ARM",
-     "golos": null,
-     "des": "V"
+     "casa": "ESA",
+     "fora": "MOI",
+     "golos": [
+      13,
+      0
+     ]
     },
     {
      "j": 6,
      "data": "2026-10-31",
-     "casa": "ESA",
-     "fora": "MOI",
+     "casa": "AMO",
+     "fora": "ARM",
      "golos": null,
      "des": "V"
     },
@@ -4616,8 +4707,10 @@
      "data": "2026-11-07",
      "casa": "ARM",
      "fora": "FER",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      1,
+      4
+     ]
     },
     {
      "j": 7,
@@ -4664,8 +4757,11 @@
      "data": "2026-11-14",
      "casa": "ESA",
      "fora": "ARM",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      1
+     ],
+     "ded": true
     },
     {
      "j": 9,
@@ -4806,7 +4902,7 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se 17 dos 36 resultados; de mais 19 sabe-se quem ganhou ou se houve empate, mas falta o marcador. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
+   "aviso": "Conhecem-se 22 dos 36 resultados; de mais 14 sabe-se quem ganhou ou se houve empate, mas falta o marcador. 2 marcadores saíram das contas da tabela, sem notícia direta. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "EST": "Segue para a Taça Nacional Feminina Sub-19.",
     "BEJ": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Seixal 1925, em casa, a 9 de janeiro.",
