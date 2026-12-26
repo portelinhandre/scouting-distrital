@@ -4558,9 +4558,58 @@
      "MOU",
      null,
      7
+    ],
+    [
+     "2027-03-13",
+     "UNI",
+     "ACA",
+     null,
+     8
+    ],
+    [
+     "2027-03-20",
+     "ACA",
+     "SAN",
+     null,
+     9
+    ],
+    [
+     "2027-04-03",
+     "MRV",
+     "ACA",
+     null,
+     10
+    ],
+    [
+     "2027-04-10",
+     "ACA",
+     "ACV",
+     null,
+     11
+    ],
+    [
+     "2027-04-24",
+     "TRA",
+     "ACA",
+     null,
+     12
+    ],
+    [
+     "2027-05-08",
+     "GOU",
+     "ACA",
+     null,
+     13
+    ],
+    [
+     "2027-05-15",
+     "ACA",
+     "BMR",
+     null,
+     14
     ]
    ],
-   "texto": "As outras 39 equipas jogam em cinco séries, a duas voltas, a partir de 9 de janeiro. Descem as três últimas de cada série e os três piores quintos lugares. A Série B tem sete equipas, e dela só se mostram os dois jogos anunciados pelo Nacional. Nas outras séries está a primeira volta."
+   "texto": "As outras 39 equipas jogam em cinco séries, a duas voltas, a partir de 9 de janeiro. Descem as três últimas de cada série e os três piores quintos lugares. A Série B tem sete equipas, e dela só se mostram os dois jogos anunciados pelo Nacional. Nas outras séries está a primeira volta e, na Série C, também os jogos da Académica na segunda."
   }
  },
  "tecnica": {
