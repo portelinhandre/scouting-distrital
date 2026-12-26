@@ -4046,16 +4046,22 @@
      "data": "2026-09-26",
      "casa": "SIN",
      "fora": "REAL",
-     "golos": null,
-     "des": "E"
+     "golos": [
+      1,
+      1
+     ],
+     "ded": true
     },
     {
      "j": 1,
      "data": "2026-09-26",
      "casa": "NGR",
      "fora": "LPS",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      7
+     ],
+     "ded": true
     },
     {
      "j": 2,
@@ -4079,11 +4085,13 @@
     },
     {
      "j": 2,
-     "data": "2026-10-03",
+     "data": "2026-10-14",
      "casa": "XAV",
      "fora": "SIN",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      2,
+      0
+     ]
     },
     {
      "j": 3,
@@ -4100,16 +4108,22 @@
      "data": "2026-10-11",
      "casa": "NGR",
      "fora": "REAL",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      5
+     ],
+     "ded": true
     },
     {
      "j": 3,
      "data": "2026-10-11",
      "casa": "SMC",
      "fora": "LPS",
-     "golos": null,
-     "des": "E"
+     "golos": [
+      1,
+      1
+     ],
+     "ded": true
     },
     {
      "j": 4,
@@ -4133,11 +4147,13 @@
     },
     {
      "j": 4,
-     "data": "2026-10-17",
+     "data": "2026-11-11",
      "casa": "XAV",
      "fora": "NGR",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      8,
+      0
+     ]
     },
     {
      "j": 5,
@@ -4154,16 +4170,22 @@
      "data": "2026-10-24",
      "casa": "SMC",
      "fora": "REAL",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      3,
+      0
+     ],
+     "ded": true
     },
     {
      "j": 5,
      "data": "2026-10-24",
      "casa": "NGR",
      "fora": "SIN",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      1,
+      10
+     ],
+     "ded": true
     },
     {
      "j": 6,
@@ -4187,11 +4209,13 @@
     },
     {
      "j": 6,
-     "data": "2026-10-31",
+     "data": "2026-11-01",
      "casa": "XAV",
      "fora": "SMC",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      1,
+      0
+     ]
     },
     {
      "j": 7,
@@ -4383,7 +4407,7 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "O Calipolense desistiu, por isso cada equipa fez sete jogos. Conhecem-se 19 dos 28 resultados; de mais 9 sabe-se quem ganhou ou se houve empate, mas falta o marcador. 1 marcador saiu das contas da tabela, sem notícia direta. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
+   "aviso": "O Calipolense desistiu, por isso cada equipa fez sete jogos. Conhecem-se os 28 resultados: 21 têm notícia direta e 7 saíram das contas da tabela, onde só havia uma solução possível.",
    "notas": {
     "XAV": "Segue para a Taça Nacional Feminina Sub-19.",
     "REAL": "Segue para a Taça Nacional Feminina Sub-19.",
