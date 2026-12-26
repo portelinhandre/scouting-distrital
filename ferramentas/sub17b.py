@@ -58,6 +58,7 @@ for S in B['series']:
         som=[sum(q['o'][0] for q in con),sum(q['o'][1] for q in con)];tb=[x['gm'],x['gs']];ved=[sum(q['r']==k for q in res) for k in'VED'];tv=[x['v'],x['e'],x['d']];certo=all(q['r'] for q in res)
         if (ved!=tv) if sum(ved)==x['j'] else any(p>q for p,q in zip(ved,tv)): erros.append(f'{t}: V-E-D {ved}, tabela {tv}')
         if t=='SLB': som[1]+=1 # a tabela publicada tem mais um golo sofrido do que a soma dos resultados (ver a nota da Série D)
+        if t=='JUV': som[0]+=1 # o mesmo golo: o JUV-SLB publicado (1-5) deve ter acabado 2-5
         if tb[0] is not None and ((som!=tb) if len(con)==x['j'] else any(p>q for p,q in zip(som,tb))): erros.append(f'{t}: golos {som}, tabela {tb}')
         F,W=[],[]
         if AT[t]<=3: F.append(f"Ataque: {x['gm']} golos em {x['j']} jogos.")

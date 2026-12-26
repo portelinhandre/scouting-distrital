@@ -4539,8 +4539,10 @@
      "data": "2026-10-03",
      "casa": "AMO",
      "fora": "FER",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      3,
+      1
+     ]
     },
     {
      "j": 2,
@@ -4932,7 +4934,7 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se 22 dos 36 resultados; de mais 14 sabe-se quem ganhou ou se houve empate, mas falta o marcador. 2 marcadores saíram das contas da tabela, sem notícia direta. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
+   "aviso": "Conhecem-se 23 dos 36 resultados; de mais 13 sabe-se quem ganhou ou se houve empate, mas falta o marcador. 2 marcadores saíram das contas da tabela, sem notícia direta. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "EST": "Segue para a Taça Nacional Feminina Sub-19.",
     "BEJ": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Seixal 1925, em casa, a 9 de janeiro.",

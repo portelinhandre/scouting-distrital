@@ -3145,17 +3145,22 @@
      "j": 7,
      "casa": "POR",
      "fora": "AEF",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-11-08"
     },
     {
      "j": 7,
      "casa": "JUV",
      "fora": "LDC",
-     "golos": null,
+     "golos": [
+      0,
+      4
+     ],
      "data": null,
-     "desfecho": "D"
+     "deduzido": true
     },
     {
      "j": 7,
@@ -3211,9 +3216,11 @@
      "j": 8,
      "casa": "LDC",
      "fora": "POR",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      3,
+      2
+     ],
+     "data": "2026-11-15"
     },
     {
      "j": 8,
@@ -3262,9 +3269,12 @@
      "j": 9,
      "casa": "AEF",
      "fora": "LDC",
-     "golos": null,
+     "golos": [
+      1,
+      3
+     ],
      "data": null,
-     "desfecho": "D"
+     "deduzido": true
     },
     {
      "j": 9,
@@ -3341,17 +3351,22 @@
      "j": 10,
      "casa": "FAR",
      "fora": "POR",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      5,
+      2
+     ],
+     "data": "2026-11-29"
     },
     {
      "j": 10,
      "casa": "DES",
      "fora": "JUV",
-     "golos": null,
+     "golos": [
+      5,
+      1
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 10,
@@ -3387,17 +3402,22 @@
      "j": 11,
      "casa": "AEF",
      "fora": "FAR",
-     "golos": null,
+     "golos": [
+      0,
+      5
+     ],
      "data": null,
-     "desfecho": "D"
+     "deduzido": true
     },
     {
      "j": 11,
      "casa": "POR",
      "fora": "DES",
-     "golos": null,
-     "data": null,
-     "desfecho": "D"
+     "golos": [
+      0,
+      1
+     ],
+     "data": "2026-12-06"
     },
     {
      "j": 11,
@@ -3431,7 +3451,7 @@
     }
    ],
    "zona": "Os dois primeiros passam ao apuramento de campeão.",
-   "nota": "A tabela dá 12 golos sofridos ao SL Benfica B, mas os resultados publicados somam 11: há uma diferença de um golo por esclarecer."
+   "nota": "A tabela dá mais um golo marcado à Juventude de Évora e mais um sofrido ao SL Benfica B do que os resultados publicados. O Juventude–Benfica B (1–5) pode ter acabado 2–5; está por confirmar."
   }
  ],
  "tecnica": {
