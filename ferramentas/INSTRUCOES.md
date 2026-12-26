@@ -71,11 +71,14 @@ Campos opcionais da camisola: `riscas` (verticais), `aneis` (horizontais), `faix
 
 ## Futebol feminino (FPF; área própria, `#feminino`)
 
-- Só provas da FPF, nada distrital. Divisões: Liga BPI (feita), II, III e IV Divisão e formação (por fazer). O menu mostra só as que têm dados: na página, `ESF` liga o `nivel` da série a cada endereço.
+- Só provas da FPF, nada distrital. Divisões: Liga BPI e II Divisão (feitas), III e IV Divisão e formação (por fazer). O menu mostra só as que têm dados: na página, `ESF` liga o `nivel` da série a cada endereço.
 - Ficheiros: `base/feminino.json` (resultados, jogos marcados, datas, equipa técnica, pontos e golos oficiais), `base/jogadores_fem.json` (plantéis e marcadoras), `base/equipamentos_fem.json`; `python3 ferramentas/feminino.py` gera `feminino.json`. Chaves `FEM-XXX`.
 - Todas as segundas: 1) resultados novos em `resultados` (Flashscore, liga-de-futebol-feminino-bpi) e tirar esses jogos de `marcados`; juntar os jogos marcados das jornadas seguintes; 2) `ordem`, `oficial` e `golos` pela tabela publicada; o motor dá ERRO se não bater; 3) `python3 ferramentas/jogadores_fem.py AAAA-MM-DD` para plantéis e marcadoras (rever os nomes novos que ele assinalar, em `NM`/`AC`); 4) data em `atualizado`; 5) correr o motor.
 - A segunda volta repete a primeira com a casa trocada: a jornada n+9 é o inverso da jornada n. Sporting-Marítimo da 11.ª jornada foi antecipado; Marítimo-Sporting da 2.ª está por jogar, sem data; Benfica-Vitória SC da 3.ª está em atraso (3/1/2027, por confirmar).
 - Formato 2026/27: 10 equipas, 18 jornadas. 1.º: fase principal da Liga dos Campeões. 2.º e 3.º: qualificação. 8.º e 9.º: play-off de manutenção. 10.º desce.
+- II Divisão (séries `fii-n` e `fii-s`, `nivel` "II Divisão"): 12 equipas em duas séries de 6, 10 jornadas; a jornada n+5 é o inverso da n. Datas que faltam: J8 9/1, J9 16/1, J10 30/1/2027. Os três primeiros vão ao apuramento de campeão, os três últimos à fase de manutenção. Quando a 1.ª fase acabar, procurar o calendário das duas fases seguintes.
+- Fontes da II Divisão: Norte, site do Gil Vicente (gilvicentefc.pt/feminino-3: resultados e tabela completa com golos) e do Famalicão (fcfamalicao.pt/futebol-feminino/agenda); Sul, derbydeourem.pt (Ouriense, com resumo da jornada) e Jornal de Desporto (EFF Setúbal). O resto só por pesquisa normal. Três resultados do Sul foram deduzidos dos pontos e golos (Real 7-0 EFF Setúbal, Sporting B 4-1 Fut. Benfica, Fut. Benfica 0-0 Benfica B): se aparecer a ficha, confirmar e tirar a nota.
+- Siglas das equipas B: SLBB, SCPB e BRAB (as da Liga BPI são SLB, SCP e BRA). Plantéis e marcadoras da II Divisão são escritos à mão em `base/jogadores_fem.json`; `jogadores_fem.py` só trata a Liga BPI e não os pode apagar. Só entram nomes com 18 anos confirmados. Faltam: emblema da JuveForce, treinadores do Fut. Benfica e do Braga B, plantel do Braga B e quase todo o do Fut. Benfica e da JuveForce, e equipamentos de Real, Ouriense, Fut. Benfica, Albergaria, Rio Tinto e JuveForce.
 - Jogadoras: não pôr o nome de quem se saiba ser menor. Nos escalões de formação, nunca nomes.
 
 ## Nacional Sub-15, I Divisão (FPF)

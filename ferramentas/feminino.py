@@ -43,6 +43,7 @@ for S in B['series']:
         if T[t]['pts']!=p: er(f"{t}: {T[t]['pts']} pontos calculados, {p} publicados")
         if S.get('golos') and [T[t]['gm'],T[t]['gs']]!=S['golos'][t]: er(f"{t}: golos {T[t]['gm']}-{T[t]['gs']}, publicados {S['golos'][t]}")
     pos={t:i+1 for i,t in enumerate(ordem)};rk=lambda f:{t:1+sum(f(T[u])<f(T[t]) for u in L) for t in L}
+    tp,fu=(3,n-2) if n>=8 else (2,n-1)   # séries pequenas: só os dois primeiros e os dois últimos contam como extremos
     AT,DF=rk(lambda x:-x['gm']/max(1,x['j'])),rk(lambda x:x['gs']/max(1,x['j']));EQ={};info={e['t']:e for e in S['equipas']}
     for t in L:
         x=T[t];f=sorted((q for q in G[t] if q['golos']),key=lambda q:(q['data'],q['j']));ad=[q for q in G[t] if not q['golos'] and (not q['data'] or q['data']<=hoje)]
@@ -55,8 +56,8 @@ for S in B['series']:
                 k+=1
             return k
         P,W=[],[]
-        if AT[t]<=3: P.append(f"{AT[t]}.º ataque da prova: {x['gm']} golos em {x['j']} jogos.")
-        if DF[t]<=3: P.append(f"{DF[t]}.ª defesa da prova: só {x['gs']} golos sofridos.")
+        if AT[t]<=tp: P.append(f"{AT[t]}.º ataque da prova: {x['gm']} golos em {x['j']} jogos.")
+        if DF[t]<=tp: P.append(f"{DF[t]}.ª defesa da prova: só {x['gs']} golos sofridos.")
         if z>=x['j']*.4: P.append(f"Não sofreu golos em {z} dos {x['j']} jogos.")
         s=seq(lambda q:q['r']!='D');w=seq(lambda q:q['r']=='V')
         if w>=3: P.append(f"Vem de {w} vitórias seguidas.")
@@ -66,8 +67,8 @@ for S in B['series']:
         if top['j']>2 and top['pts']/top['j']>=1.8: P.append(f"Responde aos do topo: {top['pts']} pontos em {top['j']} jogos com o atual top 4.")
         if U['pts']>=10: P.append(f"Bom momento: {U['pts']} pontos nos últimos cinco jogos.")
         if x['e']>=5 and x['d']<=2: P.append(f"Difícil de bater: {pl(x['d'],'derrota','derrotas')} em {x['j']} jogos.")
-        if AT[t]>=n-2: W.append(f"Pouco golo: {x['gm']} marcados em {x['j']} jogos.")
-        if DF[t]>=n-2: W.append(f"Defesa exposta: {x['gs']} golos sofridos em {x['j']} jogos.")
+        if AT[t]>=fu: W.append(f"Pouco golo: {x['gm']} marcados em {x['j']} jogos.")
+        if DF[t]>=fu: W.append(f"Defesa exposta: {x['gs']} golos sofridos em {x['j']} jogos.")
         if br>=x['j']*.35: W.append(f"Ficou em branco em {br} dos {x['j']} jogos.")
         s=seq(lambda q:q['r']!='V');w=seq(lambda q:q['r']=='D')
         if w>=3: W.append(f"Vem de {w} derrotas seguidas.")
@@ -94,17 +95,17 @@ for S in B['series']:
         for q_ in ad: nota.append(f"Tem em atraso o jogo da {q_['j']}.ª jornada com {info[q_['adv']]['curto']} ({'casa' if q_['casa'] else 'fora'}), "+('com data por marcar.' if not q_['data'] else 'sem resultado conhecido.'))
         if B['notas'].get(t): nota.append(B['notas'][t])
         em=os.path.exists(os.path.join(R,'emblemas',K(t)+'.png'))
-        if not em: er(f'falta o emblema de {t}')
+        if not em: avisos.append(f'{t}: sem emblema, a página mostra a sigla')
         EQ[K(t)]=dict(sig=t,emblema=em,**{k:info[t][k] for k in('nome','curto','cor','cor2')},pos=i,reg=x,agora=None,casa=C,fora=O,zeros=z,branco=br,ratq=AT[t],rdef=DF[t],top4=top,u5=U,distancia=' '.join(d),forma=[q['r'] for q in u],fortes=P[:6],vigiar=W[:6],nota=' '.join(nota),
           res=[lim(q) for q in f],conhecidos=len(f),plantel=[dict(zip(CA,z)) for z in sorted(pq.get('j',[]),key=lambda z:-(z[4] or 0))],plantel_fonte=pq.get('fonte',''),parcial=bool(pq.get('parcial')),marcadores=mk,golos_omitidos=go,omitidos=JG['plantel'].get(t,{}).get('omitidos',0),sem_autor=x['gm']-sg,proximos=[dict(lim(q),hora=q['hora']) for q in px[:3]],tecnica=[dict(nome=a,funcao=b) for a,b in B['tecnica'].get(t,[])],**(QP.get(t) or dict(equipamentos=[],marca='',equip_nota='')))
     jog=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos'],hora=q['hora']) for (a,b),q in J.items()]
     rec=sorted((q for q in jog if q['j']==N and q['golos']),key=lambda q:q['data']);nx=[q for q in jog if q['j']==N+1];px=sorted((q for q in nx if not q['golos'] and q['data']),key=lambda q:(q['data'],q['hora'] or ''))
-    C_=lambda k:EQ[k]['curto'];av=[]
+    C_=lambda k:EQ[k]['curto'];av=[S['aviso']] if S.get('aviso') else []
     for q in jog:
         if not q['golos'] and (not q['data'] or q['data']<=hoje): av.append(f"Em atraso: {C_(q['casa'])}–{C_(q['fora'])}, da {q['j']}.ª jornada"+(', sem data marcada.' if not q['data'] else ', sem resultado conhecido.'))
         if q['golos'] and q['j']>N: av.append(f"Já jogado: {C_(q['casa'])} {q['golos'][0]}–{q['golos'][1]} {C_(q['fora'])}, da {q['j']}.ª jornada.")
     if sum(x['gm'] for x in T.values())!=sum(x['gs'] for x in T.values()): er('golos')
-    out.append(dict(id=S['id'],simples=True,nac=True,fem=True,nivel=S['nivel'],prova=S['nome'],curto=S['curto'],assoc='FPF',escalao='Seniores',jornada=N,apuram=I['apuram'],linhas=I['linhas'],zona=I['zona'],aviso=' '.join(av),
+    out.append(dict(id=S['id'],simples=True,nac=True,fem=True,fase=bool(S.get('fase')),nivel=S['nivel'],prova=S['nome'],curto=S['curto'],assoc='FPF',escalao='Seniores',jornada=N,apuram=I['apuram'],linhas=I['linhas'],zona=I['zona'],aviso=' '.join(av),
       ordem=[K(t) for t in ordem],equipas=EQ,jogos={},ultimos=rec,proxima=px,data_jog=JG['data'],marcadores=sorted(([m[0],K(t),m[1]] for t in L for m in JG['marcadores'].get(t,[])),key=lambda m:-m[2])[:20]))
     print(S['id'],f"{sum(bool(q['golos']) for q in jog)} jogos, {N}.ª jornada",[(t,T[t]['pts']) for t in ordem][:3],'sem treinador:',[t for t in L if not any(f.startswith('Treinador') and 'adj' not in f and 'guarda' not in f for _,f in B['tecnica'].get(t,[]))])
 des=set(B['tecnica'])|set(B['notas']);des-={e['t'] for S in B['series'] for e in S['equipas']}

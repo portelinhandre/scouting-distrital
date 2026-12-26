@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-26",
  "tecnica": {
   "SLB": [
    [
@@ -92,11 +92,114 @@
     "Hugo Chilrito",
     "Analista"
    ]
+  ],
+  "FAM": [
+   [
+    "Paulo Silva",
+    "Treinador"
+   ],
+   [
+    "Júnior Santos",
+    "Treinador-adjunto"
+   ],
+   [
+    "João Viana",
+    "Treinador de guarda-redes"
+   ],
+   [
+    "Gonçalo Cabeça",
+    "Departamento de performance"
+   ],
+   [
+    "David Cruz",
+    "Observador"
+   ]
+  ],
+  "REAL": [
+   [
+    "Daniel Gomes",
+    "Treinador"
+   ],
+   [
+    "Guilherme Nóbrega",
+    "Treinador-adjunto"
+   ]
+  ],
+  "SLBB": [
+   [
+    "Diogo Gomes",
+    "Treinador"
+   ],
+   [
+    "Diogo André",
+    "Treinador-adjunto"
+   ]
+  ],
+  "OUR": [
+   [
+    "Nuno Rodrigues",
+    "Treinador"
+   ]
+  ],
+  "SCPB": [
+   [
+    "Jorge Fernandes",
+    "Treinador"
+   ]
+  ],
+  "SET": [
+   [
+    "João Mugeiro",
+    "Treinador"
+   ],
+   [
+    "Patrícia Campos",
+    "Treinadora-adjunta"
+   ]
+  ],
+  "ALB": [
+   [
+    "Mario Ortiz",
+    "Treinador"
+   ],
+   [
+    "António Ortiz",
+    "Treinador-adjunto"
+   ]
+  ],
+  "GIL": [
+   [
+    "José Airosa",
+    "Treinador"
+   ]
+  ],
+  "RTI": [
+   [
+    "Tiago Moreira",
+    "Treinador"
+   ],
+   [
+    "Cláudio Araújo",
+    "Treinador-adjunto"
+   ]
+  ],
+  "JUV": [
+   [
+    "Sandra Fernandes",
+    "Treinadora"
+   ]
   ]
  },
  "notas": {
   "MAR": "Sporting e Marítimo trocaram a ordem das duas voltas: o jogo da 11.ª jornada, em casa do Sporting, já se disputou em setembro.",
-  "SCP": "Sporting e Marítimo trocaram a ordem das duas voltas: o jogo da 11.ª jornada, em casa do Sporting, já se disputou em setembro."
+  "SCP": "Sporting e Marítimo trocaram a ordem das duas voltas: o jogo da 11.ª jornada, em casa do Sporting, já se disputou em setembro.",
+  "REAL": "O jogo da 6.ª jornada com o Sporting B foi interrompido a 21 de novembro e concluído a 8 de dezembro. Resultado deduzido dos pontos e golos das tabelas, por confirmar em ficha: Real 7–0 EFF Setúbal (3.ª jornada).",
+  "SCPB": "O jogo da 6.ª jornada com o Real foi interrompido a 21 de novembro e concluído a 8 de dezembro. Resultado deduzido dos pontos e golos das tabelas, por confirmar em ficha: Sporting B 4–1 Fut. Benfica (3.ª jornada).",
+  "FUT": "Resultado deduzido dos pontos e golos das tabelas, por confirmar em ficha: Sporting B 4–1 Fut. Benfica (3.ª jornada) e Fut. Benfica 0–0 Benfica B (6.ª).",
+  "SLBB": "Resultado deduzido dos pontos e golos das tabelas, por confirmar em ficha: Fut. Benfica 0–0 Benfica B (6.ª jornada).",
+  "SET": "Resultado deduzido dos pontos e golos das tabelas, por confirmar em ficha: Real 7–0 EFF Setúbal (3.ª jornada). O clube entrou na prova pela desistência do Damaiense.",
+  "FAM": "O jogo da 5.ª jornada com a JuveForce está com 8–0, como no site do clube e nas tabelas; um jornal local noticiou 3–0.",
+  "JUV": "O jogo da 5.ª jornada em Famalicão está com 8–0, como no site do Famalicão e nas tabelas; um jornal local noticiou 3–0."
  },
  "series": [
   {
@@ -717,6 +820,702 @@
      "casa": "VAL",
      "fora": "BRA",
      "hora": null
+    }
+   ]
+  },
+  {
+   "id": "fii-n",
+   "nivel": "II Divisão",
+   "nome": "II Divisão feminina, Série Norte",
+   "curto": "II Divisão, Norte",
+   "fase": true,
+   "aviso": "Marcadoras: lista parcial, só com as que a pesquisa mostrou, e pode não incluir a última jornada.",
+   "ordem": [
+    "FAM",
+    "ALB",
+    "GIL",
+    "BRAB",
+    "RTI",
+    "JUV"
+   ],
+   "oficial": {
+    "FAM": 16,
+    "ALB": 15,
+    "GIL": 14,
+    "BRAB": 10,
+    "RTI": 6,
+    "JUV": 0
+   },
+   "golos": {
+    "FAM": [
+     23,
+     6
+    ],
+    "ALB": [
+     17,
+     6
+    ],
+    "GIL": [
+     14,
+     8
+    ],
+    "BRAB": [
+     11,
+     8
+    ],
+    "RTI": [
+     7,
+     18
+    ],
+    "JUV": [
+     4,
+     30
+    ]
+   },
+   "datas": [
+    "2026-09-19",
+    "2026-09-26",
+    "2026-10-17",
+    "2026-10-31",
+    "2026-11-07",
+    "2026-11-21",
+    "2026-12-19",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-30"
+   ],
+   "linhas": [
+    3
+   ],
+   "apuram": 3,
+   "topo": "zona de apuramento de campeão",
+   "artigo": "na",
+   "zona": "Do 1.º ao 3.º: fase de apuramento de campeão, com a manutenção garantida. Do 4.º ao 6.º: fase de manutenção e descida. As equipas B não podem subir à Liga BPI.",
+   "equipas": [
+    {
+     "t": "FAM",
+     "nome": "FC Famalicão",
+     "curto": "Famalicão",
+     "cor": "#173a56",
+     "cor2": "#f2c230"
+    },
+    {
+     "t": "ALB",
+     "nome": "Clube de Albergaria",
+     "curto": "Albergaria",
+     "cor": "#2b1b1e",
+     "cor2": "#e61923"
+    },
+    {
+     "t": "GIL",
+     "nome": "Gil Vicente FC",
+     "curto": "Gil Vicente",
+     "cor": "#1a4aa0",
+     "cor2": "#e0303a"
+    },
+    {
+     "t": "BRAB",
+     "nome": "SC Braga B",
+     "curto": "Braga B",
+     "cor": "#96141d",
+     "cor2": "#f2c230"
+    },
+    {
+     "t": "RTI",
+     "nome": "Sport Clube de Rio Tinto",
+     "curto": "Rio Tinto",
+     "cor": "#1b1a17",
+     "cor2": "#fede00"
+    },
+    {
+     "t": "JUV",
+     "nome": "JuveForce, ADC Ponte de Vagos",
+     "curto": "JuveForce",
+     "cor": "#1f3d5c",
+     "cor2": "#f2c230"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "data": "2026-09-19",
+     "casa": "ALB",
+     "fora": "FAM",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-19",
+     "casa": "JUV",
+     "fora": "GIL",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-19",
+     "casa": "BRAB",
+     "fora": "RTI",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-09-26",
+     "casa": "FAM",
+     "fora": "RTI",
+     "golos": [
+      5,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-09-26",
+     "casa": "GIL",
+     "fora": "ALB",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-09-26",
+     "casa": "BRAB",
+     "fora": "JUV",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-17",
+     "casa": "FAM",
+     "fora": "GIL",
+     "golos": [
+      2,
+      2
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-17",
+     "casa": "ALB",
+     "fora": "BRAB",
+     "golos": [
+      2,
+      1
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-17",
+     "casa": "RTI",
+     "fora": "JUV",
+     "golos": [
+      4,
+      2
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-31",
+     "casa": "BRAB",
+     "fora": "FAM",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-31",
+     "casa": "JUV",
+     "fora": "ALB",
+     "golos": [
+      0,
+      5
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-31",
+     "casa": "RTI",
+     "fora": "GIL",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-07",
+     "casa": "FAM",
+     "fora": "JUV",
+     "golos": [
+      8,
+      0
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-07",
+     "casa": "RTI",
+     "fora": "ALB",
+     "golos": [
+      1,
+      5
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-07",
+     "casa": "GIL",
+     "fora": "BRAB",
+     "golos": [
+      2,
+      2
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-21",
+     "casa": "FAM",
+     "fora": "ALB",
+     "golos": [
+      2,
+      1
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-21",
+     "casa": "GIL",
+     "fora": "JUV",
+     "golos": [
+      5,
+      1
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-12-12",
+     "casa": "RTI",
+     "fora": "BRAB",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-19",
+     "casa": "RTI",
+     "fora": "FAM",
+     "golos": [
+      0,
+      4
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-19",
+     "casa": "ALB",
+     "fora": "GIL",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-19",
+     "casa": "JUV",
+     "fora": "BRAB",
+     "golos": [
+      0,
+      4
+     ]
+    }
+   ],
+   "marcados": [
+    {
+     "j": 8,
+     "data": "2027-01-09",
+     "casa": "GIL",
+     "fora": "FAM",
+     "hora": "15h00"
+    },
+    {
+     "j": 9,
+     "data": "2027-01-16",
+     "casa": "FAM",
+     "fora": "BRAB",
+     "hora": "15h00"
+    },
+    {
+     "j": 9,
+     "data": "2027-01-16",
+     "casa": "GIL",
+     "fora": "RTI",
+     "hora": "15h00"
+    },
+    {
+     "j": 10,
+     "data": "2027-01-30",
+     "casa": "BRAB",
+     "fora": "GIL",
+     "hora": "15h00"
+    }
+   ]
+  },
+  {
+   "id": "fii-s",
+   "nivel": "II Divisão",
+   "nome": "II Divisão feminina, Série Sul",
+   "curto": "II Divisão, Sul",
+   "fase": true,
+   "aviso": "Marcadoras: lista parcial, só com as que a pesquisa mostrou, e pode não incluir a última jornada.",
+   "ordem": [
+    "REAL",
+    "SLBB",
+    "OUR",
+    "SCPB",
+    "FUT",
+    "SET"
+   ],
+   "oficial": {
+    "REAL": 21,
+    "SLBB": 13,
+    "OUR": 10,
+    "SCPB": 9,
+    "FUT": 5,
+    "SET": 2
+   },
+   "golos": {
+    "REAL": [
+     25,
+     9
+    ],
+    "SLBB": [
+     16,
+     7
+    ],
+    "OUR": [
+     14,
+     12
+    ],
+    "SCPB": [
+     11,
+     14
+    ],
+    "FUT": [
+     8,
+     17
+    ],
+    "SET": [
+     2,
+     17
+    ]
+   },
+   "datas": [
+    "2026-09-19",
+    "2026-09-26",
+    "2026-10-17",
+    "2026-10-31",
+    "2026-11-07",
+    "2026-11-21",
+    "2026-12-19",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-30"
+   ],
+   "linhas": [
+    3
+   ],
+   "apuram": 3,
+   "topo": "zona de apuramento de campeão",
+   "artigo": "na",
+   "zona": "Do 1.º ao 3.º: fase de apuramento de campeão, com a manutenção garantida. Do 4.º ao 6.º: fase de manutenção e descida. As equipas B não podem subir à Liga BPI.",
+   "equipas": [
+    {
+     "t": "REAL",
+     "nome": "Real SC",
+     "curto": "Real SC",
+     "cor": "#12407e",
+     "cor2": "#f2c230"
+    },
+    {
+     "t": "SLBB",
+     "nome": "SL Benfica B",
+     "curto": "Benfica B",
+     "cor": "#8d1220",
+     "cor2": "#f2c230"
+    },
+    {
+     "t": "OUR",
+     "nome": "Clube Atlético Ouriense",
+     "curto": "At. Ouriense",
+     "cor": "#2b1b1e",
+     "cor2": "#e01b22"
+    },
+    {
+     "t": "SCPB",
+     "nome": "Sporting CP B",
+     "curto": "Sporting B",
+     "cor": "#0a5c3b",
+     "cor2": "#f2c230"
+    },
+    {
+     "t": "FUT",
+     "nome": "Clube Futebol Benfica",
+     "curto": "Fut. Benfica",
+     "cor": "#1c1a1b",
+     "cor2": "#d8a657"
+    },
+    {
+     "t": "SET",
+     "nome": "Escola de Futebol Feminino de Setúbal",
+     "curto": "EFF Setúbal",
+     "cor": "#7a1a2c",
+     "cor2": "#f2c230"
+    }
+   ],
+   "resultados": [
+    {
+     "j": 1,
+     "data": "2026-09-19",
+     "casa": "SCPB",
+     "fora": "REAL",
+     "golos": [
+      1,
+      3
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-19",
+     "casa": "SLBB",
+     "fora": "FUT",
+     "golos": [
+      3,
+      1
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-19",
+     "casa": "OUR",
+     "fora": "SET",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-09-26",
+     "casa": "FUT",
+     "fora": "OUR",
+     "golos": [
+      3,
+      1
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-09-26",
+     "casa": "SLBB",
+     "fora": "REAL",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-09-26",
+     "casa": "SET",
+     "fora": "SCPB",
+     "golos": [
+      0,
+      1
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-17",
+     "casa": "SLBB",
+     "fora": "OUR",
+     "golos": [
+      4,
+      1
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-17",
+     "casa": "SCPB",
+     "fora": "FUT",
+     "golos": [
+      4,
+      1
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-17",
+     "casa": "REAL",
+     "fora": "SET",
+     "golos": [
+      7,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-31",
+     "casa": "OUR",
+     "fora": "SCPB",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-31",
+     "casa": "FUT",
+     "fora": "REAL",
+     "golos": [
+      2,
+      3
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-31",
+     "casa": "SLBB",
+     "fora": "SET",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-07",
+     "casa": "REAL",
+     "fora": "OUR",
+     "golos": [
+      4,
+      1
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-08",
+     "casa": "SCPB",
+     "fora": "SLBB",
+     "golos": [
+      0,
+      4
+     ]
+    },
+    {
+     "j": 5,
+     "data": "2026-11-07",
+     "casa": "SET",
+     "fora": "FUT",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-21",
+     "casa": "SET",
+     "fora": "OUR",
+     "golos": [
+      0,
+      2
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-12-08",
+     "casa": "REAL",
+     "fora": "SCPB",
+     "golos": [
+      3,
+      2
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-21",
+     "casa": "FUT",
+     "fora": "SLBB",
+     "golos": [
+      0,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-19",
+     "casa": "REAL",
+     "fora": "SLBB",
+     "golos": [
+      4,
+      3
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-19",
+     "casa": "OUR",
+     "fora": "FUT",
+     "golos": [
+      5,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-12-19",
+     "casa": "SCPB",
+     "fora": "SET",
+     "golos": [
+      3,
+      0
+     ]
+    }
+   ],
+   "marcados": [
+    {
+     "j": 8,
+     "data": "2027-01-09",
+     "casa": "OUR",
+     "fora": "SLBB",
+     "hora": "15h00"
+    },
+    {
+     "j": 8,
+     "data": "2027-01-09",
+     "casa": "FUT",
+     "fora": "SCPB",
+     "hora": "15h00"
     }
    ]
   }

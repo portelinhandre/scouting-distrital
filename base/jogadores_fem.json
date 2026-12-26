@@ -2180,6 +2180,1471 @@ null,
 ],
 "omitidos": 1,
 "golos_omitidos": 0
+},
+"REAL": {
+"j": [
+[
+"Ashton Blair",
+null,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Carlotta Stark",
+null,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Addison Ferreira",
+null,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Sara Fernandes",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Mafalda Almeida",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ellen Persson",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Carolina Rodrigues",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Madalena Costa",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Matos",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Margarida Silva",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Leonor Cruz",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Sara Vaz",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Karissa Vela",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Alex Day",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Silva",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Íris Ferreira",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Seema Sakran",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Silvestre",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Luana Sanches",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Lorena Santana",
+null,
+"AVA",
+null,
+null,
+3,
+0,
+0
+],
+[
+"Diana Barreto",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Mady Soumaré",
+null,
+"AVA",
+null,
+null,
+6,
+0,
+0
+],
+[
+"Oriana Cerqueira",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Dara Pereira",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Luena Massomba",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Cadidjatu Culubali",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 3,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "pesquisa nas páginas do zerozero, 2026/27"
+},
+"SLBB": {
+"j": [
+[
+"Mariana Ferreira",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Teresa Estebainha",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Diana Costa",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Janet Akekoromowei",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Matilde Rucha",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Joana Valente",
+null,
+null,
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 3,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "pesquisa nas páginas do zerozero, 2026/27"
+},
+"OUR": {
+"j": [
+[
+"Elena Cosmo",
+null,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Romina Rosário",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Lara António",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Larissa Melo",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Moreira",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Tânia Dias",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Natasha Wahnon",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 1,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "pesquisa nas páginas do zerozero, 2026/27"
+},
+"SCPB": {
+"j": [
+[
+"Sara Silva",
+null,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Alexis Valderrama",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Joana Facão",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Laura Gonçalves",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Joana Ramos",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Tatiana Reis",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Maria Leitão",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Leonor Boleto",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Laura Silva",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Vitória Cordeiro",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Iara Gonçalves",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Matilde Guimarães",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 8,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "pesquisa nas páginas do zerozero, 2026/27"
+},
+"FUT": {
+"j": [
+[
+"Letycia Bonifácio",
+null,
+"DEF",
+null,
+null,
+5,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "pesquisa nas páginas do zerozero, 2026/27"
+},
+"SET": {
+"j": [
+[
+"Constança Azevedo",
+null,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Raquel Pereira",
+null,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Soraia Aperta",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Sofia Cunha",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Correia",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Cinthia da Veiga",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Beatriz Sousa",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Madalena Louro",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Inês Peixe",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Beatriz Barreiras",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Madalena Galego",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Carlota Filipe",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Adriana Baguinho",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Silva",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Mafalda Nogueira",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Eunice Sousa",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Moita",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Guadalupe Bravo",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Andreia Mendonça",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Carolina Santana",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Andreia Cordeiro",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Mélanie Paulos",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Catarina Martinho",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": false,
+"fonte": "pesquisa nas páginas do zerozero, 2026/27"
+},
+"ALB": {
+"j": [
+[
+"Sofia Bernardo",
+null,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Carolina Vaz",
+null,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Leonor Martins",
+null,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Martyna Gasiorek",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Jéssica Gonçalves",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Mariana Couto",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Catarina Almeida",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Alba Llinás",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Sarina Heeb",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Kiki Dias",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Maria André",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Irlanda Lopes",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Joana Silva",
+null,
+"AVA",
+null,
+null,
+5,
+0,
+0
+],
+[
+"Ivânia Moreira",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Barata",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Joana Neves",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "pesquisa nas páginas do zerozero, 2026/27"
+},
+"GIL": {
+"j": [
+[
+"Carolina Gomes",
+12,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Mariana Simães",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Patrícia Dias",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Marthe Enlid",
+4,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Sara Teixeira",
+2,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Eva Cruz",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Manu Baptista",
+16,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Magui Oliveira",
+10,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Faith Dobosiewicz",
+85,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Nicole Cassamá",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Patrícia Barreiros",
+18,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Verónica Khudyakova",
+27,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Serena Queirós",
+21,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Rita Ramos",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Maria Ribeiro",
+42,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Diana Meriva",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 6,
+"golos_omitidos": 0,
+"parcial": false,
+"fonte": "site do Gil Vicente e pesquisa no zerozero, 2026/27"
+},
+"FAM": {
+"j": [
+[
+"Ana Alves",
+99,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Cayla White",
+1,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Kika Silva",
+31,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Gabriela Vinhas",
+3,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Karol Lima",
+44,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Andrea Mirón",
+4,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Zoé Sennelier",
+5,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Lexy Smith",
+18,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Eva Sampaio",
+22,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Patrícia Teixeira",
+72,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Francisca Carvalho",
+21,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Catarina Mairos",
+17,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Charlene Nowotny",
+10,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Andreia Freitas",
+77,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Olivia Alvarez",
+29,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Maria Gaspar",
+9,
+"AVA",
+null,
+null,
+8,
+0,
+0
+]
+],
+"omitidos": 3,
+"golos_omitidos": 0,
+"parcial": false,
+"fonte": "site do FC Famalicão, 2026/27"
+},
+"RTI": {
+"j": [
+[
+"Sabrina Araújo",
+null,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Letícia Cruzeiro",
+null,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Beatriz Costa",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Mariana Campos",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Sandra Gil",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Bruninha Rosa",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Maria Leonor Rêgo",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Leonor Granja",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Catarina Pereira",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Salomé Mota",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Constança Pires",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Beatriz Amorim",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "pesquisa nas páginas do zerozero, 2026/27"
+},
+"JUV": {
+"j": [
+[
+"Joana Lourenço",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Iara Dias",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "pesquisa nas páginas do zerozero, 2026/27"
+},
+"BRAB": {
+"j": [],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "pesquisa nas páginas do zerozero, 2026/27"
 }
 },
 "marcadores": {
@@ -2454,6 +3919,42 @@ null,
 "Mia Foster",
 1
 ]
+],
+"REAL": [
+[
+"Mady Soumaré",
+6
+],
+[
+"Lorena Santana",
+3
 ]
+],
+"SLBB": [],
+"OUR": [],
+"SCPB": [],
+"FUT": [
+[
+"Letycia Bonifácio",
+5
+]
+],
+"SET": [],
+"FAM": [
+[
+"Maria Gaspar",
+8
+]
+],
+"ALB": [
+[
+"Joana Silva",
+5
+]
+],
+"GIL": [],
+"BRAB": [],
+"RTI": [],
+"JUV": []
 }
 }
