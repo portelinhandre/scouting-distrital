@@ -1,0 +1,19 @@
+{
+ "S29-STM": "S27-SMA",
+ "S29-AMO": "AMO",
+ "S2-BAR": "BAR",
+ "S29-COI": "CIN",
+ "S29-MON": "CMO",
+ "S2-ACA": "FEM-ACA",
+ "S27-ACA": "FEM-ACA",
+ "S29-ACA": "FEM-ACA",
+ "S2-ACV": "FEM-ACV",
+ "S27-ACV": "FEM-ACV",
+ "S29-ACV": "FEM-ACV",
+ "S27-EST": "FEM-AMA",
+ "S29-AMA": "FEM-AMA",
+ "S2-BOA": "FEM-BOA",
+ "S2-BRB": "FEM-BRA",
+ "S27-BRB": "FEM-BRA",
+ "S2-CPI": "FEM-CPI"
+}

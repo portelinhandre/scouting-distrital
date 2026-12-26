@@ -1483,6 +1483,16 @@
      "data": "2026-11-07"
     },
     {
+     "j": 7,
+     "casa": "ACV",
+     "fora": "ALC",
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-11-08"
+    },
+    {
      "j": 8,
      "casa": "SAJ",
      "fora": "CEL",
@@ -1528,6 +1538,16 @@
      "fora": "ACV",
      "golos": [
       1,
+      1
+     ],
+     "data": null
+    },
+    {
+     "j": 8,
+     "casa": "ALC",
+     "fora": "SAL",
+     "golos": [
+      2,
       1
      ],
      "data": null
@@ -1644,6 +1664,17 @@
      "data": null
     },
     {
+     "j": 10,
+     "casa": "ACV",
+     "fora": "SAL",
+     "golos": [
+      1,
+      6
+     ],
+     "data": null,
+     "deduzido": true
+    },
+    {
      "j": 11,
      "casa": "MON",
      "fora": "POB",
@@ -1707,7 +1738,7 @@
     }
    ],
    "zona": "Os dois primeiros passam ao apuramento de campeão. O Salgueiros, 3.º, também lá chegou, pelo play-off.",
-   "nota": "Faltam três resultados: Académico Viseu–Alcains, Alcains–Salgueiros e Académico Viseu–Salgueiros. Pelas contas da tabela, ganharam Académico Viseu, Alcains e Salgueiros, por esta ordem; o marcador está por confirmar."
+   "nota": ""
   },
   {
    "id": "s2c",

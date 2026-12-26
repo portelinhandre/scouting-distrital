@@ -3,7 +3,7 @@ import json,os,sys
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/sub15b.json'),encoding='utf-8'))
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];K=lambda t:'S2-'+t
 pl=lambda n,a,b:f"{n} {a if n==1 else b}"
-tem=lambda t:os.path.exists(os.path.join(R,'emblemas',K(t)+'.png'))
+IG=json.load(open(os.path.join(R,'base/emblemas_iguais.json')));tem=lambda t:os.path.exists(os.path.join(R,'emblemas',K(t)+'.png')) or IG.get(K(t),False)
 F3=B['fase3'];nomes={};onde={}
 # equipamentos do mesmo clube, já na plataforma (a página copia-os da equipa sénior)
 from equip_jovens import eqj

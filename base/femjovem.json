@@ -1364,6 +1364,16 @@
       2,
       0
      ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-07",
+     "casa": "RTI",
+     "fora": "SLB",
+     "golos": [
+      2,
+      5
+     ]
     }
    ],
    "tabela": {
@@ -1488,8 +1498,7 @@
    ],
    "emb": {
     "VSCB": "FEM-VSC",
-    "MIR": "S2-MIR",
-    "FIN": 0
+    "MIR": "S2-MIR"
    },
    "kit": {
     "VSCB": "FEM-VSC"
@@ -2948,7 +2957,6 @@
     "TON": "S27-TON",
     "BEM": "NAC-BEI",
     "NAV": "NAC-NAV",
-    "JUV": 0,
     "UNI": "S29-UNI"
    },
    "kit": {
@@ -3533,7 +3541,6 @@
     ]
    ],
    "emb": {
-    "BVA": 0,
     "CDE": "S27-CAD"
    },
    "kit": {},
@@ -4462,7 +4469,6 @@
     ]
    ],
    "emb": {
-    "ESA": 0,
     "MOI": "MOI"
    },
    "kit": {

@@ -1777,9 +1777,11 @@
      "j": 1,
      "casa": "ELV",
      "fora": "LUS",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      2,
+      0
+     ],
+     "data": "2026-11-08"
     },
     {
      "j": 1,

@@ -573,9 +573,12 @@
      "j": 7,
      "casa": "FAM",
      "fora": "DIO",
-     "golos": null,
+     "golos": [
+      6,
+      1
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 7,
@@ -621,17 +624,21 @@
      "j": 7,
      "casa": "BRB",
      "fora": "PEN",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      6,
+      2
+     ],
+     "data": null
     },
     {
      "j": 8,
      "casa": "DIO",
      "fora": "BRB",
-     "golos": null,
-     "data": null,
-     "desfecho": "D"
+     "golos": [
+      0,
+      3
+     ],
+     "data": null
     },
     {
      "j": 8,
@@ -777,9 +784,11 @@
      "j": 10,
      "casa": "GIL",
      "fora": "VIZ",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      1,
+      0
+     ],
+     "data": "2026-11-28"
     },
     {
      "j": 10,
@@ -825,17 +834,22 @@
      "j": 11,
      "casa": "FAM",
      "fora": "GIL",
-     "golos": null,
-     "data": null,
-     "desfecho": "D"
+     "golos": [
+      0,
+      2
+     ],
+     "data": null
     },
     {
      "j": 11,
      "casa": "VIZ",
      "fora": "PEN",
-     "golos": null,
+     "golos": [
+      2,
+      1
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 11,
@@ -1645,9 +1659,12 @@
      "j": 10,
      "casa": "LOU",
      "fora": "ESP",
-     "golos": null,
+     "golos": [
+      2,
+      1
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 11,
@@ -1703,9 +1720,11 @@
      "j": 11,
      "casa": "ESP",
      "fora": "POB",
-     "golos": null,
-     "data": null,
-     "desfecho": "D"
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
     }
    ],
    "zona": "Os dois primeiros passam ao apuramento de campeão.",
@@ -2289,8 +2308,7 @@
       2,
       0
      ],
-     "data": null,
-     "deduzido": true
+     "data": "2026-11-07"
     },
     {
      "j": 7,
@@ -2316,17 +2334,23 @@
      "j": 7,
      "casa": "CAD",
      "fora": "ARR",
-     "golos": null,
+     "golos": [
+      4,
+      1
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 8,
      "casa": "SER",
      "fora": "CAD",
-     "golos": null,
+     "golos": [
+      2,
+      1
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 8,
@@ -2342,9 +2366,11 @@
      "j": 8,
      "casa": "BOR",
      "fora": "MRZ",
-     "golos": null,
-     "data": null,
-     "desfecho": "D"
+     "golos": [
+      2,
+      3
+     ],
+     "data": null
     },
     {
      "j": 8,
@@ -2421,9 +2447,11 @@
      "j": 9,
      "casa": "SPB",
      "fora": "ARR",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      7,
+      1
+     ],
+     "data": "2026-11-21"
     },
     {
      "j": 9,
@@ -2449,9 +2477,11 @@
      "j": 10,
      "casa": "BOR",
      "fora": "SER",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      3,
+      1
+     ],
+     "data": "2026-11-28"
     },
     {
      "j": 10,
@@ -3141,9 +3171,11 @@
      "j": 7,
      "casa": "VAS",
      "fora": "DES",
-     "golos": null,
-     "data": null,
-     "desfecho": "E"
+     "golos": [
+      3,
+      3
+     ],
+     "data": null
     },
     {
      "j": 7,
@@ -3198,17 +3230,23 @@
      "j": 8,
      "casa": "DES",
      "fora": "BEL",
-     "golos": null,
+     "golos": [
+      2,
+      2
+     ],
      "data": null,
-     "desfecho": "E"
+     "deduzido": true
     },
     {
      "j": 8,
      "casa": "ALM",
      "fora": "VAS",
-     "golos": null,
+     "golos": [
+      3,
+      1
+     ],
      "data": null,
-     "desfecho": "V"
+     "deduzido": true
     },
     {
      "j": 9,
@@ -3253,9 +3291,11 @@
      "j": 9,
      "casa": "BEL",
      "fora": "ALM",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      1,
+      0
+     ],
+     "data": null
     },
     {
      "j": 9,
