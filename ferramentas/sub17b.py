@@ -89,6 +89,8 @@ for S in B['series']:
     con=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos']) for (a,b),q in J.items() if q['golos']]
     n=len(con);de=sum(q['des'] is not None for q in J.values());ded=sum(bool(r.get('deduzido')) for r in S['resultados'])
     av=f'Primeira fase concluída. Conhecem-se {n} dos 66 resultados; '+('dos outros' if de==66-n else 'de mais')+f' {de} sabe-se quem ganhou ou se houve empate, mas falta o marcador. {ded} foram deduzidos das tabelas publicadas, sem notícia direta.'
+    av=av.replace('; de mais 0 sabe-se quem ganhou ou se houve empate, mas falta o marcador','')
+    if n==66: av=f'Primeira fase concluída. Conhecem-se os {n} resultados.'+(f' {ded} foram deduzidos das tabelas publicadas, sem notícia direta.' if ded else '')
     out.append(dict(id=S['id'],f3='s27f',simples=True,fim=True,prova=f"Nacional Sub-17, II\u00a0Divisão, Série\u00a0{S['serie']}",curto=f"II Div. Série {S['serie']}",assoc='FPF',escalao='Sub-17',jornada=11,apuram=2,zona=S['zona'],
       aviso=av+(' '+S['nota'] if S['nota'] else ''),ordem=[K(x['t']) for x in tab],equipas=EQ,jogos={},ultimos=sorted((q for q in con if q['j']>=10),key=lambda q:-q['j']),proxima=[],marcadores=[]))
     print('Série',S['serie'],len(con),'de 66 resultados')

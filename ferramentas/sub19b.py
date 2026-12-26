@@ -99,6 +99,8 @@ for S in B['series']:
     n=len(con);de=sum(q['des'] is not None for q in J.values());ded=sum(bool(r.get('deduzido')) for r in S['resultados'])
     sem=nt-n-de
     av=f'Primeira fase concluída. Conhecem-se {n} dos {nt} resultados; de mais {de} sabe-se quem ganhou ou se houve empate, mas falta o marcador'+(f', e de {sem} não se sabe nada' if sem else '')+f'. {ded} foram deduzidos das tabelas publicadas e dos registos das equipas, sem notícia direta.'+('' if fim else ' A tabela é a da 10.ª jornada: da 11.ª só se conhece um resultado. Passam à subida '+' e '.join(nomes[t][1] for t in L if t in CA['equipas'])+'.')
+    av=av.replace('; de mais 0 sabe-se quem ganhou ou se houve empate, mas falta o marcador','')
+    if n==nt: av=f'Primeira fase concluída. Conhecem-se os {n} resultados.'+(f' {ded} foram deduzidos das tabelas publicadas, sem notícia direta.' if ded else '')
     out.append(dict(id=S['id'],f3='s29f',simples=True,fim=True,parcial=not fim,prova=f"Nacional Sub-19, II\u00a0Divisão, Série\u00a0{S['serie']}",curto=f"II Div. Série {S['serie']}",assoc='FPF',escalao='Sub-19',jornada=lim,apuram=2,zona=S['zona'],
       aviso=av+(' '+S['nota'] if S['nota'] else ''),ordem=[K(x['t']) for x in tab],equipas=EQ,jogos={},ultimos=sorted((q for q in con if q['j']>=10),key=lambda q:-q['j']),proxima=[],marcadores=[]))
     print('Série',S['serie'],len(con),'de',nt,'resultados,',de,'só com desfecho')
