@@ -77,7 +77,12 @@ for S in B['provas']:
     AT=lambda t:1+sum(y['gm']>REG[t]['gm'] for y in REG.values());DF=lambda t:1+sum(y['gs']<REG[t]['gs'] for y in REG.values());EQ={}
     for t in ordem:
         x=REG[t];L=sorted(H[t],key=lambda y:(y['data'] or '9',y['j'] or 99));V,W=leitura(L,x,None if P and not fi else (AT(t),DF(t),n)) if x['j'] else (['Por confirmar: faltam resultados desta equipa.'],)*2;cc=sum(bool(y['r']) for y in L)
-        u=[y['r'] for y in L if y['data']][-5:];f3={}
+        u5=[y for y in L if y['data']][-5:];u=[y['r'] for y in u5];f3={}
+        if P and len(u)==5 and x['v']!=x['j']:
+            # A forma só vale se não faltar nenhum jogo desde o primeiro dos cinco: uma jornada sem jogo só passa se for folga provada (todas as adversárias por defrontar jogaram com outras).
+            pj=min((y['j'] for y in u5 if y['j']),default=1);JT=lambda t:{g['j'] for g in G if t in(g['casa'],g['fora'])}
+            fa=[a for a in nm if a!=t and not any({a,t}=={g['casa'],g['fora']} for g in G)]
+            if any(not y['data'] and (y['j'] or 99)>=pj for y in L) or any(m not in JT(t) and not(fi and all(m in JT(a) for a in fa)) for m in range(pj,jor+1)): u=[]
         if not P:
             ca=t in F['campeao'];gr=F['campeao'] if ca else F['manutencao'];jf=[q for q in F['jc' if ca else 'jm'] if t in q[1:3]]
             jg=lambda q:dict(j=q[4],data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3])
@@ -102,6 +107,6 @@ if F2:
     if set(W)!=set(Q): print('ERRO: apurados sem série',set(Q)-set(W));sys.exit(1)
     f3.append(dict(id=F2['id'],fem=True,nivel='Formação',escalao='Sub-19',nome=F2['nome'],curto='Sub-19 II, 2.ª fase',titulo='II Divisão Feminina Sub-19: 2.ª\u00a0fase',lead='As duas primeiras de cada série e as duas melhores terceiras, em duas séries de oito.',tc='Série Norte',tm='Série Sul',resumo='Séries Norte e Sul, 16 equipas',
       eq={K(t):dict(nome=e['nome'],curto=e['curto'],sig=t,emblema=e['emblema'],serie=o['id'][-1].upper(),leg=f"{e['pos']}.º na Série {o['id'][-1].upper()}") for t,(o,e) in W.items()},
-      campeao=dict(texto='Oito equipas, a duas voltas, em 14 jornadas, desde 5 de dezembro. O Valadares Gaia ganhou ao Rio Ave na 1.ª jornada, por um resultado que falta confirmar. Como faltam resultados, ainda não há tabela.',inicio='2026-12-05',tabela=[],equipas=[K(t) for t in F2['campeao']],jogos=[jg(q) for q in F2['jc']]),
-      manutencao=dict(texto='Oito equipas, a duas voltas, em 14 jornadas, desde 5 de dezembro. Os Vidreiros e o Atlético Ouriense ganharam na 1.ª jornada, por resultados que faltam confirmar, e o 1–1 do Casa Pia–Tondela sai das contas das duas equipas. Como faltam resultados, ainda não há tabela.',inicio='2026-12-05',equipas=[K(t) for t in F2['manutencao']],series=[],jogos=[jg(q) for q in F2['jm']])))
+      campeao=dict(texto='Oito equipas, a duas voltas, em 14 jornadas, desde 5 de dezembro. Dos 12 jogos das três primeiras jornadas conhecem-se oito resultados: o Valadares Gaia ganhou os dois jogos de que se sabe o marcador e o Rio Ave perdeu os três. Como faltam resultados, ainda não há tabela.',inicio='2026-12-05',tabela=[],equipas=[K(t) for t in F2['campeao']],jogos=[jg(q) for q in F2['jc']]),
+      manutencao=dict(texto='Oito equipas, a duas voltas, em 14 jornadas, desde 5 de dezembro. Os Vidreiros e o Atlético Ouriense ganharam na 1.ª jornada, por resultados que faltam confirmar. O Tondela empatou 1–1 com o Casa Pia e ganhou 2–0 ao Amora. Como faltam resultados, ainda não há tabela.',inicio='2026-12-05',equipas=[K(t) for t in F2['manutencao']],series=[],jogos=[jg(q) for q in F2['jm']])))
 json.dump(dict(atualizado=hoje,provas=out,fase3=f3),open(os.path.join(R,'femjovem.json'),'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'));print('escrito')
