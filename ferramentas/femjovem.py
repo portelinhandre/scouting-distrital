@@ -41,7 +41,7 @@ def leitura(L,x,rk):
 F=B['fase'];TX=dict(campeao='Os seis primeiros da 1.ª fase, a duas voltas, em 10 jornadas, de 9 de janeiro a 1 de maio. Só se conhece o calendário do FC Porto; o resto está por confirmar.',manutencao='Os seis últimos da 1.ª fase, a duas voltas. O calendário está quase todo por confirmar.')
 for S in B['provas']:
     K=lambda t:S['k']+'-'+t;nm={t:x for t,*x in S['equipas']};G=S['jogos'];P=S.get('tabela');n=len(nm);H={t:[] for t in nm};X={t:[] for t in nm}
-    erros+=[f'falta o emblema {K(t)}' for t in nm if not os.path.exists(os.path.join(R,'emblemas',K(t)+'.png'))]
+    erros+=[f'falta o emblema FEM-{t}' for t in nm if not os.path.exists(os.path.join(R,'emblemas','FEM-'+t+'.png'))]
     erros+=[f'equipa técnica de equipa desconhecida: {t}' for t in S['tecnica'] if t not in nm]
     vis=set()
     for g in G:

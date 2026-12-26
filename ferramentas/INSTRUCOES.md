@@ -203,7 +203,7 @@ Onde se acharam mais resultados: a API de notícias da Rádio Cova da Beira (`ht
 
 ## Formação feminina (Liga Feminina Sub-19 e Liga Feminina Sub-17)
 - Rotas `#feminino-formacao`, `#f19` (1.ª fase), `#f19f` (2.ª fase) e `#f17`. **Nunca juntar nomes de jogadoras**, nem de marcadoras: são menores. As fichas de jogadoras só servem para tirar resultados.
-- Ficheiros: `base/femjovem.json` e o motor `ferramentas/femjovem.py`, que escreve `femjovem.json`. Correr depois de `feminino.py`, porque reutiliza os equipamentos da equipa sénior (`FEM-XXX`). Emblemas `F19-XXX.png` e `F17-XXX.png`.
+- Ficheiros: `base/femjovem.json` e o motor `ferramentas/femjovem.py`, que escreve `femjovem.json`. Correr depois de `feminino.py`, porque reutiliza os equipamentos da equipa sénior (`FEM-XXX`). Os emblemas são os `FEM-XXX.png` do clube: não os copiar com outro nome, porque o artifact só aceita 512 ficheiros.
 - `jogos`: `golos` fica `null` num jogo por disputar ou por confirmar; `des` (V/E/D, para a equipa da casa) guarda um desfecho sem marcador; `j` pode ser `null` se a jornada não se conhece.
 - Sub-19: a tabela é calculada com os 66 jogos. Faltam Racing Power–Marítimo (J9), Racing Power–Benfica e Torreense–Albergaria (J11) e o Albergaria–Vitória SC, adiado para 3/1/2027. O Torreense–SC Braga 1–1 (J9) só tem uma fonte. A 2.ª fase começa a 9/1/2027 (`fase.jc` campeão, `fase.jm` manutenção: `[data, casa, fora, golos, jornada]`); só se conhece o calendário do FC Porto e o Famalicão–Albergaria de 16/1.
 - Sub-17: 12 equipas, 22 jornadas. `tabela.lugar` e `tabela.reg` guardam só os lugares e números publicados que se encontraram; sem fonte ficam de fora e a página mostra um traço. Atualizar os dois juntos.
