@@ -1,6 +1,6 @@
 # Constrói sub19b.json (Nacional Sub-19, II Divisão) a partir de base/sub19b.json: primeira fase e 2.ª fase (subida e manutenção).
 # 'jornada' é a última com tabela; 'parcial' marca uma equipa em que só contam os resultados conhecidos; 'desistiu' tira a equipa e os jogos dela.
-# 'deduzido': resultado único que cumpre as tabelas publicadas. 'desfecho': V/E/D da equipa da casa quando falta o marcador. Sem nomes de jogadores, por serem menores.
+# 'deduzido': resultado único que cumpre as tabelas publicadas. 'desfecho': V/E/D da equipa da casa quando falta o marcador. Plantéis: equip_jovens.py.
 import json,os,sys
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/sub19b.json'),encoding='utf-8'))
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];K=lambda t:'S29-'+t
@@ -9,6 +9,7 @@ IG=json.load(open(os.path.join(R,'base/emblemas_iguais.json')));tem=lambda t:os.
 F3=B['fase3'];nomes={};onde={}
 # equipamentos do mesmo clube, já na plataforma (a página copia-os da equipa sénior)
 from equip_jovens import eqj
+from equip_jovens import plantel,PLANTEIS as PL
 KIT=dict(NOG='FEM-NOG',LIM='NAC-LIM',SAN='NAC-SAJ',SER='NAC-STN',CAL='NAC-CAL',BEL='NAC-BEL',JUV='NAC-JUV',LDC='NAC-LOU',VAR='NAC-VAR',PAC='NAC-PAC',BMR='NAC-BEI',MRV='NAC-MLV',ELV='NAC-ELV',LGC='NAC-LUS',ATL='NAC-ATL',AMO='NAC-AMO',VFC='NAC-VFC',COI='CIN',MON='CMO')
 def tabela(L,jogos):
     T={t:dict(t=K(t),j=0,v=0,e=0,d=0,gm=0,gs=0,pts=0) for t in L}
@@ -94,7 +95,7 @@ for S in B['series']:
         f3=dict(fase=fc,serie=next((s['nome'] for s in MA['series'] if t in s['equipas']),None),adv=[K(a) for a in grupo.get(t,[]) if a!=t],jogos=[jogo(q) for q in mj])
         if any(q[3] for q in mj):
             G=grupo[t];f3['reg']=next(dict(y,pos=i) for i,y in enumerate(tabela(G,[q for _,q in jf if q[1] in G]),1) if y['t']==K(t))
-        EQ[K(t)]=dict(sig=t,emblema=tem(t),nome=nomes[t][0],curto=nomes[t][1],cor='#0c3f48',cor2='#ffc53d',pos=pos,reg={k:x[k] for k in('j','v','e','d','gm','gs','pts')},agora=ag,forma=[q['r'] for q in u] if ok else [],fortes=F[:5],vigiar=W[:5],res=res,conhecidos=len(con),proximos=[],f3=f3,tecnica=[dict(nome=a,funcao=f) for a,f in B['tecnica'].get(t,{}).get('l',[])],**({'kit':KIT[t]} if t in KIT else eqj('sub19b',t)),**({'nota':'Falta saber quem ganhou em alguns jogos: a tabela conta só os '+str(x['j'])+' resultados conhecidos até à 10.ª jornada.'} if x.get('parcial') else {}))
+        EQ[K(t)]=dict(**plantel(K(t)),sig=t,emblema=tem(t),nome=nomes[t][0],curto=nomes[t][1],cor='#0c3f48',cor2='#ffc53d',pos=pos,reg={k:x[k] for k in('j','v','e','d','gm','gs','pts')},agora=ag,forma=[q['r'] for q in u] if ok else [],fortes=F[:5],vigiar=W[:5],res=res,conhecidos=len(con),proximos=[],f3=f3,tecnica=[dict(nome=a,funcao=f) for a,f in B['tecnica'].get(t,{}).get('l',[])],**({'kit':KIT[t]} if t in KIT else eqj('sub19b',t)),**({'nota':'Falta saber quem ganhou em alguns jogos: a tabela conta só os '+str(x['j'])+' resultados conhecidos até à 10.ª jornada.'} if x.get('parcial') else {}))
     con=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos']) for (a,b),q in J.items() if q['golos']]
     n=len(con);de=sum(q['des'] is not None for q in J.values());ded=sum(bool(r.get('deduzido')) for r in S['resultados'])
     sem=nt-n-de
@@ -104,6 +105,7 @@ for S in B['series']:
     out.append(dict(id=S['id'],f3='s29f',simples=True,fim=True,parcial=not fim,prova=f"Nacional Sub-19, II\u00a0Divisão, Série\u00a0{S['serie']}",curto=f"II Div. Série {S['serie']}",assoc='FPF',escalao='Sub-19',jornada=lim,apuram=2,zona=S['zona'],
       aviso=av+(' '+S['nota'] if S['nota'] else ''),ordem=[K(x['t']) for x in tab],equipas=EQ,jogos={},ultimos=sorted((q for q in con if q['j']>=10),key=lambda q:-q['j']),proxima=[],marcadores=[]))
     print('Série',S['serie'],len(con),'de',nt,'resultados,',de,'só com desfecho')
+erros+=[f'plantel de equipa desconhecida: {k}' for k in PL if k.startswith(K('')) and k[4:] not in nomes]
 erros+=[f'equipa técnica de equipa desconhecida: {t}' for t in B['tecnica'] if t not in nomes]
 if erros: print('ERRO:','\n'.join(erros));sys.exit(1)
 fase3=dict(id='s29f',escalao='Sub-19',nome='2.ª fase',curto='II Div. 2.ª fase',titulo='Nacional Sub-19, II\u00a0Divisão: 2.ª\u00a0fase',lead='Dez equipas vão à fase de subida e 39 à manutenção.',tc='Fase de subida',resumo='Subida e manutenção, a partir de 9 de janeiro',eq={K(t):dict(nome=n,curto=c,sig=t,emblema=tem(t),serie=onde.get(t),**({'via':ilha[t]} if t in ilha else {})) for t,(n,c) in nomes.items()},

@@ -169,7 +169,9 @@ Ficheiros próprios: `base/sub17b.json` (dados) → `python3 ferramentas/sub17b.
 
 ## Nacional Sub-19, I Divisão (FPF)
 
-Ficheiros próprios: `base/sub19.json` (dados) → `python3 ferramentas/sub19.py AAAA-MM-DD` → `sub19.json` (o que a página lê). Mesmas regras dos outros escalões jovens: só dados de equipa, nunca nomes de jogadores, só a época 2026/27. Os emblemas são `emblemas/S19-XXX.png`.
+Ficheiros próprios: `base/sub19.json` (dados) → `python3 ferramentas/sub19.py AAAA-MM-DD` → `sub19.json` (o que a página lê). Só dados de equipa e plantéis, só a época 2026/27. Os emblemas são `emblemas/S19-XXX.png`.
+
+**Plantéis dos Sub-19 (I e II Divisão):** o dono da plataforma decidiu mostrá-los. Estão em `base/plantel_sub19.json`, com a chave da página (`S19-SCP`, `S29-VFC`), e só levam nome, número e posição: nunca idades, datas de nascimento nem fotografias. Só entram listas identificadas como 2026/27; muitas páginas do zerozero aparecem na pesquisa sem época ou com um plantel antigo. As fichas de jogo da FPF que o dono enviar prevalecem. Nos Sub-15, nos Sub-17 e na formação feminina continua a não haver nomes.
 
 - **Primeira fase em curso**: 2 séries de 10, 18 jornadas. Em `jogos` estão os 90 jogos de cada série: conhecem-se os 80 das jornadas 1 a 16; os de 9 e 16 de janeiro (17.ª e 18.ª) têm `golos` a `null`. Preenche `golos` e corrige `data` se o jogo mudar de dia. O motor calcula a tabela, os últimos resultados, o próximo jogo e a distância ao 4.º lugar.
 - `pontos`: pontos de uma tabela publicada e a jornada dela. Atualiza-os todas as semanas: se não baterem com os resultados, o motor para.
@@ -182,12 +184,12 @@ Ficheiros próprios: `base/sub19.json` (dados) → `python3 ferramentas/sub19.py
 
 ## Nacional Sub-19, II Divisão (FPF)
 
-Ficheiros próprios: `base/sub19b.json` (dados) → `python3 ferramentas/sub19b.py AAAA-MM-DD` → `sub19b.json` (o que a página lê). Mesmas regras dos sub-15: só pesquisa normal, só dados de equipa, nunca nomes de jogadores, só a época 2026/27. Os emblemas são `emblemas/S29-XXX.png`; sem ficheiro, a página mostra a sigla.
+Ficheiros próprios: `base/sub19b.json` (dados) → `python3 ferramentas/sub19b.py AAAA-MM-DD` → `sub19b.json` (o que a página lê). Só pesquisa normal e só a época 2026/27. Plantéis: ver a regra dos Sub-19 na I Divisão. Os emblemas são `emblemas/S29-XXX.png`; sem ficheiro, a página mostra a sigla.
 
 Onde se acharam mais resultados: a API de notícias da Rádio Cova da Beira (`https://rcb-radiocovadabeira.pt/wp-json/wp/v2/posts?search=sertanense`, crónicas do Sertanense e do Gouveia com resultados de toda a Série C) e a pesquisa normal por «Perfil do Treinador» ou por fichas de 2026/27 do clube, com os adversários e as datas, que devolve os últimos jogos com marcador.
 
 - Primeira fase concluída a 19/12/2026: quatro séries de 12 equipas, 11 jornadas. `deduzido` e `desfecho` como no Sub-17, II Divisão.
-- `jornada` é a última com tabela completa: 11 nas quatro séries. Os resultados da 11.ª das Séries A, B e C vieram da página da FPF, num print do dono da plataforma. Empates em pontos ordenados pelo confronto direto. Só faltam os marcadores de Académica–Elvas, Caldas–Elvas, Elvas–Marialvas e Quarteirense–Portimonense.
+- `jornada`: 11 nas quatro séries. Prova fechada com os 253 resultados; as jornadas 2, 6 e 10 da Série C, a 4 da Série D e a 11 de A, B e C vieram da página da FPF, em prints do dono da plataforma. Empates em pontos ordenados pelo confronto direto.
 - `parcial: true` numa linha da tabela (Série C): contam só os resultados conhecidos. Tira a marca quando a linha ficar completa.
 - Série B: o Boavista desistiu (`desistiu`) e os jogos dele foram anulados. A sigla BOA mantém-se em `equipas` só para o calendário por matriz bater certo.
 - Série D: Montijo–Lusitano (10.ª) acabou 1–1 (zerozero); um jornal noticiou 1–0, mas a tabela dele também dava empate.

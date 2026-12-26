@@ -1,12 +1,14 @@
-# Constrói sub19.json (Nacional Sub-19, I Divisão) a partir de base/sub19.json, com a primeira fase em curso ou concluída. Sem nomes de jogadores, por serem menores.
+# Constrói sub19.json (Nacional Sub-19, I Divisão) a partir de base/sub19.json, com a primeira fase em curso ou concluída. Plantéis: equip_jovens.py.
 import json,os,sys
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/sub19.json'),encoding='utf-8'))
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];K=lambda t:'S19-'+t
 pl=lambda n,a,b:f"{n} {a if n==1 else b}"
 # equipamentos do mesmo clube, já na plataforma (a página copia-os da equipa sénior)
 from equip_jovens import eqj
+from equip_jovens import plantel,PLANTEIS as PL
 KIT=dict(BRA='NAC-BRB',VSC='NAC-VSB',ALV='NAC-ALB',MAF='NAC-MAF',STC='NAC-SCB')
 todas={t for S in B['series'] for t,_,_ in S['equipas']}
+erros+=[f'plantel de equipa desconhecida: {k}' for k in PL if k.startswith(K('')) and k[4:] not in todas]
 erros+=[f'equipa técnica de equipa desconhecida: {t}' for t in B['tecnica'] if t not in todas]
 erros+=[f'falta o emblema {K(t)}' for t in sorted(todas) if not os.path.exists(os.path.join(R,'emblemas',K(t)+'.png'))]
 for S in B['series']:
@@ -54,7 +56,7 @@ for S in B['series']:
             if pos<=4: d=x['pts']-c5;mx=max(y['pts']+3*(18-y['j']) for y in tab[4:]);dist='Já garantiu o apuramento de campeão.' if x['pts']>mx else (f"{pl(d,'ponto','pontos')} acima do 5.º lugar, o primeiro da manutenção." if d else 'Em igualdade de pontos com o 5.º lugar, o primeiro da manutenção.')
             else: d=c4-x['pts'];dist='Já não chega aos quatro primeiros: vai jogar a manutenção.' if d>falta else (f"A {pl(d,'ponto','pontos')} do 4.º lugar, o último do apuramento de campeão, com {falta} por disputar." if d else 'Em igualdade de pontos com o 4.º lugar, o último do apuramento de campeão.')
         for y in L: y.pop('m');y.pop('s')
-        EQ[K(t)]=dict(sig=t,emblema=True,nome=nm[t][0],curto=nm[t][1],cor='#0c3f48',cor2='#ffc53d',pos=pos,reg={c:x[c] for c in('j','v','e','d','gm','gs','pts')},agora=None,forma=[y['r'] for y in u],fortes=V[:5],vigiar=W[:5],res=L,conhecidos=len(L),proximos=px,distancia=dist,tecnica=[dict(nome=a,funcao=f) for a,f in B['tecnica'].get(t,{}).get('l',[])],**({'kit':KIT[t]} if t in KIT else eqj('sub19',t)))
+        EQ[K(t)]=dict(**plantel(K(t)),sig=t,emblema=True,nome=nm[t][0],curto=nm[t][1],cor='#0c3f48',cor2='#ffc53d',pos=pos,reg={c:x[c] for c in('j','v','e','d','gm','gs','pts')},agora=None,forma=[y['r'] for y in u],fortes=V[:5],vigiar=W[:5],res=L,conhecidos=len(L),proximos=px,distancia=dist,tecnica=[dict(nome=a,funcao=f) for a,f in B['tecnica'].get(t,{}).get('l',[])],**({'kit':KIT[t]} if t in KIT else eqj('sub19',t)))
     ded=sum(bool(g.get('deduzido')) for g in F);atr=[g for g in G if not g['golos'] and g['j']<=jor];pj=min((g['j'] for g in G if not g['golos']),default=0)
     jg=lambda g:dict(j=g['j'],data=g['data'],casa=K(g['casa']),fora=K(g['fora']),golos=g['golos'],hora=g.get('hora'))
     out.append(dict(id=S['id'],simples=True,fim=fim,prova=f"Nacional Sub-19, I\u00a0Divisão, Série\u00a0{S['serie']}",curto=f"I Div. {S['serie']}",assoc='FPF',escalao='Sub-19',jornada=jor,apuram=4,
