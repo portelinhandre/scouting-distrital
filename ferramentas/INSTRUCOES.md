@@ -230,3 +230,6 @@ Sites cujo robots.txt exclui o Claude, a não abrir por nenhum meio: jornaldasca
 - A tarefa semanal segue `ferramentas/SEGUNDA-FEIRA.md`, com este repositório como fonte e destino.
 - Início: `agenda` junta os jogos de todas as provas e das fases seguintes a partir dos JSON (nada a preencher à mão); `achar` é a pesquisa, usada no início e no botão do topo.
 - Páginas das provas: `topoP`, `quadro` (classificação), `destaques`, `lst` (jogos por dia) e `mrc` (marcadores) servem todas; `ficha` desenha o jogo. Os destaques só aparecem quando se conhecem os golos de todas as equipas.
+
+## PDF e PowerPoint
+`exportar.js` tem um só conjunto de diapositivos para todas as provas, com o visual da página da equipa: capa, resumo, classificação, percurso (pontos, casa e fora), golos por período e último jogo (só com fichas), resultados, plantel, marcadores, equipa técnica, equipamentos, taça, fase seguinte e próximo jogo. Só aparecem os diapositivos que têm dados. Nos jogos de secretaria, as médias usam o resultado que conta na tabela (`gc`), tal como no site.
