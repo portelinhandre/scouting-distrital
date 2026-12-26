@@ -229,3 +229,4 @@ Sites cujo robots.txt exclui o Claude, a não abrir por nenhum meio: jornaldasca
 - `cores.json` (`{sigla: [cor, cor2]}`) dá as cores às equipas jovens. É escrito por `python3 ferramentas/cores.py`, a correr só quando entra uma equipa nova.
 - A tarefa semanal segue `ferramentas/SEGUNDA-FEIRA.md`, com este repositório como fonte e destino.
 - Início: `agenda` junta os jogos de todas as provas e das fases seguintes a partir dos JSON (nada a preencher à mão); `achar` é a pesquisa, usada no início e no botão do topo.
+- Páginas das provas: `topoP`, `quadro` (classificação), `destaques`, `lst` (jogos por dia) e `mrc` (marcadores) servem todas; `ficha` desenha o jogo. Os destaques só aparecem quando se conhecem os golos de todas as equipas.
